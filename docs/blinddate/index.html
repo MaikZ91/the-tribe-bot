@@ -227,6 +227,8 @@ $("f").addEventListener("submit", async ev => {
   } catch (e) { err.textContent = "Das hat gerade nicht geklappt. Versuch es bitte noch einmal."; btn.disabled = false; btn.textContent = "Ich hätte Lust →" }
 });
 render(); load();
+const hv = document.querySelector(".media video");
+if (hv) { hv.muted = true; const go = () => hv.play().catch(() => {}); go(); ["touchstart", "scroll", "click"].forEach(e => addEventListener(e, go, { once: true, passive: true })) }
 }
 </script>
 </body>
