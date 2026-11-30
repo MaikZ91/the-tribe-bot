@@ -204,7 +204,7 @@ const WT = ["So.", "Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa."];
 const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 const wlabel = k => { const d = new Date(k.slice(2) + "T12:00"); return WT[d.getDay()] + " " + d.getDate() + "." + (d.getMonth() + 1) + "." };
 const tomorrow = new Date(Date.now() + 864e5), TODAY = iso(new Date());
-$("wdate").min = iso(tomorrow); $("wdate").max = "2027-01-24";
+$("wdate").min = iso(tomorrow); $("wdate").max = "2026-12-31";
 const wishKeys = city => [...new Set(stats.filter(r => r.termin.startsWith("d-") && r.termin.slice(2) > TODAY && (!city || r.stadt === city)).map(r => r.termin))].sort();
 function addChip(k, n, checked) {
   if (document.querySelector(`#dchips input[value="${k}"]`)) { if (checked) document.querySelector(`#dchips input[value="${k}"]`).checked = true; return }
@@ -212,7 +212,7 @@ function addChip(k, n, checked) {
 }
 DATES.forEach(([k, n]) => addChip(k, n, false));
 $("wadd").addEventListener("click", () => { const v = $("wdate").value, err = $("err"); err.textContent = "";
-  if (!v || v < $("wdate").min || v > $("wdate").max) { err.textContent = "Bitte wähl einen Abend zwischen morgen und dem 24.01."; return }
+  if (!v || v < $("wdate").min || v > $("wdate").max) { err.textContent = "Bitte wähl einen Abend zwischen morgen und dem 31.12."; return }
   const k = "d-" + v; addChip(k, wlabel(k), true); $("wdate").value = ""; cap("blinddate_wunschtermin", { datum: v }) });
 function render() {
   wishKeys().forEach(k => addChip(k, wlabel(k), false));
