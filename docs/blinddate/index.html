@@ -68,6 +68,9 @@ legend,.lab{font:600 18px Oswald,sans-serif;text-transform:uppercase;color:#fff;
 .chip{position:relative}.chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
 .chip span{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;color:#fff;font-weight:600;font-size:15px}
 .chip input:checked+span{background:#fff;color:#000;border-color:#fff}
+.wunsch{display:grid;gap:8px;margin-top:6px;font-size:14px;color:var(--mu)}.wrow{display:flex;gap:10px;flex-wrap:wrap}
+.wrow input{min-height:44px;padding:8px 12px;border:1.5px solid rgba(255,255,255,.35);border-radius:999px;background:transparent;color:#fff;font:600 15px Inter,sans-serif;color-scheme:dark}
+.wrow .btn{min-height:44px;padding:8px 18px;font-size:15px}
 .chip input:focus-visible+span{outline:3px solid var(--gold);outline-offset:2px}
 input[type=text]{width:100%;font:16px Inter,sans-serif;color:#fff;background:#000;border:1.5px solid rgba(255,255,255,.35);border-radius:4px;padding:13px 14px;min-height:48px}
 input[type=text]:focus{outline:none;border-color:#fff}
@@ -108,7 +111,7 @@ try{posthog.init('phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t',{api_host:'h
 <div class="media"><img src="hero.jpg" alt="" aria-hidden="true"><video src="hero.mp4?v=2" poster="hero.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-hidden="true"></video></div>
 </div>
 <div class="facts">
-<div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>4., 5., 11. &amp; 12. Dezember</b><small>Fr. &amp; Sa., jeweils 19 Uhr</small></span></div>
+<div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>4., 5., 11. &amp; 12. Dezember</b><small>jeweils 19 Uhr · oder dein Wunschtermin</small></span></div>
 <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>Bielefeld &amp; Münster</b><small>schönes Restaurant, Tisch auf „Triple Date“</small></span></div>
 <div><svg viewBox="0 0 24 24" fill="none" stroke-width="1.6"><circle cx="9" cy="8" r="3.2"/><circle cx="16.5" cy="9" r="2.6"/><path d="M3 20c.5-3.6 3-5.6 6-5.6s5.5 2 6 5.6M14.5 14.6c3 .1 5.5 1.9 6 5.4"/></svg><span><b>19,90 € pro Person</b><small>erst wenn dein Date steht · eintragen ist kostenlos</small></span></div>
 </div>
@@ -157,7 +160,9 @@ try{posthog.init('phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t',{api_host:'h
 <label class="chip"><input type="radio" name="geschlecht" value="frau" required><span>Frau</span></label>
 <label class="chip"><input type="radio" name="geschlecht" value="mann"><span>Mann</span></label>
 <label class="chip"><input type="radio" name="geschlecht" value="divers"><span>divers</span></label></div></fieldset>
-<fieldset><legend>Welche Abende passen dir?</legend><div class="chips" id="dchips"></div></fieldset>
+<fieldset><legend>Welche Abende passen dir?</legend><div class="chips" id="dchips"></div>
+<div class="wunsch"><label for="wdate">Anderer Abend? Wähl deinen Wunschtermin im Kalender:</label>
+<div class="wrow"><input type="date" id="wdate"><button type="button" class="btn" id="wadd">+ Hinzufügen</button></div></div></fieldset>
 <fieldset><legend>Kontakt <span class="opt" style="text-transform:none;font-family:Inter">(freiwillig)</span></legend>
 <div class="two"><input type="text" id="vorname" name="vorname" maxlength="40" placeholder="Vorname" autocomplete="given-name"><input type="text" id="kontakt" name="kontakt" maxlength="120" placeholder="WhatsApp-Nr. oder @instagram"></div>
 <label class="consent"><input type="checkbox" id="einw" name="einwilligung"><span>Ihr dürft mich zu „Triple Date“ kontaktieren. Meine Angaben werden nur dafür genutzt und spätestens am 31.01.2027 gelöscht. Mehr in der <a href="../datenschutz.html#blinddate">Datenschutzerklärung</a>.</span></label></fieldset>
@@ -195,13 +200,27 @@ const cap = (e, p) => { try { posthog.capture(e, p) } catch (x) {} };
 let stats = [];
 const CITIES = ["Bielefeld", "Münster"];
 const $ = id => document.getElementById(id);
-$("dchips").innerHTML = DATES.map(([k, n]) => `<label class="chip"><input type="checkbox" name="termine" value="${k}"><span>${n}</span></label>`).join("");
+const WT = ["So.", "Mo.", "Di.", "Mi.", "Do.", "Fr.", "Sa."];
+const iso = d => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const wlabel = k => { const d = new Date(k.slice(2) + "T12:00"); return WT[d.getDay()] + " " + d.getDate() + "." + (d.getMonth() + 1) + "." };
+const tomorrow = new Date(Date.now() + 864e5), TODAY = iso(new Date());
+$("wdate").min = iso(tomorrow); $("wdate").max = "2027-01-24";
+const wishKeys = city => [...new Set(stats.filter(r => r.termin.startsWith("d-") && r.termin.slice(2) > TODAY && (!city || r.stadt === city)).map(r => r.termin))].sort();
+function addChip(k, n, checked) {
+  if (document.querySelector(`#dchips input[value="${k}"]`)) { if (checked) document.querySelector(`#dchips input[value="${k}"]`).checked = true; return }
+  $("dchips").insertAdjacentHTML("beforeend", `<label class="chip"><input type="checkbox" name="termine" value="${k}"${checked ? " checked" : ""}><span>${n}</span></label>`);
+}
+DATES.forEach(([k, n]) => addChip(k, n, false));
+$("wadd").addEventListener("click", () => { const v = $("wdate").value, err = $("err"); err.textContent = "";
+  if (!v || v < $("wdate").min || v > $("wdate").max) { err.textContent = "Bitte wähl einen Abend zwischen morgen und dem 24.01."; return }
+  const k = "d-" + v; addChip(k, wlabel(k), true); $("wdate").value = ""; cap("blinddate_wunschtermin", { datum: v }) });
 function render() {
-  $("dates").innerHTML = CITIES.map(city => `<h3 class="city">${city}</h3>` + DATES.map(([k, n]) => {
+  wishKeys().forEach(k => addChip(k, wlabel(k), false));
+  $("dates").innerHTML = CITIES.map(city => `<h3 class="city">${city}</h3>` + DATES.concat(wishKeys(city).map(k => [k, wlabel(k), 1])).map(([k, n, w]) => {
     const rows = AGES.map(a => { const s = stats.find(r => r.stadt === city && r.altersgruppe === a && r.termin === k) || { frauen: 0, maenner: 0, divers: 0 };
       const f = s.frauen, m = s.maenner, full = f >= NEED && m >= NEED, pct = v => Math.min(100, v / NEED * 100);
       return `<div class="ag${full ? " full" : ""}"><div class="h">${a.replace("-", "–")} <span>${full ? "Date steht ✓" : `${f} ${f === 1 ? "Frau" : "Frauen"} · ${m} ${m === 1 ? "Mann" : "Männer"}${s.divers ? " · " + s.divers + " divers" : ""}`}</span></div><div class="bars"><div class="bar f"><i style="width:${pct(f)}%"></i></div><div class="bar"><i style="width:${pct(m)}%"></i></div></div></div>` }).join("");
-    return `<div class="date"><div class="dh"><div class="d">${n}</div><div class="t">${city} · 19 Uhr</div></div><div class="ags">${rows}</div></div>` }).join("")).join("");
+    return `<div class="date"><div class="dh"><div class="d">${n}</div><div class="t">${city} · ${w ? "Wunschtermin" : "19 Uhr"}</div></div><div class="ags">${rows}</div></div>` }).join("")).join("");
 }
 async function load() {
   try { const r = await fetch(SB + "/rest/v1/rpc/tribe_blinddate_stats", { method: "POST", headers: H, body: "{}" }); if (!r.ok) throw 0;
@@ -214,7 +233,8 @@ $("f").addEventListener("submit", async ev => {
   ev.preventDefault(); const fd = new FormData(ev.target), err = $("err"); err.textContent = "";
   const d = { stadt: fd.get("stadt"), altersgruppe: fd.get("altersgruppe"), geschlecht: fd.get("geschlecht"), termine: fd.getAll("termine") };
   if (!d.stadt || !d.altersgruppe || !d.geschlecht) { err.textContent = "Bitte wähle Stadt, Altersgruppe und „Ich bin“."; return }
-  if (!d.termine.length) { err.textContent = "Bitte wähle mindestens einen Abend."; return }
+  if (!d.termine.length) { err.textContent = "Bitte wähle mindestens einen Abend oder einen Wunschtermin."; return }
+  if (d.termine.length > 12) { err.textContent = "Bitte wähle höchstens 12 Abende."; return }
   const vn = fd.get("vorname").trim(), kt = fd.get("kontakt").trim(), ok = $("einw").checked;
   if (kt && !ok) { err.textContent = "Für den Kontakt brauchen wir dein Häkchen bei der Einwilligung."; return }
   Object.assign(d, { vorname: kt && vn ? vn : null, kontakt: kt || null, einwilligung: !!(kt && ok) });
