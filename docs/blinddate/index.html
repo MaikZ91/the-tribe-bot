@@ -47,6 +47,7 @@ h2{font-size:clamp(38px,5vw,64px);margin-bottom:18px}
 .tabs button{border:0;background:transparent;color:#fff;font:700 15px Inter,sans-serif;padding:10px 20px;border-radius:999px;cursor:pointer;min-height:42px}
 .tabs button[aria-pressed=true]{background:#fff;color:#000}
 .dates{display:grid;gap:10px;margin-top:8px}
+.dates .city{font:600 30px/1 Oswald,sans-serif;text-transform:uppercase;color:#fff;margin:22px 0 4px}.dates .city:first-child{margin-top:6px}
 .date{border:1px solid var(--ln);border-radius:4px;padding:20px 18px;background:var(--bg2)}
 .date{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px;align-items:center}.date .d{font:600 26px/1 Oswald,sans-serif;color:#fff;text-transform:uppercase}.date .t{color:var(--mu);font-size:14px;margin-top:6px}
 .ags{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.ags .ag{border-top:0;padding:0}
@@ -131,7 +132,6 @@ try{posthog.init('phc_ktsJAdQbuZh9PbsdX7RxZdTWZjEgkZLHAyB7kzb9eG6t',{api_host:'h
 <div class="in">
 <h2>Termine &amp; Stand</h2>
 <p class="lead">So viele haben sich pro Abend und Altersgruppe schon eingetragen. Ein Triple Date braucht drei Frauen und drei Männer.</p>
-<div class="tabs" role="group" aria-label="Stadt wählen"><button type="button" data-city="Bielefeld" aria-pressed="true">Bielefeld</button><button type="button" data-city="Münster" aria-pressed="false">Münster</button></div>
 <div class="dates" id="dates"></div>
 <div class="legend"><span><i style="background:var(--gold)"></i>Frauen</span><span><i style="background:#fff"></i>Männer</span><span id="stand">Stand wird geladen …</span></div>
 </div>
@@ -193,15 +193,16 @@ const H = { apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "applic
 const DATES = [["fr-04-12", "Fr. 4.12."], ["sa-05-12", "Sa. 5.12."], ["fr-11-12", "Fr. 11.12."], ["sa-12-12", "Sa. 12.12."]];
 const AGES = ["25-35", "35-45", "45+"], NEED = 3;
 const cap = (e, p) => { try { posthog.capture(e, p) } catch (x) {} };
-let city = "Bielefeld", stats = [];
+let stats = [];
+const CITIES = ["Bielefeld", "Münster"];
 const $ = id => document.getElementById(id);
 $("dchips").innerHTML = DATES.map(([k, n]) => `<label class="chip"><input type="checkbox" name="termine" value="${k}"><span>${n}</span></label>`).join("");
 function render() {
-  $("dates").innerHTML = DATES.map(([k, n]) => {
+  $("dates").innerHTML = CITIES.map(city => `<h3 class="city">${city}</h3>` + DATES.map(([k, n]) => {
     const rows = AGES.map(a => { const s = stats.find(r => r.stadt === city && r.altersgruppe === a && r.termin === k) || { frauen: 0, maenner: 0, divers: 0 };
       const f = s.frauen, m = s.maenner, full = f >= NEED && m >= NEED, pct = v => Math.min(100, v / NEED * 100);
       return `<div class="ag${full ? " full" : ""}"><div class="h">${a.replace("-", "–")} <span>${full ? "Date steht ✓" : `${f} ${f === 1 ? "Frau" : "Frauen"} · ${m} ${m === 1 ? "Mann" : "Männer"}${s.divers ? " · " + s.divers + " divers" : ""}`}</span></div><div class="bars"><div class="bar f"><i style="width:${pct(f)}%"></i></div><div class="bar"><i style="width:${pct(m)}%"></i></div></div></div>` }).join("");
-    return `<div class="date"><div class="dh"><div class="d">${n}</div><div class="t">${city} · 19 Uhr</div></div><div class="ags">${rows}</div></div>` }).join("");
+    return `<div class="date"><div class="dh"><div class="d">${n}</div><div class="t">${city} · 19 Uhr</div></div><div class="ags">${rows}</div></div>` }).join("")).join("");
 }
 async function load() {
   try { const r = await fetch(SB + "/rest/v1/rpc/tribe_blinddate_stats", { method: "POST", headers: H, body: "{}" }); if (!r.ok) throw 0;
@@ -209,8 +210,6 @@ async function load() {
   } catch (e) { $("stand").textContent = "Stand gerade nicht abrufbar" }
   render();
 }
-document.querySelectorAll("[data-city]").forEach(b => b.addEventListener("click", () => { city = b.dataset.city;
-  document.querySelectorAll("[data-city]").forEach(x => x.setAttribute("aria-pressed", x === b)); render(); cap("blinddate_stadt", { stadt: city }) }));
 document.querySelectorAll("[data-c]").forEach(a => a.addEventListener("click", () => cap("blinddate_cta", { cta: a.dataset.c })));
 $("f").addEventListener("submit", async ev => {
   ev.preventDefault(); const fd = new FormData(ev.target), err = $("err"); err.textContent = "";
@@ -223,7 +222,6 @@ $("f").addEventListener("submit", async ev => {
   const btn = $("send"); btn.disabled = true; btn.textContent = "Wird gespeichert …";
   try { const r = await fetch(SB + "/rest/v1/tribe_blinddate", { method: "POST", headers: { ...H, Prefer: "return=minimal" }, body: JSON.stringify(d) }); if (!r.ok) throw 0;
     cap("blinddate_eintrag", { stadt: d.stadt, altersgruppe: d.altersgruppe, termine: d.termine.length, mit_kontakt: !!d.kontakt });
-    city = d.stadt; document.querySelectorAll("[data-city]").forEach(x => x.setAttribute("aria-pressed", x.dataset.city === city));
 
     $("formbox").innerHTML = `<div class="done"><h3>Danke, du bist dabei.</h3><p>Du zählst jetzt bei ${d.termine.length === 1 ? "deinem Abend" : "deinen Abenden"} in ${d.stadt} mit. ${d.kontakt ? "Sobald dein Date steht, melden wir uns bei dir." : "Schau hier oder in der Gruppe nach, ob dein Date zustande kommt."}</p><p style="margin-top:14px">Kennst du Singles, die Lust hätten? Schick ihnen den Link, dann ist der Tisch schneller voll.</p></div>`;
     load();
