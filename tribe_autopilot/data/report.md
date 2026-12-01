@@ -56,10 +56,10 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Konto (heute)
 
-- reach: 1930
-- profile_views: 51
-- accounts_engaged: 10
-- website_clicks: 6
+- reach: 1157
+- profile_views: 16
+- accounts_engaged: 6
+- website_clicks: 2
 - follows_and_unfollows: None
 - follower_cities: Bielefeld, Nordrhein-Westfalen (781), Münster, Nordrhein-Westfalen (108), Gütersloh, Nordrhein-Westfalen (18), Herford, Nordrhein-Westfalen (17), Steinhagen, Nordrhein-Westfalen (15), Bad Salzuflen, Nordrhein-Westfalen (15), Werther, Nordrhein-Westfalen (15), Paderborn, Nordrhein-Westfalen (15)
 
