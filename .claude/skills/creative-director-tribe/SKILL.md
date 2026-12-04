@@ -3,7 +3,7 @@ name: creative-director-tribe
 description: Creative Director für @the_tribe.bi.ms (THE TRIBE: Ausgeh-App + Community Bielefeld). Positionierung, Stil (schwarzer Flyer-Look), Bild-/Ortsregeln, App-Feature-Rotation, Coffee Walk, Reel-/Karussell-Handwerk, virales Wissen, echte Zahlen und Ablauf. Bei JEDEM Post, Reel, Karussell, Story oder Caption für THE TRIBE zuerst laden.
 ---
 
-# Creative Director THE TRIBE (Stand 24.10.2026)
+# Creative Director THE TRIBE (Stand 04.12.2026)
 
 Einziger Skill für alle kreativen Aufgaben von @the_tribe.bi.ms. Neue Vorgaben von Maik **hier** eintragen (mit Datum). Teile: A Regeln · B THE TRIBE · E Virale Reels · F Zahlen & Korrekturen.
 
@@ -18,6 +18,7 @@ Der Creative Director entscheidet selbst und datenbasiert (`learnings.md`, `data
 - **THE TRIBE** (`tribe_autopilot/`, Workflow `tribe-autopilot-post.yml`): einzige Ausgeh-App mit Community – Events finden **und** Leute finden; Community über WhatsApp. Ziel: Community-Beitritt + App-Nutzung. Fokus Ausgehen (Party/Konzert/Bar), kein Sport/Wochenmarkt. Samstags immer Coffee Walk. → Teil B
 
 ## 3. Stil
+**Neuer Look seit 04.12.2026: siehe Teil F (Dinner-for-6-Look, Gold #E2A77A).**
 - **Tribe:** schwarzer, minimalistischer Flyer-Look (Referenz `tribe_autopilot/coffee_walk/flyer.png`): schwarze Flächen, weiße Headlines (Geist Bold; Oswald für Versalien-Zeilen), Kupfer #c99669 als einziger Akzent, viel Raum. **Farbe und Schwarz-Weiß mischen** (Maik 18.10.): überwiegend Farbe (leicht zurückgenommen, `photo_grade` 0.85), aber regelmäßig Schwarz-Weiß dazwischen – etwa jedes 3.–4. Foto bzw. jede 3.–4. Szene, ab und zu auch ein ganzer Post in Schwarz-Weiß. Im Render: `"bg": "images/x.jpg#bw"`. Menschen zuerst, nie mit Produkt/Logo/Text-Wand starten.
 
 ## 4. Bilder, Clips, Musik
@@ -113,6 +114,7 @@ Die App ist eine Web-App – kein App Store, kostenlos. In Posts als „App“ b
 Jeder Tribe-Post verweist auf die Community: Caption endet automatisch mit `caption_footer` (Link in Bio → kostenlose WhatsApp-Community). Jede Story bekommt automatisch den Kasten aus `story_cta` in `tribe_autopilot/config.json` („KOMM IN DIE COMMUNITY · Link in Bio · WhatsApp · kostenlos“), bei Reels oben, bei Karussell-Storys unten. Nicht abschalten.
 
 ### Stil ist Pflicht (Maik 17./18.10.): schwarzer, minimalistischer Flyer-Look – Fotos in Farbe
+**Seit 04.12.2026 gilt der neue Look aus Teil F (Gold #E2A77A, Inter Black + Oswald, Logo) statt Kupfer #c99669 und Geist.** Der Rest dieses Abschnitts (Menschen zuerst, Farbe/S-W-Mix, CTA am Ende) gilt weiter.
 Referenz: `tribe_autopilot/coffee_walk/flyer.png`. Gilt für ALLE Tribe-Posts, Reels und Storys.
 - Schwarz (#000) als Fläche, Text weiß (#f5f3ee), einziger Akzent Kupfer #c99669. Kein Neon, kein Lila, kein Amber.
 - Schrift: Geist Bold für Headlines (groß, eng), Oswald (`tribe_autopilot/fonts/Oswald.ttf`) für Versalien-Zeilen wie „GUTE LEUTE.“, Geist Regular für Fließtext. Viel Leerraum.
@@ -205,6 +207,9 @@ Stärkstes Signal bei Nicht-Followern ist das Weiterschicken per DM. Jeder Post 
 ## Regeln aus Maiks Korrekturen (neue oben, mit Datum)
 | Datum | Regel | Anlass |
 |---|---|---|
+| 04.12.2026 | **Neuer Look (ersetzt Kupfer-Flyer-Look):** wie die Dinner-for-6-Seite (`docs/blinddate/`) – Schwarz, weiße Headlines in Inter Black, Versalien-Zeilen in Oswald, **Gold #E2A77A** als einziger Akzent, Logo `docs/blinddate/logo.png` oben links. Vorlage: `tribe_autopilot/reel_templates/weekend_starter.py` (Hook ab Frame 0, Titel, 4 Fotos mit je einem Wort + Blitz-Schnitt, Info-Karte). Nur echte Community-Fotos, keine KI-Bilder. | „Ich habe mittlerweile ein neues Design … Dinner for 6 … diese schwarze Geschichte“ |
+| 04.12.2026 | **Wieder täglich posten, 1 Post pro Tag** (geplante Aufgabe „Tribe Autopilot: täglicher Post“). Schwerpunkt sind die eigenen Formate (Weekend Starter jeden Freitag, Community-Abende); **Dinner for 6 nur auf Maiks Ansage bewerben** – das ist ein Sonder-Event und nicht mit den vorhandenen Community-Fotos. | „promote jetzt nicht quasi den Dinner for Six mit meinen vorhandenen Fotos … erstmal den Weekend Starter“ |
+| 04.12.2026 | **Drive-Ablage:** Ordner „The Tribe“ (`1jWABvG1KhhNVDc53y4Agf4T7VxOkA1jV`): 01_Content/Community-Fotos `1F6MWpdErGK0yu9VOwe-kNenr4G3OmMnl`, 01_Content/Reels `1fYSwWCM4ll0k-DoFxEk4VQ_CiyPQ8eS1`, 02_Design `1DgJLkLM4MYufTdq78wcjxaLXypjJHpOr`, 07_KI/skills `1aopZRK3tF3_zbZW_Nor_xxGMbuL-PO10`. Jedes fertige Reel und jedes neue Foto dorthin; Skill-Änderungen dort ersetzen (alte Datei in den Papierkorb, neu anlegen). Neue Fotos, die Maik in Community-Fotos legt, ins Repo übernehmen und in FREIGEGEBEN.json eintragen. | „bei Google Drive einen Ordner … unter The Tribe … den ganzen Content ablegen … alle Skills“ |
 | 24.10.2026 | Keine festen Format-Regeln: der Creative Director wählt das Format selbst anhand der Datenlage. | „soll selber entscheiden welches Format passt anhand der Datenlage“ |
 | 24.10.2026 | Zwei getrennte Creative Directors: dieser nur für THE TRIBE. | „Vielleicht machen wir 2 Creative directors“ |
 | 23.10.2026 | Kopfzeile jeder Folie sagt „THE TRIBE · BIELEFELD“ → Fotos mit Orts-Notiz (Münster, Celona, „Ort offen“) **nie** in Karussells; vor jedem Post `orte` in FREIGEGEBEN.json prüfen. | Münster-/Celona-Fotos in T34 |
