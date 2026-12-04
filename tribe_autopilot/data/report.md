@@ -13,7 +13,7 @@ Follower: **1318** · Beiträge: 38
 | T38-app-mein-abend | app-carousel | app | frage | 261 | 549 | 0 | 0 | 0 | 0 | – | 549.0 |
 | T49-beatcut-kennenlernabend | fertig-video | community | uhrzeit | 431 | 567 | 2 | 0 | 0 | 0 | 0.544 | 442.4 |
 | T39-beatcut-kennenlernabend | fertig-video | events | frage | 385 | 483 | 0 | 0 | 1 | 0 | 0.429 | 349.4 |
-| T53-weekend-starter-neuer-look | fertig-video | community | frage | 0 | 1 | 0 | 0 | 0 | 0 | – | 1.0 |
+| T54-weekend-starter-scharf | fertig-video | community | frage | 0 | 0 | 0 | 0 | 0 | 0 | – | 0.0 |
 
 ## Pain-Ranking (Ø Interesse je Thema)
 
@@ -22,7 +22,7 @@ Follower: **1318** · Beiträge: 38
 | neu-in-bielefeld | 946.7 | 918.7 | 0.00 | 3 | – |
 | app | 680.0 | 660.2 | 0.00 | 4 | – |
 | events | 349.4 | 483.0 | 0.43 | 1 | – |
-| community | 221.7 | 284.0 | 0.54 | 2 | – |
+| community | 221.2 | 283.5 | 0.54 | 2 | – |
 
 **Stärkster Pain:** neu-in-bielefeld  
 **Nächstes Tool bauen für:** neu-in-bielefeld  
@@ -32,8 +32,8 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 - TOP T49-beatcut-kennenlernabend: „“ · Ø 4.56 s von 8.38 s · Skip 59.4 · Reichweite 431
 - TOP T39-beatcut-kennenlernabend: „“ · Ø 3.56 s von 8.29 s · Skip 71 · Reichweite 385
-- TOP T53-weekend-starter-neuer-look: „“ · Ø – s von 12.6 s · Skip 0 · Reichweite 0
-- FLOP T53-weekend-starter-neuer-look: „“ · Ø – s · Skip 0 · Reichweite 0
+- TOP T54-weekend-starter-scharf: „“ · Ø – s von 12.6 s · Skip 0 · Reichweite 0
+- FLOP T54-weekend-starter-scharf: „“ · Ø – s · Skip 0 · Reichweite 0
 - FLOP T39-beatcut-kennenlernabend: „“ · Ø 3.56 s · Skip 71 · Reichweite 385
 - FLOP T49-beatcut-kennenlernabend: „“ · Ø 4.56 s · Skip 59.4 · Reichweite 431
 
@@ -59,7 +59,7 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Konto (heute)
 
-- reach: 1695
+- reach: 1698
 - profile_views: 41
 - accounts_engaged: 8
 - website_clicks: 2
@@ -68,19 +68,19 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach niche
 
-- None: 635.28 (n=10)
+- None: 635.18 (n=10)
 
 ## Ø Interesse nach format
 
 - event-carousel: 946.67 (n=3)
 - app-carousel: 680.00 (n=4)
-- fertig-video: 264.27 (n=3)
+- fertig-video: 263.93 (n=3)
 
 ## Ø Interesse nach hook_style
 
 - neu-in-stadt: 1211.00 (n=1)
 - struktur: 618.00 (n=1)
-- frage: 583.06 (n=7)
+- frage: 582.91 (n=7)
 - uhrzeit: 442.40 (n=1)
 
 ## Ø Interesse nach pain
@@ -88,7 +88,7 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - neu-in-bielefeld: 946.67 (n=3)
 - app: 680.00 (n=4)
 - events: 349.40 (n=1)
-- community: 221.70 (n=2)
+- community: 221.20 (n=2)
 
 ## Ø Interesse nach local_time
 
@@ -99,9 +99,9 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - 10:55: 549.00 (n=1)
 - 16:56: 546.13 (n=3)
 - 16:57: 442.40 (n=1)
-- 23:33: 1.00 (n=1)
+- 23:43: 0.00 (n=1)
 
 ## Ø Interesse nach music
 
 - bed: 794.29 (n=7)
-- original: 264.27 (n=3)
+- original: 263.93 (n=3)
