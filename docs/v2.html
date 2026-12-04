@@ -827,8 +827,19 @@
   // CTA- + Verweil-Tracking (Event-Namen identisch -> Loop bleibt kompatibel)
   (function(){
     var clicked=false,t0=Date.now();
+    // Beitritt server-seitig an Meta melden (Datensatz THE TRIBE, Supabase tribe-meta-capi):
+    // nur bei Besuch ueber eine Anzeige (fbclid im Link), einmal pro Seitenaufruf, ohne Cookie.
+    var fbclid=null,lead=false;
+    try{fbclid=new URLSearchParams(location.search).get('fbclid');}catch(e){}
+    function reportLead(){
+      if(!fbclid||lead) return; lead=true;
+      var on=document.querySelector('[data-city].on'), city=on?on.getAttribute('data-city'):'bielefeld';
+      try{fetch('https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/tribe-meta-capi',{method:'POST',keepalive:true,
+        headers:{'content-type':'application/json'},
+        body:JSON.stringify({fbclid:fbclid,landed:t0,city:city,url:location.origin+location.pathname,event_id:'tribe-lead-'+t0})});}catch(e){}
+    }
     document.querySelectorAll('a[data-cta]').forEach(function(a){
-      a.addEventListener('click',function(){clicked=true;
+      a.addEventListener('click',function(){clicked=true;reportLead();
         try{window.posthog&&posthog.capture('whatsapp_cta_click',{cta_location:a.getAttribute('data-cta'),landing_variant:'v7-onepager'});}catch(e){}});
     });
     function bye(){try{window.posthog&&posthog.capture('tribe_dwell',{dwell_ms:Date.now()-t0,reached_cta:clicked,landing_variant:'v7-onepager'});}catch(e){}}

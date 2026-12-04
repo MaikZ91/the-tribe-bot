@@ -376,8 +376,21 @@
   // Jeder Beitreten-Button meldet, von welchem Panel aus geklickt wurde.
   sec_joins();
   function sec_joins() {
+    // Beitritt server-seitig an Meta melden (Datensatz THE TRIBE, Supabase tribe-meta-capi):
+    // nur bei Besuch ueber eine Anzeige (fbclid im Link), einmal pro Seitenaufruf, ohne Cookie.
+    var fbclid = null, lead = false, t0 = Date.now();
+    try { fbclid = new URLSearchParams(location.search).get('fbclid'); } catch (e) {}
+    function reportLead() {
+      if (!fbclid || lead) return; lead = true;
+      try {
+        fetch('https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/tribe-meta-capi', { method: 'POST', keepalive: true,
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ fbclid: fbclid, landed: t0, city: 'muenster', url: location.origin + location.pathname, event_id: 'tribe-lead-' + t0 }) });
+      } catch (e) {}
+    }
     document.querySelectorAll('[data-join]').forEach(function (a) {
       a.addEventListener('click', function () {
+        reportLead();
         try {
           posthog.capture('whatsapp_cta_click', {
             cta_location: a.getAttribute('data-join'),
