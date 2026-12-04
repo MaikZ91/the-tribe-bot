@@ -6,11 +6,11 @@ grosser Text darueber; dann Sofortbild-Rahmen mit Herz auf dem unscharfen,
 abgedunkelten Foto dahinter; Schnitt exakt auf jeden Beat; ruhiges Ende mit CTA.
 Fotos werden im Rahmen hoechstens leicht skaliert -> scharf.
 
-Zeitachse in Beats (take-this-higher, 123 BPM, 0,488 s):
+Zeitachse in Beats (Mixkit "Party", 136 BPM, 0,441 s):
   Beat  0-7   Collage + Hook (ab Frame 0), Zeilen poppen auf den Beat
   Beat  7-10  Hero-Polaroid "Weekend Starter"
-  Beat 10-22  12 Polaroids, ein Foto pro Beat
-  Beat 22-31  End-Polaroid mit Infos + CTA
+  Beat 10-10+N  N Polaroids, ein Foto pro Beat
+  danach 9 Beats End-Polaroid mit Infos + CTA
 
 Aufruf: python tribe_autopilot/reel_templates/collage_polaroid_beat.py <ausgabe.mp4>
 """
@@ -25,21 +25,23 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dinner_for_6 import FPS, GOLD, H, INTER_BLACK, INTER_BOLD, INTER_REG, OSWALD, ROOT, TA, W, BD, ease, font, grade
 
-BEAT = 0.4878                      # 123 BPM (gemessen)
-MUSIC = ("take-this-higher.mp3", 10.5 + 0.244)   # Start so, dass Beat 0 = Frame 0
+BEAT = 0.441                       # 136 BPM (gemessen)
+MUSIC = ("party.mp3", 68.5 + 0.174)  # Mixkit 303, Start so, dass Beat 0 = Frame 0
 HEART = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 PAPER = (244, 242, 237)
 
 COLLAGE = ["bar-tisch-lachen.jpg", "party-selfie-1.jpg", "rooftop-vier.jpg", "kneipe-selfie-gruppe.jpg",
            "bar-tischrunde-gross.jpg", "anstossen-aperitif.jpg", "party-rock-geste.jpg", "club-drei-freunde.jpg",
            "dinner-restaurant.jpg", "gitarre-live.jpg", "bar-selfie-zwei.jpg", "gruppe-altstadt-fest.jpg",
-           "dj-solo-sw.jpg", "cafe-tisch-gruppe.jpg", "weekend-starter-tisch.jpg"]
-HERO = "weekend-starter-tisch.jpg"
-SEQ = [("bar-tisch-lachen.jpg", False), ("party-selfie-1.jpg", False), ("bar-tischrunde-gross.jpg", False),
-       ("rooftop-vier.jpg", False), ("bar-tisch-gespraech.jpg", True), ("kneipe-selfie-gruppe.jpg", False),
-       ("party-rock-geste.jpg", False), ("anstossen-aperitif.jpg", False), ("dj-solo-sw.jpg", True),
-       ("bar-selfie-zwei.jpg", False), ("club-drei-freunde.jpg", False), ("dinner-restaurant.jpg", False)]
-END = "dinner-tischrunde-halle.jpg"
+           "dj-solo-sw.jpg", "party-selfie-2.jpg", "rooftop-gruppe.jpg"]
+HERO = "party-rock-geste.jpg"
+SEQ = [("party-selfie-1.jpg", False), ("club-drei-freunde.jpg", False), ("anstossen-aperitif.jpg", False),
+       ("kneipe-selfie-gruppe.jpg", False), ("dj-solo-sw.jpg", True), ("rooftop-vier.jpg", False),
+       ("party-selfie-2.jpg", False), ("bar-happy-hour-selfie.jpg", False), ("gruppe-altstadt-fest.jpg", False),
+       ("dj-pult-gruppe.jpg", True), ("bar-selfie-zwei.jpg", False), ("rooftop-gruppe.jpg", False),
+       ("bar-tisch-lachen.jpg", False), ("gitarre-live.jpg", False)]
+END = "rooftop-gruppe.jpg"
+N = len(SEQ)
 
 PW, PH = 800, 880                  # Foto im Rahmen
 FW, FH = PW + 56, PH + 200         # Rahmen
@@ -137,7 +139,7 @@ def main(out):
     bgs = [blurbg(im) for im, _ in seq]
     bg_end = blurbg(imgs[END])
 
-    total = int(31 * BEAT * FPS)
+    total = int((19 + N) * BEAT * FPS)
     tmp = tempfile.mkdtemp()
     for i in range(total):
         t = i / FPS
@@ -155,7 +157,7 @@ def main(out):
                 shadow_text(base, (W // 2, 790), "Freitag.", f_big)
                 shadow_text(base, (W // 2, 960), "Noch nichts vor?", f_big)
             else:
-                for k, line in enumerate(["NEUE LEUTE.", "EIN TISCH.", "DU KENNST", "NIEMANDEN?"]):
+                for k, line in enumerate(["NEUE LEUTE.", "CONNECTEN.", "RAUSGEHEN.", "FEIERN."]):
                     u = b - 3 - k
                     if u >= 0:
                         a = ease(u / 0.25)
@@ -181,10 +183,10 @@ def main(out):
             s = pop(u)
             pl = pl.resize((int(FW * s), int(FH * s)), Image.LANCZOS) if s > 1.001 else pl
             base.alpha_composite(pl, ((W - pl.width) // 2, FY - (pl.height - FH) // 2))
-            shadow_text(base, (W // 2, FY + FH + 70), "JEDEN FREITAG · KOSTENLOS", f_tag, GOLD, alpha=a2, spacing=5)
+            shadow_text(base, (W // 2, FY + FH + 70), "STARTE MIT THE TRIBE INS WOCHENENDE", f_tag, GOLD, alpha=a2, spacing=4)
             if u < 0.1:
                 base.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(255 * (1 - u / 0.1)))))
-        elif b < 22:
+        elif b < 10 + N:
             k = int(b - 10)
             u = t - (10 + k) * BEAT
             img, _ = seq[k]
@@ -198,7 +200,7 @@ def main(out):
             if u < 0.05:
                 base.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(120 * (1 - u / 0.05)))))
         else:
-            u = t - 22 * BEAT
+            u = t - (10 + N) * BEAT
             base.paste(bg_end, (0, 0))
             pol = polaroid(imgs[END], heart, dark=0.72).convert("RGBA")
             cx = FW // 2
@@ -207,10 +209,10 @@ def main(out):
                 return ease((u - beats * BEAT) / 0.25)
             shadow_text(pol, (cx, 150), "Weekend", f_end_t, alpha=fa(0))
             shadow_text(pol, (cx, 250), "Starter", f_end_t, GOLD, alpha=fa(0))
-            shadow_text(pol, (cx, 390), "JEDEN FREITAG", f_end_d, alpha=fa(1))
-            shadow_text(pol, (cx, 510), "Bielefeld & Münster", f_end_b, alpha=fa(2))
-            shadow_text(pol, (cx, 562), "wechselnde Orte in der Innenstadt", f_end_r, alpha=fa(2))
-            shadow_text(pol, (cx, 610), "kostenlos · du zahlst nur deinen Verzehr", f_end_r, alpha=fa(2) * 0.8)
+            shadow_text(pol, (cx, 335), "Starte mit The Tribe ins Wochenende.", f_end_r, alpha=fa(1))
+            shadow_text(pol, (cx, 440), "JEDEN FREITAG", f_end_d, alpha=fa(1))
+            shadow_text(pol, (cx, 545), "Bielefeld & Münster", f_end_b, alpha=fa(2))
+            shadow_text(pol, (cx, 597), "neue Leute · rausgehen · feiern", f_end_r, alpha=fa(2) * 0.85)
             a = fa(3)
             if a > 0:
                 d = ImageDraw.Draw(pol)

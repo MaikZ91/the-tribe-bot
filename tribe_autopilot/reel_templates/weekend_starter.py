@@ -32,8 +32,8 @@ def main(out):
 
     hero = load("weekend-starter-tisch.jpg")
     photos = [(load("bar-tisch-lachen.jpg"), "Ankommen.", 0.45),
-              (load("bar-tischrunde-gross.jpg"), "Hinsetzen.", 0.5),
-              (load("bar-tisch-gespraech.jpg", bw=True), "Reden.", 0.55),
+              (load("bar-tischrunde-gross.jpg"), "Connecten.", 0.5),
+              (load("bar-tisch-gespraech.jpg", bw=True), "Feiern.", 0.55),
               (load("bar-selfie-zwei.jpg"), "Wiederkommen.", 0.5)]
 
     f_hook = font(INTER_BLACK, 112)
@@ -76,8 +76,8 @@ def main(out):
                 a2 = ease((u - 0.2) / 0.3)
                 text(d, (X0 - 8, 1090 + int(40 * (1 - a2))), "Starter", f_big, GOLD, alpha=a2)
                 a4 = ease((u - 0.7) / 0.3)
-                text(d, (X0, 1350), "NEUE LEUTE. EIN TISCH.", f_cap, alpha=a4)
-                text(d, (X0, 1422), "DU MUSST NIEMANDEN KENNEN.", f_cap, alpha=a4)
+                text(d, (X0, 1350), "NEUE LEUTE. RAUSGEHEN.", f_cap, alpha=a4)
+                text(d, (X0, 1422), "STARTE MIT THE TRIBE INS WOCHENENDE.", f_cap, alpha=a4)
         elif t < 8.4:
             u = t - 4.8
             k = min(3, int(u / 0.9))

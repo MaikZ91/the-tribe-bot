@@ -59,8 +59,8 @@ def main(out):
 
     hero = load("weekend-starter-tisch.jpg")
     photos = [(load("bar-tisch-lachen.jpg"), "Ankommen.", 0.45),
-              (load("bar-tischrunde-gross.jpg"), "Hinsetzen.", 0.5),
-              (load("bar-tisch-gespraech.jpg", bw=True), "Reden.", 0.55),
+              (load("bar-tischrunde-gross.jpg"), "Connecten.", 0.5),
+              (load("bar-tisch-gespraech.jpg", bw=True), "Feiern.", 0.55),
               (load("bar-selfie-zwei.jpg"), "Wiederkommen.", 0.5)]
 
     probe = ImageDraw.Draw(Image.new("RGB", (W, 10)))
@@ -100,8 +100,8 @@ def main(out):
                 a2 = ease((u - 0.2) / 0.3)
                 text(d, (X0 - 4 + wx, TXT_Y + int(30 * (1 - a2))), "Starter", f_title, GOLD, alpha=a2)
                 a3 = ease((u - 0.6) / 0.3)
-                text(d, (X0, TXT_Y + 175), "NEUE LEUTE. EIN TISCH.", f_cap, alpha=a3)
-                text(d, (X0, TXT_Y + 238), "DU MUSST NIEMANDEN KENNEN.", f_cap, alpha=a3)
+                text(d, (X0, TXT_Y + 175), "NEUE LEUTE. RAUSGEHEN.", f_cap, alpha=a3)
+                text(d, (X0, TXT_Y + 238), "STARTE MIT THE TRIBE INS WOCHENENDE.", f_cap, alpha=a3)
                 if u < 0.08:
                     base.alpha_composite(Image.new("RGBA", (W, H), (255, 255, 255, int(150 * (1 - u / 0.08)))))
         elif t < 8.4:
