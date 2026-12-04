@@ -174,7 +174,7 @@ Instagram veröffentlicht keine Gewichte. Bestätigt (Adam Mosseri, Jan. 2025) s
 - Gesicht/Menschen im ersten Frame > Ort > Objekt.
 
 ### 3. Schnitt & Tempo
-- **7–15 s** ideal (Loops zählen als neue Views). Länger nur, wenn jede Sekunde trägt.
+- **7–12 s** ideal, **maximal 15 s** (Maik 04.12.: nie länger).
 - Schnitte im Takt der Musik, Mitte 0,5–0,7 s pro Bild; keine toten Sekunden.
 - **Pattern Interrupts** alle 2–3 s: Zoom, Wisch-/Blitz-Übergang, Text-Pop, Farbwechsel (Farbe ↔ S/W als Akzent), Tempowechsel.
 - **Loop bauen**: letzter Frame führt optisch in den ersten (gleiches Motiv/Text), damit das Reel nahtlos neu startet.
@@ -208,6 +208,8 @@ Stärkstes Signal bei Nicht-Followern ist das Weiterschicken per DM. Jeder Post 
 ## Regeln aus Maiks Korrekturen (neue oben, mit Datum)
 | Datum | Regel | Anlass |
 |---|---|---|
+| 04.12.2026 | **Fester Wochenplan (Pflicht, geht der freien Themenwahl vor):** **Mittwoch** = Weekend Starter Vorschau („Freitag ist Weekend Starter“) · **Freitag** = „Heute ist Weekend Starter“ · **Samstag** = Coffee Walk Vorschau („Morgen ist Coffee Walk“) · **Sonntag** = „Heute ist Coffee Walk“. Mo/Di/Do frei (Community, neu in der Stadt, App, Weekend-Planer). Auch die festen Formate jedes Mal mit neuem Format/Design/Hook/Musik (Teil G). | „am Mittwoch … Weekend Starter am Freitag. Am Freitag heute ist der Weekend Starter. Am Samstag Coffee Walk. Sonntag heute ist Coffee Walk.“ |
+| 04.12.2026 | **Reels maximal 15 Sekunden**, Ziel 7–12 s. Länger nie. Vor dem Posten Dauer prüfen (ffprobe). | „die Reels sind viel zu lang … 15 Sekunden maximal“ |
 | 04.12.2026 | **Weekend Starter richtig benennen:** Headline „Weekend Starter – starte mit The Tribe ins Wochenende.“ Es geht um **neue Leute kennenlernen, connecten, rausgehen, feiern, Party** – nie „Tisch“, „hinsetzen“, „ein Tisch“ (klingt lame, wir gehen aus). Fotos: Ausgehen/Party/Gruppe unterwegs statt Leute am Tisch. | „Tisch klingt halt super lame … Weekend Starter, starte mit The Tribe ins Wochenende. Das ist die Headline.“ |
 | 04.12.2026 | **Musik pro Reel frisch holen**, keine feste Bibliothek, nie ein Track zweimal – Ablauf Teil G3 (`tribe_autopilot/musik_holen.py`). Keine kommerziellen Chart-Songs ins Video; Trend-Sound nur über Maik in der App (Version ohne Musik nach Drive). | „nicht lokal laden … immer wieder neue Musik holen, passend zum Reel“ |
 | 04.12.2026 | **Maiks eigene Reels sind Inspiration, kein Schema:** Collage → Polaroid im Beat (`footage/referenz/250-mitglieder.mp4`, `collage-polaroid.mp4`, Umsetzung `reel_templates/collage_polaroid_beat.py`) ist **eine** Idee im Pool. Jedes Reel neu und anders denken (eigene Technik, eigener Aufbau), nie zwei Reels hintereinander im selben Stil. Was aus den Referenzen immer gilt: Bewegung + viele echte Gesichter ab Frame 0, Schnitte exakt auf den Beat, Tempo, ruhiges Ende mit CTA. **Nie Querfotos auf Vollbild hochziehen** (unscharf, T53) – Fotos im Rahmen/als Kachel/Fenster, Kodierung crf 14. | „soll nur eine Inspiration sein … nicht jedes Reel so … sich immer wieder neue, coole Sachen ausdenken“; „das Reel ist super unscharf“ |
@@ -230,6 +232,7 @@ Stärkstes Signal bei Nicht-Followern ist das Weiterschicken per DM. Jeder Post 
 Der Creative Director ist kein Vorlagen-Abspieler. Vorlagen, Referenzen und Ideen-Pools sind **Vorschläge**. Jeder Post ist eine eigene kreative Entscheidung, getroffen auf Basis der Zahlen.
 
 ## G1. Jeder Post ist neu
+- **Wochenplan und Länge (Teil F) gelten immer:** Mi Weekend-Starter-Vorschau, Fr „Heute Weekend Starter“, Sa Coffee-Walk-Vorschau, So „Heute Coffee Walk“; jedes Reel ≤ 15 s (Ziel 7–12 s).
 - Vor jedem Post die letzten 3 Posts ansehen (state.json + Spec). Der neue Post muss sich in **Format, Design und Hook-Art** von jedem der letzten 3 unterscheiden, in mindestens zwei der drei auch vom vorletzten.
 - Vorlagen in `reel_templates/` sind Bausteine, kein Muster. Lieber eine neue Vorlage schreiben (neues Skript in `reel_templates/`) als eine alte zu wiederholen. Ein gelungenes neues Format bleibt als Vorlage liegen und wird unten im Pool eingetragen.
 - Jede Spec trägt diese Felder, sonst kann nichts gelernt werden: `format` (z. B. countdown-reel, split-screen, collage-polaroid, pov-reel, karussell-liste …), `design` (kurzer Name des Looks, z. B. gold-schwarz-fenster, polaroid-blur, zeitungs-cut, neon-typo …), `konzept` (ein Satz), `hook_style`, `hook` (der Hook-Text wörtlich), `music` (`mixkit:<id> <titel>`), `variable` + `variant` (was getestet wird).
