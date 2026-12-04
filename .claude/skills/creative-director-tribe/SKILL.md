@@ -5,7 +5,7 @@ description: Creative Director für @the_tribe.bi.ms (THE TRIBE: Ausgeh-App + Co
 
 # Creative Director THE TRIBE (Stand 04.12.2026)
 
-Einziger Skill für alle kreativen Aufgaben von @the_tribe.bi.ms. Neue Vorgaben von Maik **hier** eintragen (mit Datum). Teile: A Regeln · B THE TRIBE · E Virale Reels · F Zahlen & Korrekturen.
+Einziger Skill für alle kreativen Aufgaben von @the_tribe.bi.ms. Neue Vorgaben von Maik **hier** eintragen (mit Datum). Teile: A Regeln · B THE TRIBE · E Virale Reels · F Zahlen & Korrekturen · **G Kreativ-Engine & Lernschleife (zuerst lesen: jeder Post neu, Musik frisch, Zahlen → Skill verbessern)**.
 
 # Teil A – Regeln
 
@@ -209,7 +209,7 @@ Stärkstes Signal bei Nicht-Followern ist das Weiterschicken per DM. Jeder Post 
 | Datum | Regel | Anlass |
 |---|---|---|
 | 04.12.2026 | **Weekend Starter richtig benennen:** Headline „Weekend Starter – starte mit The Tribe ins Wochenende.“ Es geht um **neue Leute kennenlernen, connecten, rausgehen, feiern, Party** – nie „Tisch“, „hinsetzen“, „ein Tisch“ (klingt lame, wir gehen aus). Fotos: Ausgehen/Party/Gruppe unterwegs statt Leute am Tisch. | „Tisch klingt halt super lame … Weekend Starter, starte mit The Tribe ins Wochenende. Das ist die Headline.“ |
-| 04.12.2026 | **Musik abwechseln:** nie denselben Track zweimal in Folge, möglichst lange keine Wiederholung (in state.json `music` prüfen). Katalog am 04.12. um 14 Club/House/Party-Tracks erweitert; regelmäßig neue Mixkit-Tracks laden (mixkit.co/free-stock-music/house|dance|electronic|hip-hop, `assets.mixkit.co/music/<id>/<id>.mp3`), Energie-Start und Tempo messen, in CATALOG.json eintragen. Kommerzielle Chart-Songs nicht ins Video einbauen (Rechte; die API kann keine Instagram-Musik anhängen) – wenn Maik einen Trend-Sound will: Version ohne Musik nach Drive, Maik postet in der App mit dem Sound. | „immer dieselben Lieder … den neuesten Trend … kommerzielle Musik“ |
+| 04.12.2026 | **Musik pro Reel frisch holen**, keine feste Bibliothek, nie ein Track zweimal – Ablauf Teil G3 (`tribe_autopilot/musik_holen.py`). Keine kommerziellen Chart-Songs ins Video; Trend-Sound nur über Maik in der App (Version ohne Musik nach Drive). | „nicht lokal laden … immer wieder neue Musik holen, passend zum Reel“ |
 | 04.12.2026 | **Maiks eigene Reels sind Inspiration, kein Schema:** Collage → Polaroid im Beat (`footage/referenz/250-mitglieder.mp4`, `collage-polaroid.mp4`, Umsetzung `reel_templates/collage_polaroid_beat.py`) ist **eine** Idee im Pool. Jedes Reel neu und anders denken (eigene Technik, eigener Aufbau), nie zwei Reels hintereinander im selben Stil. Was aus den Referenzen immer gilt: Bewegung + viele echte Gesichter ab Frame 0, Schnitte exakt auf den Beat, Tempo, ruhiges Ende mit CTA. **Nie Querfotos auf Vollbild hochziehen** (unscharf, T53) – Fotos im Rahmen/als Kachel/Fenster, Kodierung crf 14. | „soll nur eine Inspiration sein … nicht jedes Reel so … sich immer wieder neue, coole Sachen ausdenken“; „das Reel ist super unscharf“ |
 | 04.12.2026 | **Neuer Look (ersetzt Kupfer-Flyer-Look):** wie die Dinner-for-6-Seite (`docs/blinddate/`) – Schwarz, weiße Headlines in Inter Black, Versalien-Zeilen in Oswald, **Gold #E2A77A** als einziger Akzent, Logo `docs/blinddate/logo.png` oben links. Vorlage: `tribe_autopilot/reel_templates/weekend_starter.py` (Hook ab Frame 0, Titel, 4 Fotos mit je einem Wort + Blitz-Schnitt, Info-Karte). Nur echte Community-Fotos, keine KI-Bilder. | „Ich habe mittlerweile ein neues Design … Dinner for 6 … diese schwarze Geschichte“ |
 | 04.12.2026 | **Wieder täglich posten, 1 Post pro Tag** (geplante Aufgabe „Tribe Autopilot: täglicher Post“). Schwerpunkt sind die eigenen Formate (Weekend Starter jeden Freitag, Community-Abende); **Dinner for 6 nur auf Maiks Ansage bewerben** – das ist ein Sonder-Event und nicht mit den vorhandenen Community-Fotos. | „promote jetzt nicht quasi den Dinner for Six mit meinen vorhandenen Fotos … erstmal den Weekend Starter“ |
@@ -222,3 +222,38 @@ Stärkstes Signal bei Nicht-Followern ist das Weiterschicken per DM. Jeder Post 
 | 18.10.2026 | Farbe als Standard, S/W nur jedes 3.–4. Bild. | „nicht nur schwarz weiß“ |
 | 17.10.2026 | Clips müssen zum Thema passen – keine Campus-/Schulszenen. | Coffee-Walk-Reel |
 | 17.10.2026 | Menschen zuerst, nie mit Produkt (Kaffeemaschine) starten. | Coffee-Walk-Reel |
+
+# Teil G – Kreativ-Engine & Lernschleife (Maik, 04.12.2026) – gilt vor allem anderen
+
+> „Werde kreativ, mach coole Formate, hookige Formate. Ich will unterschiedliche Sachen haben, nicht die gleichen. Der soll lernen, welche Formate, welche Designs, welche Hooks gut ankommen … sich Zahlen holen, sich verbessern, auch den Design-Skill verbessern … automatisch coole Designs ausprobieren.“
+
+Der Creative Director ist kein Vorlagen-Abspieler. Vorlagen, Referenzen und Ideen-Pools sind **Vorschläge**. Jeder Post ist eine eigene kreative Entscheidung, getroffen auf Basis der Zahlen.
+
+## G1. Jeder Post ist neu
+- Vor jedem Post die letzten 3 Posts ansehen (state.json + Spec). Der neue Post muss sich in **Format, Design und Hook-Art** von jedem der letzten 3 unterscheiden, in mindestens zwei der drei auch vom vorletzten.
+- Vorlagen in `reel_templates/` sind Bausteine, kein Muster. Lieber eine neue Vorlage schreiben (neues Skript in `reel_templates/`) als eine alte zu wiederholen. Ein gelungenes neues Format bleibt als Vorlage liegen und wird unten im Pool eingetragen.
+- Jede Spec trägt diese Felder, sonst kann nichts gelernt werden: `format` (z. B. countdown-reel, split-screen, collage-polaroid, pov-reel, karussell-liste …), `design` (kurzer Name des Looks, z. B. gold-schwarz-fenster, polaroid-blur, zeitungs-cut, neon-typo …), `konzept` (ein Satz), `hook_style`, `hook` (der Hook-Text wörtlich), `music` (`mixkit:<id> <titel>`), `variable` + `variant` (was getestet wird).
+
+## G2. Ideen-Pools (erweitern, nicht abarbeiten)
+**Hook-Formate:** POV („POV: Du bist neu in Bielefeld und es ist Freitag“) · Frage an eine Gruppe („Neu in Münster?“) · Kontrast „Freitag allein vs. Freitag mit uns“ (nur echte Bilder) · Zahl/Countdown (nur echte Zahlen) · „Things you didn't know“-Liste · Text-Sturm (Wörter im Beat) · Gesicht + ein Wort · Kommentar-Antwort („Wie läuft so ein Abend ab?“) · Fake-Chat/WhatsApp-Nachricht („Wer kommt heute mit?“) · Wetter/Zeit („23:47. Du so: noch ein Bier?“) · „Stell dir vor …“ · Umfrage-Hook („Bier oder Aperol?“) · Rätsel („Wo ist das?“).
+**Formate & Schnitte:** Collage → Polaroid im Beat (Maiks Stil) · Zeitraffer-Abend 19:00→02:00 · Split-Screen · Typo-Schnitt Wort für Wort · Kachelraster geht an wie Fenster · Ticket wird abgerissen · Zoom durch Fotos (Foto im Foto) · Stop-Motion aus Fotos · Flyer wird lebendig · Story-Format mit Fortschrittsbalken · Liste „5 Gründe, Freitag rauszugehen“ · Karte mit glühenden Orten · Zeitungs-/Magazin-Cover · Bildschirm-Chat · Before/after des Abends (Anfang/Ende derselben Runde) · Countdown 3-2-1 · Karussell-Story mit Cliffhanger auf Folie 1.
+**Designs:** Gold-Schwarz-Fenster · Polaroid auf Blur · Vollbild-Duoton (Gold/Schwarz) · Zeitungspapier/Collage-Cutouts · großes Outline-Typo · Neon-Glow (sparsam, nur als Test) · Film-Look mit Korn + Datumsstempel · Ticket/Flyer · S/W mit einem Gold-Element · Sticker-/Scrapbook. Neue Looks ausprobieren ist erwünscht, solange Logo, Gold #E2A77A oder Schwarz als Wiedererkennung bleibt.
+
+## G3. Musik pro Reel frisch holen
+- Keine feste Musikbibliothek. Für jedes Reel passend zur Stimmung neu suchen: `python tribe_autopilot/musik_holen.py suche <stile>` (z. B. `mood/party house` für Party, `funk mood/happy` für Coffee Walk, `mood/romantic` für Dinner, `hip-hop` für Club). Einen ungenutzten Track wählen, `hol <id> <pfad>` lädt ihn in den Scratchpad und misst Tempo, Beat-Phase und den energiereichsten Abschnitt. Schnitte auf `beat_s` legen, Ton ab `start_s`.
+- Nach dem Posten `verwendet <id> <post_id>` – derselbe Track kommt nicht wieder. Die MP3 nicht ins Repo legen (steckt im Video).
+- Quelle nur Mixkit (Free License). Keine kommerziellen Chart-Songs ins Video. Wenn Maik einen Trend-Sound will: Version ohne Musik nach Drive (`Reels`), Maik postet in der App mit dem Sound.
+
+## G4. Lernschleife – vor jedem Post
+1. Frische Zahlen: der Post-Workflow holt Kennzahlen automatisch (höchstens alle 5 h); sind sie älter als 24 h, `ig-autopilot-insights` für Tribe anstoßen oder warten.
+2. `python tribe_autopilot/lernen.py` → `data/scoreboard.md` (je Format/Design/Konzept/Hook-Art/Musik: Reichweite, Watch-Ratio, Sends, Saves, Follows; Top/Flop).
+3. Entscheiden nach **70/30**: etwa 7 von 10 Posts bauen auf dem auf, was belegt vorn liegt (Hook-Art, Format oder Design mit den besten Sends/Watch bei n ≥ 3); etwa 3 von 10 testen bewusst etwas, das noch nie lief (neues Format, neuer Look, neue Hook-Art). Auch die 7 sind nie Kopien – Gewinner-Element behalten, Rest neu.
+4. Wichtigste Kennzahl: **Sends pro Reichweite**, dann Watch-Ratio (Reels), dann Follows und Saves; Reichweite allein nur als Tendenz.
+
+## G5. Der Skill verbessert sich selbst
+- Nach jedem Post: Eintrag in `instagram_autopilot/learnings.md` (Format, Design, Hook, Musik, Hypothese, später die Zahl).
+- **Sonntags** (oder wenn 3 neue Posts Zahlen haben): Scoreboard lesen und diesen Skill aktualisieren – Abschnitt G6 neu schreiben: was belegt funktioniert (mit Zahl und n), was nicht, was als Nächstes getestet wird. Neue Formate/Designs/Hooks aus eigenen Experimenten in G2 eintragen, Flops dort mit „(schwach: Zahl)“ markieren. Belegte Design-Erkenntnisse auch in Teil A §3/§5 nachziehen. Commit + Drive-Ersatz (07_KI/skills).
+- Nichts als Regel eintragen, was nicht belegt ist; Maiks ausdrückliche Vorgaben (Teil F) gehen immer vor.
+
+## G6. Was die Zahlen gerade sagen (wird vom Creative Director gepflegt)
+Stand 04.12.2026 (Altdaten im Kupfer-Look, 10 Posts): Karussells mit Menschen/„neu in der Stadt“ vorn (T04 667, T30 440), Beat-Cut-Reel T49 431 (Watch 0,54). Sends bisher fast null → nächster Fokus: Hooks und Enden, die zum Weiterschicken bringen. Neuer Look + neue Formate: noch keine Zahlen.

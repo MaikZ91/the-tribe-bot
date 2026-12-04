@@ -25,8 +25,8 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from dinner_for_6 import FPS, GOLD, H, INTER_BLACK, INTER_BOLD, INTER_REG, OSWALD, ROOT, TA, W, BD, ease, font, grade
 
-BEAT = 0.441                       # 136 BPM (gemessen)
-MUSIC = ("party.mp3", 68.5 + 0.174)  # Mixkit 303, Start so, dass Beat 0 = Frame 0
+BEAT = float(os.environ.get("REEL_BEAT", "0.441"))  # aus musik_holen.py (beat_s)
+MUSIC = (os.environ.get("REEL_MUSIC", ""), float(os.environ.get("REEL_MUSIC_START", "0")))  # per musik_holen.py frisch geladen
 HEART = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 PAPER = (244, 242, 237)
 
@@ -234,7 +234,7 @@ def main(out):
     track, start = MUSIC
     dur = total / FPS
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", str(FPS), "-i", os.path.join(tmp, "f%04d.png"),
-                    "-ss", f"{start:.3f}", "-i", os.path.join(ROOT, "instagram_autopilot", "music", track),
+                    "-ss", f"{start:.3f}", "-i", track,
                     "-t", f"{dur:.3f}", "-filter_complex", f"[1:a]afade=t=out:st={dur - 1.0:.2f}:d=1.0[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p",
                     "-crf", "14", "-maxrate", "16M", "-bufsize", "32M", "-preset", "slow",
