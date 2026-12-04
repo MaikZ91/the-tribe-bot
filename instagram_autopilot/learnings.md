@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 04.12. (23:35)
+- T53 Weekend Starter im neuen Look (Dinner-for-6-Design: Schwarz, Inter Black, Gold #E2A77A), Frage-Hook „Freitag. Noch nichts vor?“, 12,6 s, 4 echte Community-Fotos mit je einem Wort. Variable: Design (neu vs. Kupfer-Flyer). Erster Post seit 03.11. – Vergleichswert T43 Reach 170 / Watch 0,40. Ab 05.12. wieder täglich 1 Post.
+
 ## Tagesauswertung 02.11. (21:20)
 - @natuerlich.du.ms: 60 Follower (+1). Konto: Reach 147, Profilaufrufe 1, Link-Klicks 0. D1101 CHECK-CTA final 106 / Watch 0,298 / 0 Kommentare. D1102 (take-this-higher) nach ~2 h Reach 29 / Watch 0,382 (erste Stunden über D1101).
 - @ki.fuer.dein.business: pausiert – n/a.
