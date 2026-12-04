@@ -429,3 +429,8 @@
 - Dating (@natuerlich.du.ms): 60 Follower (Δ 0), kein neuer Post seit D1102 (02.11.).
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
+
+### Tribe T56 · 04.12.2026 · „Heute ist Weekend Starter“ (Chat-POV)
+- Link: https://www.instagram.com/reel/Dgi2D1WiIB8/ · 11,9 s · Format chat-pov · Design chat-dark-gold · Hook-Art pov-chat („Freitag, 19:04.“ + Gruppenchat) · Musik Mixkit 777 (mood/party, 129 BPM).
+- Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
+- Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
