@@ -17,7 +17,7 @@ from statistics import mean
 HOME = Path(__file__).resolve().parent
 DATA = HOME / "data"
 POSTS = HOME / "posts"
-DIMS = [("format", "Format"), ("design", "Design / Look"), ("konzept", "Konzept"), ("hook_style", "Hook-Art"),
+DIMS = [("format", "Format"), ("design", "Design / Look"), ("konzept", "Konzept"), ("hook_style", "Hook-Art"), ("feature", "App-Feature"),
         ("music", "Musik"), ("topic", "Thema"), ("type", "Typ")]
 SINCE = "2026-12-04"   # neuer Look + Lernschleife; aeltere Posts zaehlen als Altdaten
 
@@ -51,7 +51,7 @@ def main():
     rows = []
     for r in snap["posts"]:
         s = spec(r["post_id"])
-        r = {**r, **{k: s.get(k) for k in ("design", "konzept") if s.get(k)}}
+        r = {**r, **{k: s.get(k) for k in ("design", "konzept", "feature") if s.get(k)}}
         r.setdefault("design", s.get("design") or ("alt-kupfer" if (r.get("local_date") or "") < SINCE else None))
         if isinstance(r.get("music"), str) and r["music"].startswith("track:"):
             r["music"] = r["music"][6:]

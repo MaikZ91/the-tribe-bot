@@ -27,6 +27,14 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 | frage | 7 | 307 | 0.43 | 0.1 % | 0.3 % | 0.60 |
 | struktur | 1 | 255 | – | 0.0 % | 0.0 % | 0.00 |
 
+## App-Feature
+
+| App-Feature | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
+|---|---|---|---|---|---|---|
+| ich-bin-unterwegs | 1 | 412 | – | 0.5 % | 1.0 % | 3.00 |
+| wer-kommt-mit | 2 | 325 | – | 0.0 % | 0.0 % | 0.00 |
+| mein-abend | 1 | 261 | – | 0.0 % | 0.0 % | 0.00 |
+
 ## Musik
 
 | Musik | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
