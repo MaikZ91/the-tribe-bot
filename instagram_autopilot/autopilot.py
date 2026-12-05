@@ -157,6 +157,8 @@ def next_queued(state: dict) -> str | None:
                 and not briefing_ok(spec):
             print(f"{spec['id']}: ohne gültiges Briefing – wird nicht gepostet.", file=sys.stderr)
             continue
+        if CONFIG.get("only_reels") and spec.get("type") != "reel" and not spec.get("raster"):
+            continue      # nur Reels, damit das Raster-Mosaik nicht verrutscht (Maik, 05.12.2026)
         if spec.get("status", "queued") == "queued" and spec["id"] not in state["published"]:
             queued.append((spec.get("priority", 50), f.name, spec["id"], category(spec)))
     if not queued:
@@ -367,6 +369,10 @@ def cmd_publish(post_id: str) -> None:
     subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=REPO, check=False)
     if post_id in load_state()["published"]:   # a parallel run already posted it
         print(f"{post_id} ist bereits veröffentlicht – übersprungen.")
+        return
+    if CONFIG.get("only_reels") and spec.get("type") != "reel" and not spec.get("raster"):
+        # Raster-Mosaik im Profil: Bildposts/Karussells würden es verschieben (Maik, 05.12.2026)
+        print(f"{post_id}: kein Reel – nur Reels erlaubt (config only_reels), übersprungen.")
         return
     meta = json.loads((MEDIA_DIR / post_id / "meta.json").read_text(encoding="utf-8"))
     uid = user_id()
