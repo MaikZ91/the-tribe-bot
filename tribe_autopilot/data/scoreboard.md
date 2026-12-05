@@ -1,4 +1,4 @@
-# Scoreboard THE TRIBE (Stand 2026-12-04T23:44+01:00)
+# Scoreboard THE TRIBE (Stand 2026-12-05T00:08+01:00)
 
 10 Posts mit Zahlen, davon 1 seit 2026-12-04 (neuer Look + Lernschleife).
 Sends = Shares/Reichweite (stärkstes Signal für Nicht-Follower), Watch = Ø Watchtime/Länge.
@@ -9,14 +9,22 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 | Format | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | event-carousel | 3 | 454 | – | 0.0 % | 0.2 % | 0.33 |
+| fertig-video | 2 | 408 | 0.49 | 0.0 % | 0.1 % | – |
 | app-carousel | 4 | 331 | – | 0.1 % | 0.2 % | 0.75 |
-| fertig-video | 3 | 272 | 0.49 | 0.0 % | 0.1 % | – |
+| chat-pov | 1 | 0.00 | – | – | – | – |
 
 ## Design / Look
 
 | Design / Look | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | alt-kupfer | 9 | 389 | 0.49 | 0.1 % | 0.2 % | 0.57 |
+| chat-dark-gold | 1 | 0.00 | – | – | – | – |
+
+## Konzept
+
+| Konzept | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
+|---|---|---|---|---|---|---|
+| Gruppenchat-POV: Nachrichten und echte Fotos ploppen im Beat in den Community-Chat, Ende: Heute ist Weekend Starter | 1 | 0.00 | – | – | – | – |
 
 ## Hook-Art
 
@@ -24,8 +32,9 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 |---|---|---|---|---|---|---|
 | neu-in-stadt | 1 | 667 | – | 0.1 % | 0.1 % | 1.00 |
 | uhrzeit | 1 | 431 | 0.54 | 0.0 % | 0.0 % | – |
-| frage | 7 | 307 | 0.43 | 0.1 % | 0.3 % | 0.60 |
+| frage | 6 | 358 | 0.43 | 0.1 % | 0.3 % | 0.60 |
 | struktur | 1 | 255 | – | 0.0 % | 0.0 % | 0.00 |
+| pov-chat | 1 | 0.00 | – | – | – | – |
 
 ## App-Feature
 
@@ -72,4 +81,4 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 - T37-app-wer-kommt-mit: 278 · app-carousel/alt-kupfer
 - T38-app-mein-abend: 261 · app-carousel/alt-kupfer
 - T36-freitag-in-3-akten: 255 · event-carousel/alt-kupfer
-- T54-weekend-starter-scharf: 0 · fertig-video/None
+- T56-heute-weekend-starter-chat: 0 · chat-pov/chat-dark-gold
