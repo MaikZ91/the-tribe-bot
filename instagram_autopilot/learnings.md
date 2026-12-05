@@ -434,3 +434,8 @@
 - Link: https://www.instagram.com/reel/Dgi2D1WiIB8/ · 11,9 s · Format chat-pov · Design chat-dark-gold · Hook-Art pov-chat („Freitag, 19:04.“ + Gruppenchat) · Musik Mixkit 777 (mood/party, 129 BPM).
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
 - Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
+
+### Tribe T57 · 05.12.2026 · „Morgen ist Coffee Walk“ (Kassenbon)
+- Link: https://www.instagram.com/reel/DgkNskqBIUn/ · 11,1 s · Format kassenbon-beat · Design bon-papier-gold · Hook-Art ankuendigung-bon („Morgen ist Coffee Walk.“) · Musik Mixkit 1140 Funkee Monkeee (funk, 120 BPM).
+- Konzept: Café-Kassenbon druckt im Beat Zeile für Zeile (Kaffee: deine Wahl · Spaziergang + neue Leute inklusive · allein kommen erlaubt · Teilnahme kostenlos), oben echte Community-Fotos im Fenster, Stempel „MORGEN · SO“, Endkarte mit Sende-Grund („Schick das deiner Kaffee-Begleitung“). Neue Vorlage `reel_templates/kassenbon.py`.
+- Neu: erstes Tribe-Reel nur im Reels-Tab (nicht im Raster, Maik 05.12.2026). Hypothese: konkrete, humorvolle Liste senkt die Hemmschwelle („allein kommen erlaubt“) und holt Sends. Zahl folgt.
