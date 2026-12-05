@@ -401,7 +401,9 @@ def cmd_publish(post_id: str) -> None:
             return api("POST", f"{uid}/media", **kw)
     if spec["type"] == "reel":
         args = dict(media_type="REELS", video_url=media_url(post_id, meta["video"]),
-                    cover_url=media_url(post_id, meta["cover"]), caption=caption, share_to_feed="true")
+                    cover_url=media_url(post_id, meta["cover"]), caption=caption,
+                    # Hauptraster nur, wenn Spec "raster": true oder config reels_in_raster (Maik, 05.12.2026)
+                    share_to_feed="true" if spec.get("raster", CONFIG.get("reels_in_raster", True)) else "false")
         trial = spec.get("trial")
         if trial:   # trial reel: shown to non-followers only; Meta graduates it on good early performance
             strategy = trial if trial in ("MANUAL", "SS_PERFORMANCE") else "SS_PERFORMANCE"

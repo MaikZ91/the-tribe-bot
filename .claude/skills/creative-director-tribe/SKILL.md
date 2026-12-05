@@ -39,8 +39,9 @@ Der Creative Director entscheidet selbst und datenbasiert (`learnings.md`, `data
 1. `git pull`; Daten lesen (Insights-Workflow dispatchen, wenn frische Zahlen nötig).
 2. Entscheiden: Format, Konzept, Hook, Bilder, Musik, eine Variable; Format (Reel, Karussell, Foto-Reel …) entscheidet der Creative Director **selbst anhand der aktuellen Daten** (insights_latest.json/report.md) – keine feste Format-Regel (Maik 24.10.).
 3. Bauen: Spec `tribe_autopilot/posts/T<NN>-…` (not_before/expires), Frames visuell prüfen.
-4. Commit + push, Workflow dispatchen (`post_id`, `force=true`, `count=1`), Permalink aus `data/state.json`.
-5. Begründung mit Zahl in `learnings.md`; Kurzbericht an Maik (Link, Konzept/Format/Musik, warum).
+4. **Reels nicht ins Hauptraster (Maik, 05.12.2026):** Standard ist nur Reels-Tab (`reels_in_raster: false` in `tribe_autopilot/config.json`). Ins Raster nur, wenn Maik es für den Post will: in der Spec `"raster": true`. Karussells/Bilder landen immer im Raster (API kann das nicht abschalten).
+5. Commit + push, Workflow dispatchen (`post_id`, `force=true`, `count=1`), Permalink aus `data/state.json`.
+6. Begründung mit Zahl in `learnings.md`; Kurzbericht an Maik (Link, Konzept/Format/Musik, warum).
 
 ## 8. Harte Regeln
 - Nichts erfinden: Events nur aus `events.json`; keine erfundenen Kunden, Zahlen oder Vorher/Nachher; Zahlen im Reel nur echte.
