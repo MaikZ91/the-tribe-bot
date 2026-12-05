@@ -439,3 +439,7 @@
 - Link: https://www.instagram.com/reel/DgkNskqBIUn/ · 11,1 s · Format kassenbon-beat · Design bon-papier-gold · Hook-Art ankuendigung-bon („Morgen ist Coffee Walk.“) · Musik Mixkit 1140 Funkee Monkeee (funk, 120 BPM).
 - Konzept: Café-Kassenbon druckt im Beat Zeile für Zeile (Kaffee: deine Wahl · Spaziergang + neue Leute inklusive · allein kommen erlaubt · Teilnahme kostenlos), oben echte Community-Fotos im Fenster, Stempel „MORGEN · SO“, Endkarte mit Sende-Grund („Schick das deiner Kaffee-Begleitung“). Neue Vorlage `reel_templates/kassenbon.py`.
 - Neu: erstes Tribe-Reel nur im Reels-Tab (nicht im Raster, Maik 05.12.2026). Hypothese: konkrete, humorvolle Liste senkt die Hemmschwelle („allein kommen erlaubt“) und holt Sends. Zahl folgt.
+
+### Tribe TM01–TM09 · 05.12.2026 · Raster-Mosaik „Weekend Starter“
+- 9 Einzelbilder (13:29–13:54, unten rechts zuerst) ergeben im Profil eine große Collage aus 29 Community-Fotos mit „THE TRIBE · WEEKEND STARTER.“ und „DU MUSST NIEMANDEN KENNEN.“. Oben links: https://www.instagram.com/p/DgkU0XXDAmT/ · Vorlage `tribe_autopilot/mosaik/weekend-starter/` (mosaik.html + render.js), neuer Spec-Typ `image`.
+- Regel ab jetzt (Maik, 05.12.2026): nur noch Reels (config `only_reels`, Reels nicht im Raster), damit das Mosaik oben bleibt. Neue Bildposts nur als ganze Dreierreihe.
