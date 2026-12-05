@@ -1136,6 +1136,11 @@ def render(spec: dict, out_dir: Path) -> dict:
 
 def _render(spec: dict, out_dir: Path) -> dict:
     spec = json.loads(json.dumps(spec))
+    if spec["type"] == "image":   # fertiges Einzelbild, z. B. Kachel eines Raster-Mosaiks (05.12.2026)
+        out_dir.mkdir(parents=True, exist_ok=True)
+        src = ROOT / spec["file"]
+        shutil.copy(src, out_dir / ("image" + src.suffix.lower()))
+        return {"images": ["image" + src.suffix.lower()]}
     if spec["type"] == "reel" and spec.get("video"):
         return render_video(spec, out_dir)
     apply_bg(spec)

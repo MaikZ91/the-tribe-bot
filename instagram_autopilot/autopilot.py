@@ -421,6 +421,8 @@ def cmd_publish(post_id: str) -> None:
         else:
             c = create(**args)
         cid = c["id"]
+    elif spec["type"] == "image":   # Einzelbild (Raster-Mosaik-Kachel)
+        cid = create(image_url=media_url(post_id, meta["images"][0]), caption=caption)["id"]
     else:
         children = []
         for i, name in enumerate(meta["images"]):
@@ -450,7 +452,7 @@ def cmd_publish(post_id: str) -> None:
         raise
     info = api("GET", pub["id"], fields="permalink,timestamp")
     story = None
-    if CONFIG.get("story_repost", True) and not trial and quota_left(uid) > CONFIG.get("story_min_quota", 25):
+    if CONFIG.get("story_repost", True) and spec.get("story", True) and not trial and quota_left(uid) > CONFIG.get("story_min_quota", 25):
         try:   # same content as a story -> reaches existing followers first (carousel: its cover slide)
             if spec["type"] == "reel":
                 st = api("POST", f"{uid}/media", media_type="STORIES", video_url=media_url(post_id, meta.get("story_video") or meta["video"]))
