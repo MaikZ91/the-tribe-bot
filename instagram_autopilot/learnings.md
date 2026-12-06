@@ -435,6 +435,12 @@
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
 - Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
 
+### Tribe T58 · 06.12.2026 · „Heute ist Coffee Walk“ (Story-Balken)
+- Link: https://www.instagram.com/reel/DgmrthRhjSZ/ · 11,9 s · Format story-balken · Design film-datum-gold · Hook-Art ansage-heute („Heute ist Coffee Walk.“) · Musik Mixkit 872 Gimme that Groove! (funk, 112 BPM).
+- Konzept: Reel sieht aus wie eine Story von innen: oben laufen vier goldene Fortschrittsbalken, je Balken eine Foto-Karte (Wandern, Altstadtfest Münster, Rooftop, Wandergruppe in S/W) mit Datumsstempel „06 12 '26“ und einer Zeile („Raus aus der Bude.“ · „Neue Leute. Ganz entspannt.“ · „Allein kommen? Gerne.“ · „Kaffee, laufen, quatschen.“), Endkarte mit Sende-Grund („Schick das deiner Sonntags-Begleitung.“). Neue Vorlage `reel_templates/story_balken.py`.
+- Bewusst ohne Uhrzeit-Hook: Eine Uhrzeit für den Coffee Walk steht nirgends fest (Treffpunkt wird in der Community abgestimmt), also nicht erfunden.
+- Hypothese: Die vertraute Story-Optik zieht Zuschauer bis zum letzten Balken (Watch-Ratio > 0,40 wie chat-pov). Zahl folgt.
+
 ### Tribe T57 · 05.12.2026 · „Morgen ist Coffee Walk“ (Kassenbon)
 - Link: https://www.instagram.com/reel/DgkNskqBIUn/ · 11,1 s · Format kassenbon-beat · Design bon-papier-gold · Hook-Art ankuendigung-bon („Morgen ist Coffee Walk.“) · Musik Mixkit 1140 Funkee Monkeee (funk, 120 BPM).
 - Konzept: Café-Kassenbon druckt im Beat Zeile für Zeile (Kaffee: deine Wahl · Spaziergang + neue Leute inklusive · allein kommen erlaubt · Teilnahme kostenlos), oben echte Community-Fotos im Fenster, Stempel „MORGEN · SO“, Endkarte mit Sende-Grund („Schick das deiner Kaffee-Begleitung“). Neue Vorlage `reel_templates/kassenbon.py`.
