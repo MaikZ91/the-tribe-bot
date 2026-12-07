@@ -435,6 +435,11 @@
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
 - Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
 
+### Tribe T59 · 07.12.2026 · „Neu hier?“ (Wort-Gesicht)
+- Link: https://www.instagram.com/reel/DgpdRJfNSIZ/ · 12,8 s · Format wort-gesicht · Design riesenwort-karte · Hook-Art uhrzeit-frage („MONTAG, 19:30.“ + „Neu hier und kennst noch keinen?“) · Musik Mixkit 447 G Eazy Type (hip-hop, 161 BPM).
+- Konzept: Hook auf Party-Selfie, dann sieben Foto-Karten mit goldenem Rahmen und leichter Neigung, je ein riesiges Wort im Beat (Rausgehen. · Livemusik. · Anstoßen. · Tanzen. · Quatschen. · Lachen. · Neue Leute.), Zähler 01/07, Endkarte „Neu hier? Komm einfach mit.“ mit Sende-Grund („Schick das der Person, die neu hier ist.“). Neue Vorlage `reel_templates/wort_gesicht.py`.
+- Hypothese: „Neu hier?“ ist bei uns der stärkste Einstieg (T01 490 / T04 645 Reichweite); das Riesenwort-Tempo soll die Watch-Ratio über 0,40 halten. Zahl folgt.
+
 ### Tribe T58 · 06.12.2026 · „Heute ist Coffee Walk“ (Story-Balken)
 - Link: https://www.instagram.com/reel/DgmrthRhjSZ/ · 11,9 s · Format story-balken · Design film-datum-gold · Hook-Art ansage-heute („Heute ist Coffee Walk.“) · Musik Mixkit 872 Gimme that Groove! (funk, 112 BPM).
 - Konzept: Reel sieht aus wie eine Story von innen: oben laufen vier goldene Fortschrittsbalken, je Balken eine Foto-Karte (Wandern, Altstadtfest Münster, Rooftop, Wandergruppe in S/W) mit Datumsstempel „06 12 '26“ und einer Zeile („Raus aus der Bude.“ · „Neue Leute. Ganz entspannt.“ · „Allein kommen? Gerne.“ · „Kaffee, laufen, quatschen.“), Endkarte mit Sende-Grund („Schick das deiner Sonntags-Begleitung.“). Neue Vorlage `reel_templates/story_balken.py`.
