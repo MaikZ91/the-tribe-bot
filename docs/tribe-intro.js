@@ -1,6 +1,6 @@
 /* THE TRIBE · Begrüßungs-Chat vor dem WhatsApp-Beitritt (Maik, 04.12.2026)
    Jeder Beitreten-Knopf (a[data-cta] auf /v2, a[data-join] auf /muenster/) öffnet erst einen kurzen Chat:
-   Maik begrüßt (fester Text, kein Bot), fragt nach einer kurzen Vorstellung (Pflicht, mind. 15 Zeichen).
+   Maik begrüßt (fester Text, kein Bot), fragt nach einer kurzen Vorstellung (freiwillig, mind. 15 Zeichen; seit 08.12.2026 daneben "Ohne Vorstellung beitreten", PostHog tribe_intro_skip).
    Die Antwort landet in Supabase tribe_community_intro (anonym nur Einfügen). Erst danach kommt der
    WhatsApp-Knopf; der löst den ursprünglichen Link samt bisherigem Tracking aus (PostHog whatsapp_cta_click,
    Meta-Lead nur bei Anzeigen-Besuchern). PostHog: tribe_intro_open, tribe_intro_sent.
@@ -62,7 +62,8 @@
     '<form class="ti-f" hidden novalidate><label for="ti-text" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Stell dich kurz vor</label>' +
     '<textarea id="ti-text" maxlength="1000" placeholder="z. B. Ich bin Lena, 29, neu in der Stadt, arbeite in der Pflege. Hab Lust auf Konzerte und neue Leute, Freitag bin ich dabei."></textarea>' +
     '<p class="ti-err" role="alert"></p>' +
-    '<div class="ti-row"><small>Liest nur Maik. <a href="' + DS + '" target="_blank" rel="noopener">Datenschutz</a></small><button class="ti-send" type="submit">Senden</button></div></form></div>';
+    '<div class="ti-row"><small>Liest nur Maik. <a href="' + DS + '" target="_blank" rel="noopener">Datenschutz</a></small><button class="ti-send" type="submit">Senden</button></div>' +
+    '<a class="ti-go ti-skip" href="#">Ohne Vorstellung beitreten →</a></form></div>';
   function mount() { document.body.appendChild(box); }
   if (document.body) mount(); else document.addEventListener("DOMContentLoaded", mount);
 
@@ -80,7 +81,7 @@
     started = true;
     say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 500)
       .then(function () { return say("Bei uns treffen sich Leute, die wirklich rausgehen: jeden Freitag Weekend Starter, dazu Dinner, Konzerte und spontane Abende.", 1100); })
-      .then(function () { return say("Bevor ich dich reinlasse, erzähl kurz: Wer bist du, was machst du, und worauf hast du Lust? Wann bist du das erste Mal dabei?", 1000); })
+      .then(function () { return say("Magst du dich kurz vorstellen? Wer bist du, was machst du, und worauf hast du Lust? Wenn nicht, kannst du auch direkt rein.", 1000); })
       .then(function () { form.hidden = false; ta.focus({ preventScroll: true }); log.scrollTop = log.scrollHeight; });
     cap("tribe_intro_open", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
   }
@@ -88,6 +89,14 @@
   box.querySelector(".ti-x").addEventListener("click", close);
   box.addEventListener("click", function (e) { if (e.target === box) close(); });
   addEventListener("keydown", function (e) { if (e.key === "Escape" && box.classList.contains("open")) close(); });
+
+  // Join without an intro: same original link and tracking as after the intro
+  box.querySelector(".ti-skip").addEventListener("click", function (ev) {
+    ev.preventDefault();
+    cap("tribe_intro_skip", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
+    passed = true; close();
+    if (origin) origin.click();
+  });
 
   form.addEventListener("submit", function (e) {
     e.preventDefault();
