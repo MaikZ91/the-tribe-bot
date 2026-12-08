@@ -435,6 +435,11 @@
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
 - Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
 
+### Tribe T60 · 08.12.2026 · „Bar oder Club?“ (Dies oder das)
+- Link: https://www.instagram.com/reel/DgsCld7to8L/ · 11,5 s · Format dies-oder-das · Design split-gold-oder · Hook-Art umfrage („DEIN WOCHENENDE: Bar oder Club?“) · Musik Mixkit 972 One More Time (house, 129 BPM).
+- Konzept: vier Runden Entweder-oder im Beat (Bar/Club · Livemusik/DJ · Rooftop/Kneipe · Wandern/Party), je zwei Foto-Karten übereinander mit goldenem ODER-Abzeichen, Endkarte „Egal was. Hauptsache nicht allein.“ mit Sende-Grund („Schick das deinem Wochenend-Partner. Was wählt ihr?“). Neue Vorlage `reel_templates/dies_oder_das.py`. Gepostet 13:50 nach Maiks Freigabe.
+- Hypothese: Die Umfrage-Form holt Kommentare und Sends („was wählt ihr?“) statt nur Views. Zahl folgt.
+
 ### Tribe T59 · 07.12.2026 · „Neu hier?“ (Wort-Gesicht)
 - Link: https://www.instagram.com/reel/DgpdRJfNSIZ/ · 12,8 s · Format wort-gesicht · Design riesenwort-karte · Hook-Art uhrzeit-frage („MONTAG, 19:30.“ + „Neu hier und kennst noch keinen?“) · Musik Mixkit 447 G Eazy Type (hip-hop, 161 BPM).
 - Konzept: Hook auf Party-Selfie, dann sieben Foto-Karten mit goldenem Rahmen und leichter Neigung, je ein riesiges Wort im Beat (Rausgehen. · Livemusik. · Anstoßen. · Tanzen. · Quatschen. · Lachen. · Neue Leute.), Zähler 01/07, Endkarte „Neu hier? Komm einfach mit.“ mit Sende-Grund („Schick das der Person, die neu hier ist.“). Neue Vorlage `reel_templates/wort_gesicht.py`.
