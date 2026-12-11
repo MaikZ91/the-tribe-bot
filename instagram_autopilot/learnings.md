@@ -435,6 +435,11 @@
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
 - Neu: erstes Reel nach Teil G (neues Format, ≤ 15 s, frische Musik, Wording ohne „Tisch“). Hypothese: Chat-POV holt mehr Sends als Foto-Folgen. Zahl folgt.
 
+### Tribe T61 · 11.12.2026 · „Heute ist Weekend Starter“ (Flip-Uhr)
+- Link: https://www.instagram.com/reel/Dgzl09NNwSa/ · 11,7 s · Format flip-uhr · Design flipclock-gold · Hook-Art uhrzeit · Musik Mixkit 674 House.
+- Konzept: Klappuhr zählt den Abend von 19:58 bis 00:47, zu jeder Uhrzeit eine echte Community-Foto-Karte (Party, Anstoßen, Selfie, Club in S/W, Live-Gitarre), Endkarte „Weekend Starter“ mit Sende-Grund („Schick das der Person, die heute mitkommt.“). Neue Vorlage `reel_templates/flip_uhr.py`. Gepostet 12:12 nach Maiks Freigabe.
+- Hypothese: Die Uhrzeit als Spannungsbogen hält bis zum Ende (Watch-Ratio) und die Endkarte holt Sends. Zahl folgt.
+
 ### Tribe T60 · 08.12.2026 · „Bar oder Club?“ (Dies oder das)
 - Link: https://www.instagram.com/reel/DgsCld7to8L/ · 11,5 s · Format dies-oder-das · Design split-gold-oder · Hook-Art umfrage („DEIN WOCHENENDE: Bar oder Club?“) · Musik Mixkit 972 One More Time (house, 129 BPM).
 - Konzept: vier Runden Entweder-oder im Beat (Bar/Club · Livemusik/DJ · Rooftop/Kneipe · Wandern/Party), je zwei Foto-Karten übereinander mit goldenem ODER-Abzeichen, Endkarte „Egal was. Hauptsache nicht allein.“ mit Sende-Grund („Schick das deinem Wochenend-Partner. Was wählt ihr?“). Neue Vorlage `reel_templates/dies_oder_das.py`. Gepostet 13:50 nach Maiks Freigabe.
