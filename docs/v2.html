@@ -838,6 +838,10 @@
         headers:{'content-type':'application/json'},
         body:JSON.stringify({fbclid:fbclid,landed:t0,city:city,url:location.origin+location.pathname,event_id:'tribe-lead-'+t0})});}catch(e){}
     }
+    // Seitenaufruf aus der Anzeige ebenfalls server-seitig melden (sonst sieht Meta fast keine Landingpage-Aufrufe).
+    if(fbclid) try{fetch('https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/tribe-meta-capi',{method:'POST',keepalive:true,
+      headers:{'content-type':'application/json'},
+      body:JSON.stringify({event:'PageView',fbclid:fbclid,landed:t0,city:(new URLSearchParams(location.search).get('stadt')||'bielefeld'),url:location.origin+location.pathname,event_id:'tribe-pv-'+t0})}).catch(function(){});}catch(e){}
     document.querySelectorAll('a[data-cta]').forEach(function(a){
       a.addEventListener('click',function(){clicked=true;reportLead();
         try{window.posthog&&posthog.capture('whatsapp_cta_click',{cta_location:a.getAttribute('data-cta'),landing_variant:'v7-onepager'});}catch(e){}});

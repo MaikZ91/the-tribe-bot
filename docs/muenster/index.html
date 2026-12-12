@@ -388,6 +388,12 @@
           body: JSON.stringify({ fbclid: fbclid, landed: t0, city: 'muenster', url: location.origin + location.pathname, event_id: 'tribe-lead-' + t0 }) });
       } catch (e) {}
     }
+    // Seitenaufruf aus der Anzeige ebenfalls server-seitig melden (sonst sieht Meta fast keine Landingpage-Aufrufe).
+    if (fbclid) try {
+      fetch('https://ykleosfvtqcmqxqihnod.supabase.co/functions/v1/tribe-meta-capi', { method: 'POST', keepalive: true,
+        headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ event: 'PageView', fbclid: fbclid, landed: t0, city: 'muenster', url: location.origin + location.pathname, event_id: 'tribe-pv-' + t0 }) }).catch(function () {});
+    } catch (e) {}
     document.querySelectorAll('[data-join]').forEach(function (a) {
       a.addEventListener('click', function () {
         reportLead();
