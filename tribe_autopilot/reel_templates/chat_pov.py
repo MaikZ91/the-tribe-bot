@@ -172,8 +172,8 @@ def main(out):
             def fa(beats):
                 return ease((u - beats * BEAT) / 0.25)
             text(d, (60, 520), END_LINES[0].upper(), f_end1, alpha=fa(0), spacing=3)
-            text(d, (52, 600), "Weekend", f_end2, alpha=fa(0))
-            text(d, (52, 750), "Starter", f_end2, GOLD, alpha=fa(1))
+            text(d, (52, 600), END_LINES[1].split(" ", 1)[0], f_end2, alpha=fa(0))
+            text(d, (52, 750), END_LINES[1].split(" ", 1)[-1], f_end2, GOLD, alpha=fa(1))
             text(d, (60, 930), END_LINES[2], f_end3, alpha=fa(2))
             text(d, (60, 1000), "Bielefeld & Münster · kostenlos", f_endb, alpha=fa(2) * 0.85)
             text(d, (60, 1150), "Community: Link in Bio", f_cta, alpha=fa(3))
