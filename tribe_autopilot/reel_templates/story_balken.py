@@ -23,6 +23,7 @@ MSTART = float(os.environ.get("REEL_MUSIC_START", "0"))
 MONO = "/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf"
 
 HOOK = ("Heute ist", "Coffee Walk.")
+TAG = "THE TRIBE · COFFEE WALK"
 # (Foto, cy, s/w, Zeile, Datumsstempel)
 SEGS = [("wandern-selfie-wald.jpg", 0.40, False, "Raus aus der Bude.", "06 12 '26"),
         ("gruppe-altstadt-fest.jpg", 0.45, False, "Neue Leute. Ganz entspannt.", "06 12 '26"),
@@ -80,7 +81,7 @@ def main(out):
                 if p > 0:
                     d.rounded_rectangle((bx, y, bx + max(8, bwid * p), y + 8), radius=4, fill=GOLD + (255,))
             base.alpha_composite(logo_s, (54, 112))
-            text(d, (210, 128), "THE TRIBE · COFFEE WALK", f_tag, GOLD, spacing=4)
+            text(d, (210, 128), TAG, f_tag, GOLD, spacing=4)
             # Hook steht ab Frame 0
             text(d, (50, 230), HOOK[0], f_hook)
             text(d, (50, 380), HOOK[1], f_hook, GOLD)
