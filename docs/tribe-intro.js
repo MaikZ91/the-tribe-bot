@@ -17,7 +17,8 @@
   var passed = false, started = false, sent = false, origin = null;
   // Seit 16.12.2026 (Maik): Besucher aus einer Anzeige (fbclid im Link) gehen ohne Chat direkt zu WhatsApp.
   // Grund: 43 % brachen im Chat ab, und Meta bekam fuer sie keinen Beitritt gemeldet. Organisch bleibt der Chat.
-  var OHNE_CHAT = !!q.get("fbclid");
+  // Instagram haengt auch an Bio-Links manchmal ein fbclid an - Links mit quelle= (z. B. Profil) gelten darum immer als organisch.
+  var OHNE_CHAT = !!q.get("fbclid") && !q.get("quelle");
   try { window.posthog && posthog.register({ intro_chat: OHNE_CHAT ? "aus_anzeige" : "an" }); } catch (e) {}
 
   function cap(ev, props) { try { window.posthog && posthog.capture(ev, Object.assign({ landing_variant: SEITE, stadt: city() }, props || {}), { send_instantly: true }); } catch (e) {} }
