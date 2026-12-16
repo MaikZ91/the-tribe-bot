@@ -19,13 +19,17 @@
      Bewusst ganz frueh und VOR PostHog, damit kein zusaetzlicher v2-Aufruf
      gezaehlt wird. Der Query-String wandert mit - ohne ihn gingen die
      utm-Parameter verloren und die Auswertung waere blind.
-     Bielefeld bleibt unveraendert auf dieser Seite. */
+     Bielefeld (?stadt=bielefeld) ebenso unter /bielefeld/ (16.12.2026).
+     Ohne stadt-Parameter bleibt v2 die Seite fuer beide Staedte. */
   (function () {
     try {
       var p = new URLSearchParams(location.search);
       var s = (p.get('stadt') || p.get('city') || '').toLowerCase().trim();
       if (s === 'muenster' || s === '\u00fcmuenster' || s === 'm\u00fcnster' || s === 'ms') {
         location.replace('muenster/' + location.search + location.hash);
+      } else if (s === 'bielefeld' || s === 'bi') {
+        /* Bielefeld-Anzeige seit 16.12.2026 ebenfalls auf der Story-Fassung. */
+        location.replace('bielefeld/' + location.search + location.hash);
       }
     } catch (e) {}
   })();
