@@ -9,6 +9,7 @@
    Einbinden: <script src="…/tribe-intro.js" data-seite="v7-onepager" defer></script> */
 (function () {
   var me = document.currentScript, SEITE = (me && me.dataset.seite) || location.pathname;
+  var FOTO = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "assets/maik-drei.webp";
   var LOGO = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "blinddate/logo-klein.png";
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var q = new URLSearchParams(location.search);
@@ -48,6 +49,8 @@
     ".ti-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b8a}" +
     ".ti-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:tiIn .3s ease both}" +
     ".ti-join{margin-top:0}" +
+    ".ti-foto{margin:0;padding:10px 10px 8px;max-width:64%;background:radial-gradient(120% 90% at 50% 40%,rgba(226,167,122,.22),rgba(255,255,255,.06) 70%)}" +
+    ".ti-foto img{display:block;width:100%;height:auto}.ti-foto figcaption{margin-top:6px;font:500 13px Inter,sans-serif;color:rgba(255,255,255,.7)}" +
     ".ti-v{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:0 14px}" +
     ".ti-v summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 14px Inter,sans-serif;color:#E2A77A;list-style:none}" +
     ".ti-v summary::-webkit-details-marker{display:none}.ti-v summary:before{content:\"+ \";margin-right:4px}.ti-v[open] summary:before{content:\"– \"}" +
@@ -93,6 +96,14 @@
     log.appendChild(t); log.scrollTop = log.scrollHeight;
     return wait(pause || 700).then(function () { t.className = "ti-m"; t.textContent = text; log.scrollTop = log.scrollHeight; return wait(200); });
   }
+  // Foto-Nachricht: Maik (Mitte, Tribe-Shirt) mit zwei Leuten aus der Community, freigestellt.
+  function foto() {
+    var f = document.createElement("figure"); f.className = "ti-m ti-foto";
+    f.innerHTML = '<img src="' + FOTO + '" alt="Maik im THE-TRIBE-Shirt mit zwei Leuten aus der Community" width="720" height="481" loading="eager"><figcaption>Ich in der Mitte 👋</figcaption>';
+    log.appendChild(f); log.scrollTop = log.scrollHeight;
+    var img = f.querySelector("img"); img.addEventListener("load", function () { log.scrollTop = log.scrollHeight; });
+    return wait(350);
+  }
   function cityName() { return city() === "muenster" ? "Münster" : "Bielefeld"; }
   function val(k) { var e = box.querySelector('[data-f="' + k + '"]'); return e.type === "checkbox" ? e.checked : e.value.trim(); }
   // Vorlage zum Ausfuellen; leere Felder bleiben als [Platzhalter] stehen.
@@ -115,6 +126,7 @@
     started = true;
     form.hidden = false;   // Knopf sofort sichtbar (Maik, 16.12.2026); die Begruessung tippt sich darueber ein
     say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 450)
+      .then(function () { return foto(); })
       .then(function () { return say("Stell dich in der Gruppe gern kurz vor: wer du bist, was du machst und worauf du Lust hast. Dann kennen dich alle schon beim ersten Treffen 🙂", 800); })
       .then(function () { log.scrollTop = log.scrollHeight; });
     cap("tribe_intro_open", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
