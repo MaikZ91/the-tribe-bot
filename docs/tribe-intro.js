@@ -1,26 +1,18 @@
-/* THE TRIBE · Begrüßungs-Chat vor dem WhatsApp-Beitritt (Maik, 04.12.2026)
-   Jeder Beitreten-Knopf (a[data-cta] auf /v2, a[data-join] auf /muenster/) öffnet erst einen kurzen Chat:
-   Maik begrüßt (fester Text, kein Bot), fragt nach einer kurzen Vorstellung (freiwillig, mind. 15 Zeichen; seit 08.12.2026 daneben "Ohne Vorstellung beitreten", PostHog tribe_intro_skip).
-   Die Antwort landet in Supabase tribe_community_intro (anonym nur Einfügen). Erst danach kommt der
-   WhatsApp-Knopf; der löst den ursprünglichen Link samt bisherigem Tracking aus (PostHog whatsapp_cta_click,
-   Meta-Lead nur bei Anzeigen-Besuchern). PostHog: tribe_intro_open, tribe_intro_sent.
-   Ausnahme seit 16.12.2026: Besucher aus einer Anzeige (fbclid im Link) sehen keinen Chat, der Knopf geht direkt zu WhatsApp.
+/* THE TRIBE · Begrüßungs-Chat vor dem WhatsApp-Beitritt (Maik, 04.12.2026; umgebaut 16.12.2026)
+   Jeder Beitreten-Knopf (a[data-cta] auf /v2, a[data-join] auf /story/) öffnet erst einen kurzen Chat:
+   Maik begrüßt (fester Text, kein Bot) und bittet, sich in der WhatsApp-Gruppe vorzustellen.
+   Gleich danach der Knopf in die Gruppe. Optional eine Vorlage (Name, Alter, Job, Lust, neu in der Stadt),
+   die kopiert wird und in der Gruppe eingefügt werden kann. Nichts wird gespeichert (keine Datenbank mehr).
+   Gilt gleich für Anzeigen- und Profil-Besucher. Der Knopf löst den Original-Link samt Tracking aus
+   (PostHog whatsapp_cta_click, Meta-Lead nur bei Anzeigen-Besuchern).
+   PostHog: tribe_intro_open, tribe_intro_vorlage_open, tribe_intro_copy, tribe_intro_join (mit_vorlage).
    Einbinden: <script src="…/tribe-intro.js" data-seite="v7-onepager" defer></script> */
 (function () {
   var me = document.currentScript, SEITE = (me && me.dataset.seite) || location.pathname;
-  var SB = "https://ykleosfvtqcmqxqihnod.supabase.co";
-  var KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InlrbGVvc2Z2dHFjbXF4cWlobm9kIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDA5MzQ0NjIsImV4cCI6MjA1NjUxMDQ2Mn0.70wsZ-c7poYFnbTyXbKrG0b6YPSe-BonMN6kjZ2a2Wo";
-  var DS = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "datenschutz.html#community-intro";
   var LOGO = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "blinddate/logo-klein.png";
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var q = new URLSearchParams(location.search);
-  var passed = false, started = false, sent = false, origin = null;
-  // Seit 16.12.2026 (Maik): Besucher aus einer Anzeige (fbclid im Link) gehen ohne Chat direkt zu WhatsApp.
-  // Grund: 43 % brachen im Chat ab, und Meta bekam fuer sie keinen Beitritt gemeldet. Organisch bleibt der Chat.
-  // Instagram haengt auch an Bio-Links manchmal ein fbclid an - Links mit quelle= (z. B. Profil) gelten darum immer als organisch.
-  var OHNE_CHAT = !!q.get("fbclid") && !q.get("quelle");
-  try { window.posthog && posthog.register({ intro_chat: OHNE_CHAT ? "aus_anzeige" : "an" }); } catch (e) {}
-
+  var passed = false, started = false, origin = null;
   function cap(ev, props) { try { window.posthog && posthog.capture(ev, Object.assign({ landing_variant: SEITE, stadt: city() }, props || {}), { send_instantly: true }); } catch (e) {} }
   function city() {
     if (me && me.dataset.stadt) return me.dataset.stadt;
@@ -55,6 +47,17 @@
     ".ti-send:disabled{opacity:.5;cursor:default}.ti-send:focus-visible,.ti-go:focus-visible,.ti-x:focus-visible{outline:3px solid #E2A77A;outline-offset:2px}" +
     ".ti-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b8a}" +
     ".ti-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:tiIn .3s ease both}" +
+    ".ti-join{margin-top:0}" +
+    ".ti-v{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:0 14px}" +
+    ".ti-v summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 14px Inter,sans-serif;color:#E2A77A;list-style:none}" +
+    ".ti-v summary::-webkit-details-marker{display:none}.ti-v summary:before{content:\"+ \";margin-right:4px}.ti-v[open] summary:before{content:\"– \"}" +
+    ".ti-v[open]{padding-bottom:14px}.ti-grid{display:grid;grid-template-columns:1fr 90px;gap:8px;margin-bottom:8px}" +
+    ".ti-v label{display:grid;gap:4px;font:500 12px Inter,sans-serif;color:rgba(255,255,255,.6)}.ti-v .w{grid-column:1/-1}" +
+    ".ti-v input:not([type=checkbox]),.ti-v textarea{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:12px;border:1.5px solid rgba(255,255,255,.22);background:rgba(255,255,255,.05);color:#fff;font:400 16px/1.35 Inter,system-ui,sans-serif}" +
+    ".ti-v input:focus,.ti-v textarea:focus{outline:none;border-color:#E2A77A}" +
+    ".ti-v .ti-neu{display:flex;align-items:center;gap:8px;font-size:14px;color:#fff}.ti-v .ti-neu input{width:20px;height:20px;accent-color:#E2A77A}" +
+    ".ti-hint{display:block;margin:6px 0 2px;font:400 12px Inter,sans-serif;color:rgba(255,255,255,.5)}" +
+    ".ti-box{overflow-y:auto}" +
     "@media(prefers-reduced-motion:reduce){.ti-box,.ti-m,.ti-go{animation:none}.ti-m.typing i{animation:none}}";
   document.head.appendChild(css);
 
@@ -65,30 +68,54 @@
     '<div class="ti-box"><div class="ti-head"><img src="' + LOGO + '" alt="" width="44" height="44"><div><b id="ti-name">Maik · THE TRIBE</b><small>● online</small></div>' +
     '<button class="ti-x" type="button" aria-label="Schließen">×</button></div>' +
     '<div class="ti-log" aria-live="polite"></div>' +
-    '<form class="ti-f" hidden novalidate><label for="ti-text" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Stell dich kurz vor</label>' +
-    '<textarea id="ti-text" maxlength="1000" placeholder="z. B. Ich bin Lena, 29, neu in der Stadt, arbeite in der Pflege. Hab Lust auf Konzerte und neue Leute, Freitag bin ich dabei."></textarea>' +
-    '<p class="ti-err" role="alert"></p>' +
-    '<div class="ti-row"><small>Liest nur Maik. <a href="' + DS + '" target="_blank" rel="noopener">Datenschutz</a></small><button class="ti-send" type="submit">Senden</button></div>' +
-    '<a class="ti-go ti-skip" href="#">Ohne Vorstellung beitreten →</a></form></div>';
+    '<div class="ti-f" hidden>' +
+    '<a class="ti-go ti-join" href="#">In die WhatsApp-Gruppe →</a>' +
+    '<details class="ti-v"><summary>Vorstellung vorbereiten (optional)</summary>' +
+    '<div class="ti-grid">' +
+    '<label>Vorname<input data-f="name" maxlength="40" autocomplete="given-name" placeholder="z. B. Lena"></label>' +
+    '<label>Alter<input data-f="alter" maxlength="3" inputmode="numeric" placeholder="optional"></label>' +
+    '<label class="w">Was machst du?<input data-f="job" maxlength="80" placeholder="z. B. Pflegerin, studiere BWL"></label>' +
+    '<label class="w">Worauf hast du Lust?<input data-f="lust" maxlength="100" placeholder="z. B. Konzerte, Bars, neue Leute"></label>' +
+    '<label class="w ti-neu"><input type="checkbox" data-f="neu"> Ich bin neu in der Stadt</label>' +
+    '</div>' +
+    '<label class="w">Deine Nachricht<textarea class="ti-prev" maxlength="600" rows="4"></textarea></label>' +
+    '<small class="ti-hint">Wird nirgends gespeichert. Du fügst sie selbst in der Gruppe ein.</small>' +
+    '<a class="ti-go ti-copy" href="#">Kopieren &amp; in die Gruppe →</a>' +
+    '</details></div></div>';
   function mount() { document.body.appendChild(box); }
   if (document.body) mount(); else document.addEventListener("DOMContentLoaded", mount);
 
-  var log = box.querySelector(".ti-log"), form = box.querySelector(".ti-f"), ta = box.querySelector("textarea"),
-      err = box.querySelector(".ti-err"), btn = box.querySelector(".ti-send");
+  var log = box.querySelector(".ti-log"), form = box.querySelector(".ti-f"), prev = box.querySelector(".ti-prev"),
+      det = box.querySelector(".ti-v"), handEdit = false;
   function wait(ms) { return new Promise(function (r) { setTimeout(r, calm.matches ? 0 : ms); }); }
   function say(text, pause) {
     var t = document.createElement("div"); t.className = "ti-m typing"; t.innerHTML = "<i></i><i></i><i></i>";
     log.appendChild(t); log.scrollTop = log.scrollHeight;
-    return wait(pause || 700).then(function () { t.className = "ti-m"; t.textContent = text; log.scrollTop = log.scrollHeight; return wait(250); });
+    return wait(pause || 700).then(function () { t.className = "ti-m"; t.textContent = text; log.scrollTop = log.scrollHeight; return wait(200); });
   }
+  function cityName() { return city() === "muenster" ? "Münster" : "Bielefeld"; }
+  function val(k) { var e = box.querySelector('[data-f="' + k + '"]'); return e.type === "checkbox" ? e.checked : e.value.trim(); }
+  // Vorlage zum Ausfuellen; leere Felder bleiben als [Platzhalter] stehen.
+  function vorlage() {
+    var name = val("name") || "[Name]", alter = val("alter"), job = val("job") || "[was du machst]", lust = (val("lust") || "[worauf du Lust hast]").replace(/\.$/, "");
+    return "Hey zusammen 👋 Ich bin " + name + (alter ? " (" + alter + ")" : "") + "." +
+      (val("neu") ? " Ich bin neu in " + cityName() + "." : "") +
+      " Was ich mache: " + job.replace(/^ich\s+/i, "").replace(/\.$/, "") + "." +
+      " Lust hab ich auf " + lust + "." +
+      " Freu mich, euch kennenzulernen!";
+  }
+  function refresh() { if (!handEdit) prev.value = vorlage(); }
+  box.querySelectorAll("[data-f]").forEach(function (e) { e.addEventListener("input", refresh); e.addEventListener("change", refresh); });
+  prev.addEventListener("input", function () { handEdit = true; });
+  det.addEventListener("toggle", function () { if (det.open) { refresh(); cap("tribe_intro_vorlage_open"); } });
+
   function open() {
     box.hidden = false; box.classList.add("open"); document.body.style.overflow = "hidden";
-    if (started) { if (!sent) ta.focus(); return; }
+    if (started) return;
     started = true;
-    say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 500)
-      .then(function () { return say("Bei uns treffen sich Leute, die wirklich rausgehen: jeden Freitag Weekend Starter, dazu Dinner, Konzerte und spontane Abende.", 1100); })
-      .then(function () { return say("Magst du dich kurz vorstellen? Wer bist du, was machst du, und worauf hast du Lust? Wenn nicht, kannst du auch direkt rein.", 1000); })
-      .then(function () { form.hidden = false; ta.focus({ preventScroll: true }); log.scrollTop = log.scrollHeight; });
+    say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 450)
+      .then(function () { return say("Stell dich in der Gruppe gern kurz vor: wer du bist, was du machst und worauf du Lust hast. Dann kennen dich alle schon beim ersten Treffen 🙂", 800); })
+      .then(function () { form.hidden = false; log.scrollTop = log.scrollHeight; });
     cap("tribe_intro_open", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
   }
   function close() { box.classList.remove("open"); box.hidden = true; document.body.style.overflow = ""; }
@@ -96,45 +123,30 @@
   box.addEventListener("click", function (e) { if (e.target === box) close(); });
   addEventListener("keydown", function (e) { if (e.key === "Escape" && box.classList.contains("open")) close(); });
 
-  // Join without an intro: same original link and tracking as after the intro
-  box.querySelector(".ti-skip").addEventListener("click", function (ev) {
-    ev.preventDefault();
-    cap("tribe_intro_skip", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
+  // Opens the original link synchronously (popup blockers) - its own click handlers do the tracking.
+  function join(mitVorlage) {
+    cap("tribe_intro_join", { mit_vorlage: mitVorlage, cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
     passed = true; close();
     if (origin) origin.click();
-  });
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    var text = ta.value.trim(); err.textContent = "";
-    if (text.length < 15) { err.textContent = "Erzähl noch ein bisschen mehr, ein, zwei Sätze reichen."; return; }
-    btn.disabled = true; btn.textContent = "…";
-    var cta = origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join"));
-    fetch(SB + "/rest/v1/tribe_community_intro", {
-      method: "POST",
-      headers: { apikey: KEY, Authorization: "Bearer " + KEY, "Content-Type": "application/json", Prefer: "return=minimal" },
-      body: JSON.stringify({ stadt: city(), text: text, cta: (cta || "").slice(0, 40) || null, seite: String(SEITE).slice(0, 40),
-        utm_content: (q.get("utm_content") || "").slice(0, 80) || null, ueber_anzeige: !!q.get("fbclid") })
-    }).then(function (r) { if (!r.ok) throw 0; }).then(function () {
-      sent = true; form.hidden = true;
-      var m = document.createElement("div"); m.className = "ti-m me"; m.textContent = text; log.appendChild(m);
-      cap("tribe_intro_sent", { laenge: text.length, cta_location: cta });
-      return say("Danke dir! Freu mich, dich kennenzulernen.", 700)
-        .then(function () { return say("Eine Bitte: Stell dich in der Gruppe kurz vor, mit Name, was du machst und worauf du Lust hast. Dann kennen dich alle schon beim ersten Treffen.", 1100); })
-        .then(function () {
-          var go = document.createElement("a"); go.className = "ti-go"; go.href = origin ? origin.href : "#"; go.textContent = "Jetzt in die Community →";
-          go.addEventListener("click", function (ev) {
-            ev.preventDefault(); passed = true; close();
-            if (origin) origin.click();   // löst den Original-Link inkl. bisherigem Tracking aus
-          });
-          log.appendChild(go); log.scrollTop = log.scrollHeight; go.focus({ preventScroll: true });
-        });
-    }).catch(function () { err.textContent = "Das hat gerade nicht geklappt. Versuch es bitte noch einmal."; btn.disabled = false; btn.textContent = "Senden"; });
+    passed = false;
+  }
+  function copy(text) {
+    var ok = false;
+    try { prev.focus(); prev.select(); prev.setSelectionRange(0, text.length); ok = document.execCommand("copy"); } catch (e) {}
+    try { navigator.clipboard && navigator.clipboard.writeText(text); ok = true; } catch (e) {}
+    return ok;
+  }
+  box.querySelector(".ti-join").addEventListener("click", function (ev) { ev.preventDefault(); join(false); });
+  box.querySelector(".ti-copy").addEventListener("click", function (ev) {
+    ev.preventDefault();
+    var text = prev.value.trim() || vorlage();
+    cap("tribe_intro_copy", { kopiert: copy(text), platzhalter: /\[/.test(text) });
+    join(true);
   });
 
   // Vor allen anderen Klick-Handlern abfangen (Capture-Phase am Dokument)
   document.addEventListener("click", function (e) {
-    if (passed || OHNE_CHAT) return;
+    if (passed) return;
     var a = e.target.closest && e.target.closest("a[data-cta],a[data-join]");
     if (!a || !/chat\.whatsapp\.com/.test(a.href)) return;
     e.preventDefault(); e.stopImmediatePropagation();
