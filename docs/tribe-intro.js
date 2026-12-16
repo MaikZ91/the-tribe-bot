@@ -4,6 +4,7 @@
    Die Antwort landet in Supabase tribe_community_intro (anonym nur Einfügen). Erst danach kommt der
    WhatsApp-Knopf; der löst den ursprünglichen Link samt bisherigem Tracking aus (PostHog whatsapp_cta_click,
    Meta-Lead nur bei Anzeigen-Besuchern). PostHog: tribe_intro_open, tribe_intro_sent.
+   Ausnahme seit 16.12.2026: Besucher aus einer Anzeige (fbclid im Link) sehen keinen Chat, der Knopf geht direkt zu WhatsApp.
    Einbinden: <script src="…/tribe-intro.js" data-seite="v7-onepager" defer></script> */
 (function () {
   var me = document.currentScript, SEITE = (me && me.dataset.seite) || location.pathname;
@@ -14,6 +15,10 @@
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var q = new URLSearchParams(location.search);
   var passed = false, started = false, sent = false, origin = null;
+  // Seit 16.12.2026 (Maik): Besucher aus einer Anzeige (fbclid im Link) gehen ohne Chat direkt zu WhatsApp.
+  // Grund: 43 % brachen im Chat ab, und Meta bekam fuer sie keinen Beitritt gemeldet. Organisch bleibt der Chat.
+  var OHNE_CHAT = !!q.get("fbclid");
+  try { window.posthog && posthog.register({ intro_chat: OHNE_CHAT ? "aus_anzeige" : "an" }); } catch (e) {}
 
   function cap(ev, props) { try { window.posthog && posthog.capture(ev, Object.assign({ landing_variant: SEITE, stadt: city() }, props || {}), { send_instantly: true }); } catch (e) {} }
   function city() {
@@ -128,7 +133,7 @@
 
   // Vor allen anderen Klick-Handlern abfangen (Capture-Phase am Dokument)
   document.addEventListener("click", function (e) {
-    if (passed) return;
+    if (passed || OHNE_CHAT) return;
     var a = e.target.closest && e.target.closest("a[data-cta],a[data-join]");
     if (!a || !/chat\.whatsapp\.com/.test(a.href)) return;
     e.preventDefault(); e.stopImmediatePropagation();
