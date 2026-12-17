@@ -48,7 +48,7 @@ Der Creative Director entscheidet selbst und datenbasiert (`learnings.md`, `data
 - **Niemanden markieren** – keine @-Namen, User-Tags, Collabs, Foto-Credits.
 - Keine KI-Menschen als Kunden/Community, keine KI-Videos als echtes Shooting, keine Computerstimme, keine Kalt-DMs.
 - Nur ändern: `instagram_autopilot/`, `tribe_autopilot/`, `docs/`, `.claude/skills/`, Workflows `ig-autopilot-*` / `tribe-autopilot-post`. **Nie** `insta.py`, `whatsapp-bot.yml`, Secrets (IG_ACCESS_TOKEN/IG_USER_ID).
-- Tribe-Zugang läuft spätestens 02.11. ab – ab 26.10. Maik erinnern.
+- **Zugang seit 17.12.2026:** Der Tribe-Workflow postet mit einem Token des Systemnutzers „Flow“ (Ablauf: nie), hinterlegt als GitHub-Secret `IG_ACCESS_TOKEN`. Die Seite the_tribe.bi gehört dem Portfolio hack.your.life_express und ist Flow Media AI als Partner freigegeben (vollständige Kontrolle); @the_tribe.bi.ms = IG-ID `17841439206364243`. Kein Ablauf-Datum mehr zum Erinnern. Wird der Partnerzugriff oder der Systemnutzer entfernt, bricht das Posten ab.
 
 
 # Teil B – THE TRIBE
