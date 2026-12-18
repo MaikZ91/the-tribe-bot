@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 18.12. (12:10)
+- T66 „Heute ist Weekend Starter“ als neues Format **Gästeliste** (Design gaesteliste-gold, Vorlage `reel_templates/gaesteliste.py`): Liste füllt sich im Beat (Neue Leute · Connecten · Rausgehen · Feiern), echte Foto-Karten darüber, letzte Zeile „+1 ____“ offen. Neue Hook-Art **widmung-sende**: „Für die Person, die heute noch nichts vorhat.“ Musik Mixkit 864 A Night to Remember (house, 110 BPM), 12,1 s. Hypothese: Sende-Grund im Bild statt nur im Text hebt Sends über 0 %. Vergleich: story-balken Ø 200 / Watch 0,41 / Sends 0,2 %. https://www.instagram.com/reel/DhFmopKIYZz/
+
 ## Tribe – CD 04.12. (23:35)
 - T53 Weekend Starter im neuen Look (Dinner-for-6-Design: Schwarz, Inter Black, Gold #E2A77A), Frage-Hook „Freitag. Noch nichts vor?“, 12,6 s, 4 echte Community-Fotos mit je einem Wort. Variable: Design (neu vs. Kupfer-Flyer). Erster Post seit 03.11. – Vergleichswert T43 Reach 170 / Watch 0,40. Ab 05.12. wieder täglich 1 Post.
 
