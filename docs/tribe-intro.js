@@ -147,6 +147,17 @@
     join(true);
   });
 
+  // Android (Instagram/Facebook in-app browser): open the WhatsApp app directly instead of a web tab that often hangs.
+  // Bubble phase on the document, so the page's own tracking handlers on the link have already run (Maik, 18.12.2026).
+  document.addEventListener("click", function (e) {
+    if (!passed || !/Android/i.test(navigator.userAgent)) return;
+    var a = e.target.closest && e.target.closest("a[data-cta],a[data-join]");
+    var m = a && a.href.match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/);
+    if (!m || e.defaultPrevented) return;
+    e.preventDefault();
+    location.href = "intent://chat.whatsapp.com/" + m[1] + "#Intent;scheme=https;package=com.whatsapp;S.browser_fallback_url=" + encodeURIComponent(a.href) + ";end";
+  });
+
   // Vor allen anderen Klick-Handlern abfangen (Capture-Phase am Dokument)
   document.addEventListener("click", function (e) {
     if (passed) return;
