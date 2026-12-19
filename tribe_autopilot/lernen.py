@@ -53,6 +53,8 @@ def main():
         s = spec(r["post_id"])
         r = {**r, **{k: s.get(k) for k in ("design", "konzept", "feature") if s.get(k)}}
         r.setdefault("design", s.get("design") or ("alt-kupfer" if (r.get("local_date") or "") < SINCE else None))
+        if r.get("music") in (None, "original", "bed") and s.get("music"):
+            r["music"] = s["music"].split(" (")[0]   # echter Track aus der Spec statt "original"
         if isinstance(r.get("music"), str) and r["music"].startswith("track:"):
             r["music"] = r["music"][6:]
         rows.append(r)

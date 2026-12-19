@@ -1,6 +1,6 @@
-# Scoreboard THE TRIBE (Stand 2026-12-19T09:29+01:00)
+# Scoreboard THE TRIBE (Stand 2026-12-19T11:56+01:00)
 
-20 Posts mit Zahlen, davon 18 seit 2026-12-04 (neuer Look + Lernschleife).
+21 Posts mit Zahlen, davon 19 seit 2026-12-04 (neuer Look + Lernschleife).
 Sends = Shares/Reichweite (stärkstes Signal für Nicht-Follower), Watch = Ø Watchtime/Länge.
 Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nutzen.
 
@@ -9,81 +9,94 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 | Format | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | fertig-video | 2 | 416 | 0.49 | 0.0 % | 0.1 % | – |
+| story-balken | 2 | 211 | 0.40 | 0.2 % | 0.0 % | – |
 | raster-mosaik | 9 | 211 | – | 0.0 % | 0.0 % | 0.11 |
-| story-balken | 2 | 208 | 0.40 | 0.2 % | 0.0 % | – |
 | chat-pov | 1 | 108 | 0.39 | 0.0 % | 0.0 % | – |
 | wort-gesicht | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
 | kassenbon-beat | 1 | 106 | 0.42 | 0.0 % | 0.0 % | – |
 | dies-oder-das | 1 | 93 | 0.64 | 0.0 % | 0.0 % | – |
 | collage-polaroid-beat | 1 | 87 | 0.20 | 0.0 % | 0.0 % | – |
 | flip-uhr | 1 | 82 | 0.28 | 0.0 % | 1.2 % | – |
-| gaesteliste | 1 | 56 | 0.24 | 0.0 % | 0.0 % | – |
+| gaesteliste | 1 | 59 | 0.24 | 0.0 % | 0.0 % | – |
+| wort-fenster | 1 | 0.00 | – | – | – | – |
 
 ## Design / Look
 
 | Design / Look | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | alt-kupfer | 2 | 416 | 0.49 | 0.0 % | 0.1 % | – |
-| film-datum-gold | 2 | 208 | 0.40 | 0.2 % | 0.0 % | – |
+| film-datum-gold | 2 | 211 | 0.40 | 0.2 % | 0.0 % | – |
 | chat-dark-gold | 1 | 108 | 0.39 | 0.0 % | 0.0 % | – |
 | riesenwort-karte | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
 | bon-papier-gold | 1 | 106 | 0.42 | 0.0 % | 0.0 % | – |
 | split-gold-oder | 1 | 93 | 0.64 | 0.0 % | 0.0 % | – |
 | polaroid-blur-gold | 1 | 87 | 0.20 | 0.0 % | 0.0 % | – |
 | flipclock-gold | 1 | 82 | 0.28 | 0.0 % | 1.2 % | – |
-| gaesteliste-gold | 1 | 56 | 0.24 | 0.0 % | 0.0 % | – |
+| gaesteliste-gold | 1 | 59 | 0.24 | 0.0 % | 0.0 % | – |
+| wort-fenster-kupfer | 1 | 0.00 | – | – | – | – |
 
 ## Konzept
 
 | Konzept | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
-| Story von innen: Fortschrittsbalken oben, je Balken eine Foto-Karte mit Datumsstempel und einer Zeile, Ende Info-Karte | 1 | 320 | 0.41 | 0.3 % | 0.0 % | – |
+| Story von innen: Fortschrittsbalken oben, je Balken eine Foto-Karte mit Datumsstempel und einer Zeile, Ende Info-Karte | 1 | 322 | 0.41 | 0.3 % | 0.0 % | – |
 | Gruppenchat-POV: Nachrichten und echte Fotos ploppen im Beat in den Community-Chat, Ende: Heute ist Weekend Starter | 1 | 108 | 0.39 | 0.0 % | 0.0 % | – |
 | Hook-Frage auf Party-Selfie, dann sieben Foto-Karten mit goldenem Rahmen, je ein riesiges Wort im Beat (Rausgehen. Livemusik. Anstoßen. Tanzen. Quatschen. Lachen. Neue Leute.), Zähler 01/07, Endkarte 'Neu hier? Komm einfach mit.' | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
 | Café-Kassenbon druckt im Beat Zeile für Zeile (Kaffee: deine Wahl, Spaziergang + neue Leute inklusive, allein kommen erlaubt, Teilnahme kostenlos), oben echte Community-Fotos im Fenster, Stempel MORGEN · SO | 1 | 106 | 0.42 | 0.0 % | 0.0 % | – |
-| Story von innen mit Frage-Hook: oben Fortschrittsbalken, Hook 'Neu in der Stadt?' ab Frame 0, je Balken eine echte Community-Foto-Karte mit nummeriertem Stempel und einer Zeile (Niemand zum Ausgehen? → Hier findest du Leute. → Allein kommen? Gerne. → Jede Woche ist was los.), Ende 'Neu hier? Komm einfach mit.' + Sende-Grund | 1 | 96 | 0.40 | 0.0 % | 0.0 % | – |
+| Story von innen mit Frage-Hook: oben Fortschrittsbalken, Hook 'Neu in der Stadt?' ab Frame 0, je Balken eine echte Community-Foto-Karte mit nummeriertem Stempel und einer Zeile (Niemand zum Ausgehen? → Hier findest du Leute. → Allein kommen? Gerne. → Jede Woche ist was los.), Ende 'Neu hier? Komm einfach mit.' + Sende-Grund | 1 | 100 | 0.40 | 0.0 % | 0.0 % | – |
 | Umfrage im Beat: pro Runde eine Frage (Bar oder Club? Livemusik oder DJ? Rooftop oder Kneipe? Wandern oder Party?) mit zwei echten Community-Fotos übereinander, goldenes ODER-Badge, Karten leuchten im Beat nacheinander auf; Ende 'Egal was. Hauptsache nicht allein.' + Sende-Grund im Bild | 1 | 93 | 0.64 | 0.0 % | 0.0 % | – |
 | Collage baut sich auf, Zeilen poppen im Beat, dann ein Polaroid pro Beat, End-Polaroid mit Infos | 1 | 87 | 0.20 | 0.0 % | 0.0 % | – |
 | Klappziffern-Uhr läuft durch den Freitagabend (19:58 → 00:47), Ziffern klappen im Beat um, darunter je eine echte Foto-Karte mit einem Wort (Neue Leute. Connecten. Rausgehen. Feiern.), Ende: Weekend Starter + Sende-Grund | 1 | 82 | 0.28 | 0.0 % | 1.2 % | – |
-| Hook widmet das Reel einer Person, dann füllt sich eine schwarze Gästeliste im Beat (Neue Leute, Connecten, Rausgehen, Feiern mit goldenem Haken) unter wechselnden echten Foto-Karten; letzte Zeile '+1 ____' bleibt offen = die Person, der man das schickt. Ende: Weekend Starter + Community-CTA | 1 | 56 | 0.24 | 0.0 % | 0.0 % | – |
+| Hook widmet das Reel einer Person, dann füllt sich eine schwarze Gästeliste im Beat (Neue Leute, Connecten, Rausgehen, Feiern mit goldenem Haken) unter wechselnden echten Foto-Karten; letzte Zeile '+1 ____' bleibt offen = die Person, der man das schickt. Ende: Weekend Starter + Community-CTA | 1 | 59 | 0.24 | 0.0 % | 0.0 % | – |
+| Frage-Hook ab Frame 0 über echtem Gruppenfoto, dann Beat-Cut alle zwei Beats: neues Community-Foto in abgerundeter Karte, darunter ein großes Kupfer-Wort (KAFFEE. / LAUFEN. / QUATSCHEN. / NEUE LEUTE.) mit Zähler 1/4–4/4 und Blitz auf jedem Schnitt. Ende: Coffee-Walk-Karte ohne Uhrzeit + Sende-Kasten | 1 | 0.00 | – | – | – | – |
 
 ## Hook-Art
 
 | Hook-Art | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
-| ansage-heute | 1 | 320 | 0.41 | 0.3 % | 0.0 % | – |
+| ansage-heute | 1 | 322 | 0.41 | 0.3 % | 0.0 % | – |
 | uhrzeit | 2 | 262 | 0.41 | 0.0 % | 0.6 % | – |
-| frage | 2 | 238 | 0.32 | 0.0 % | 0.1 % | – |
+| frage | 3 | 159 | 0.32 | 0.0 % | 0.1 % | – |
 | pov-chat | 1 | 108 | 0.39 | 0.0 % | 0.0 % | – |
 | uhrzeit-frage | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
 | ankuendigung-bon | 1 | 106 | 0.42 | 0.0 % | 0.0 % | – |
-| frage-zielgruppe | 1 | 96 | 0.40 | 0.0 % | 0.0 % | – |
+| frage-zielgruppe | 1 | 100 | 0.40 | 0.0 % | 0.0 % | – |
 | umfrage | 1 | 93 | 0.64 | 0.0 % | 0.0 % | – |
-| widmung-sende | 1 | 56 | 0.24 | 0.0 % | 0.0 % | – |
+| widmung-sende | 1 | 59 | 0.24 | 0.0 % | 0.0 % | – |
 
 ## Musik
 
 | Musik | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
+| take-this-higher.mp3 | 2 | 416 | 0.49 | 0.0 % | 0.1 % | – |
+| mixkit:872 Gimme that Groove! | 1 | 322 | 0.41 | 0.3 % | 0.0 % | – |
 | bed | 9 | 211 | – | 0.0 % | 0.0 % | 0.11 |
-| original | 11 | 171 | 0.38 | 0.0 % | 0.1 % | – |
+| mixkit:777 | 1 | 108 | 0.39 | 0.0 % | 0.0 % | – |
+| mixkit:447 G Eazy Type | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
+| mixkit:1140 Funkee Monkeee | 1 | 106 | 0.42 | 0.0 % | 0.0 % | – |
+| mixkit:851 Me and You | 1 | 100 | 0.40 | 0.0 % | 0.0 % | – |
+| mixkit:972 One More Time | 1 | 93 | 0.64 | 0.0 % | 0.0 % | – |
+| mixkit:303 Party | 1 | 87 | 0.20 | 0.0 % | 0.0 % | – |
+| mixkit:674 House – Francisco Alvear | 1 | 82 | 0.28 | 0.0 % | 1.2 % | – |
+| mixkit:864 A Night to Remember – Michael Ramir C. | 1 | 59 | 0.24 | 0.0 % | 0.0 % | – |
+| mixkit:983 Cherry on Top – Michael Ramir C. | 1 | 0.00 | – | – | – | – |
 
 ## Thema
 
 | Thema | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | events | 1 | 390 | 0.43 | 0.0 % | 0.3 % | – |
-| coffee-walk | 2 | 213 | 0.41 | 0.2 % | 0.0 % | – |
 | community | 15 | 184 | 0.38 | 0.0 % | 0.1 % | 0.11 |
+| coffee-walk | 3 | 143 | 0.41 | 0.2 % | 0.0 % | – |
 | neu-in-der-stadt | 1 | 107 | 0.28 | 0.0 % | 0.0 % | – |
-| community-neu-hier | 1 | 96 | 0.40 | 0.0 % | 0.0 % | – |
+| community-neu-hier | 1 | 100 | 0.40 | 0.0 % | 0.0 % | – |
 
 ## Typ
 
 | Typ | n | Ø Reichweite | Ø Watch | Sends | Saves | Ø Follows |
 |---|---|---|---|---|---|---|
 | image | 9 | 211 | – | 0.0 % | 0.0 % | 0.11 |
-| reel | 11 | 171 | 0.38 | 0.0 % | 0.1 % | – |
+| reel | 12 | 158 | 0.38 | 0.0 % | 0.1 % | – |
 
 ## Top 5 (Reichweite)
 
@@ -91,12 +104,12 @@ Wenige Posts je Gruppe = Tendenz, keine Regel. Ab n ≥ 3 je Gruppe als Beleg nu
 - T39-beatcut-kennenlernabend: 390 · Hook „“ · fertig-video/alt-kupfer · https://www.instagram.com/reel/De7E4WUjueE/
 - TM08-mosaik-weekend-starter-k2: 373 · Hook „“ · raster-mosaik/None · https://www.instagram.com/p/DgkUfFXjE_I/
 - TM09-mosaik-weekend-starter-k1: 354 · Hook „“ · raster-mosaik/None · https://www.instagram.com/p/DgkU0XXDAmT/
-- T58-heute-coffee-walk-story: 320 · Hook „“ · story-balken/film-datum-gold · https://www.instagram.com/reel/DgmrthRhjSZ/
+- T58-heute-coffee-walk-story: 322 · Hook „“ · story-balken/film-datum-gold · https://www.instagram.com/reel/DgmrthRhjSZ/
 
 ## Flop 5 (Reichweite)
 
-- T64-neu-in-der-stadt-story: 96 · story-balken/film-datum-gold
 - T60-dies-oder-das: 93 · dies-oder-das/split-gold-oder
 - T55-weekend-starter-vorschau-polaroid: 87 · collage-polaroid-beat/polaroid-blur-gold
 - T61-heute-weekend-starter-flip-uhr: 82 · flip-uhr/flipclock-gold
-- T66-heute-weekend-starter-gaesteliste: 56 · gaesteliste/gaesteliste-gold
+- T66-heute-weekend-starter-gaesteliste: 59 · gaesteliste/gaesteliste-gold
+- T67-coffee-walk-vorschau-wort-fenster: 0 · wort-fenster/wort-fenster-kupfer

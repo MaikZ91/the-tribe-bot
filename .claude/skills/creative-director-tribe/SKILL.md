@@ -273,8 +273,13 @@ Aufnahme: Playwright 390×844, `deviceScaleFactor` 3, Uhrzeit per `page.clock.in
 - Nichts als Regel eintragen, was nicht belegt ist; Maiks ausdrückliche Vorgaben (Teil F) gehen immer vor.
 
 ## G6. Was die Zahlen gerade sagen (wird vom Creative Director gepflegt)
-Stand 06.12.2026 (Scoreboard, 13 Posts mit Zahlen, 11 davon im neuen Gold-Look):
-- **Vorn bleiben die alten Beat-Cut-Reels mit Menschen** (fertig-video, n=2: Ø 411 Reichweite, Watch 0,49; T49 mit Uhrzeit-Hook 435 / 0,54). Uhrzeit- und Frage-Hooks (435 / 387) liegen klar vor allen neuen Hook-Arten, n=1 je Hook → Tendenz.
-- **Neue Formate schwach:** chat-pov 75 (Watch 0,40), kassenbon-beat 57 (Watch 0,32, erst 1 Tag alt, nur Reels-Tab). Raster-Mosaik-Einzelbilder Ø 90 (n=9), keine Follows. Keine Regel ableiten, bevor je Format n ≥ 3.
-- **Sends überall 0 %.** Der Sende-Grund im Text allein reicht nicht; als Nächstes konkreter Anlass zum Weiterschicken im Bild selbst (Frage an eine bestimmte Person, Plan mit Tag + Ort).
-- **Als Nächstes testen:** story-balken (T58, Story-Optik soll Watch bis zum Ende ziehen), danach wieder Beat-Cut mit Menschen + Uhrzeit-Hook als Kontrolle (70/30: Bewährtes ausbauen). Ab dem 3. schwachen neuen Format eines im Raster statt nur im Reels-Tab posten, um den Reels-Tab-Effekt auszuschließen.
+Stand 19.12.2026 (Scoreboard, 21 Posts mit Zahlen, 19 seit 04.12.; T67 noch ohne Zahlen). Aktualisiert jeden Sonntag (geplante Aufgabe „Tribe Scoreboard Sonntag“).
+- **Vorn bleibt der Beat-Cut mit echten Menschen** (fertig-video/alt-kupfer, n=2: Ø 416 Reichweite, Watch 0,49 – T49 441, T39 390). Kein neues Format seit 04.12. kommt da heran.
+- **Einziger neuer Treffer: story-balken T58** „Heute ist Coffee Walk“ (322, Watch 0,41, einzige Sends 0,3 %). Dasselbe Format mit Frage-Hook (T64 „Neu in der Stadt?“) nur 100 → der Unterschied liegt eher am Anlass „heute“ als am Format.
+- **Die letzten neuen Formate fallen:** kassenbon 106 · wort-gesicht 107 · chat-pov 108 · dies-oder-das 93 · polaroid 87 · flip-uhr 82 · gaesteliste 59. Die Formatwechsel jede Woche bringen bisher nichts; n=1 je Format, also Tendenz.
+- **Hooks:** ansage-heute 322 (n=1) und uhrzeit Ø 262 (n=2) vor frage Ø 159 (n=3 – jetzt belegt: Frage-Hook ist Mittelfeld). widmung-sende 59 = schwächster Hook.
+- **Watch:** dies-oder-das hält am längsten (0,64), bekommt aber wenig Reichweite. Mitmach-Element hält, zieht aber keine neuen Leute.
+- **Sends praktisch 0 %** (nur T58 0,3 %), auch mit Sende-Grund im Bild (T66). Saves nur bei flip-uhr (1,2 %).
+- **Raster-Mosaik** (9 Bilder) Ø 211, einzige Follows (0,11/Post) – Profilwirkung, nicht Reichweite.
+- **Musik:** Die zwei Top-Reels laufen auf `take-this-higher.mp3`; sonst je Track n=1, keine Aussage (Scoreboard zeigt seit 19.12. den echten Track statt „original“).
+- **Als Nächstes (70/30):** 70 % = Beat-Cut mit Menschen + Ansage-heute- oder Uhrzeit-Hook, am Veranstaltungstag statt am Vortag. 30 % = höchstens ein neues Format pro Woche. T67 (wort-fenster, Frage-Hook, Vortag) am Sonntag auswerten: Wenn < 150, ist der Frage-Hook am Vortag raus.
