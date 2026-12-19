@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 19.12. (11:55)
+- T67 Coffee-Walk-Vorschau als neues Format **Wort-Fenster** (Design wort-fenster-kupfer, Vorlage `reel_templates/wort_fenster.py`): Frage-Hook „Sonntag schon was vor?“ ab Frame 0 über echtem Gruppenfoto, dann Beat-Cut alle 2 Beats (0,93 s) mit echten Fotos und großem Kupfer-Wort (KAFFEE. / LAUFEN. / QUATSCHEN. / NEUE LEUTE.), Zähler 1/4–4/4, Ende ohne Uhrzeit + Sende-Kasten „Schick das deiner Sonntags-Person.“ Musik Mixkit 983 Cherry on Top (happy, 129 BPM), 9,0 s. Variable: format. Hypothese (Scoreboard G6): Beat-Cut mit Menschen (alt-kupfer 416) schlägt Text-Formate (Gästeliste 56). https://www.instagram.com/reel/DhIKDUcIUOm/
+
 ## Tribe – CD 18.12. (12:10)
 - T66 „Heute ist Weekend Starter“ als neues Format **Gästeliste** (Design gaesteliste-gold, Vorlage `reel_templates/gaesteliste.py`): Liste füllt sich im Beat (Neue Leute · Connecten · Rausgehen · Feiern), echte Foto-Karten darüber, letzte Zeile „+1 ____“ offen. Neue Hook-Art **widmung-sende**: „Für die Person, die heute noch nichts vorhat.“ Musik Mixkit 864 A Night to Remember (house, 110 BPM), 12,1 s. Hypothese: Sende-Grund im Bild statt nur im Text hebt Sends über 0 %. Vergleich: story-balken Ø 200 / Watch 0,41 / Sends 0,2 %. https://www.instagram.com/reel/DhFmopKIYZz/
 
