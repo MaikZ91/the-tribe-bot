@@ -13,7 +13,7 @@ Follower: **1326** · Beiträge: 29
 | T58-heute-coffee-walk-story | story-balken | coffee-walk | ansage-heute | 330 | 455 | 6 | 0 | 0 | 1 | 0.415 | 340.3 |
 | TM03-mosaik-weekend-starter-k7 | raster-mosaik | community | None | 156 | 240 | 0 | 0 | 0 | 0 | – | 240.0 |
 | TM01-mosaik-weekend-starter-k9 | raster-mosaik | community | None | 151 | 220 | 2 | 0 | 0 | 0 | – | 226.0 |
-| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 164 | 257 | 1 | 0 | 0 | 0 | 0.565 | 203.4 |
+| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 165 | 260 | 1 | 0 | 0 | 0 | 0.564 | 205.7 |
 | TM04-mosaik-weekend-starter-k6 | raster-mosaik | community | None | 127 | 200 | 0 | 0 | 0 | 0 | – | 200.0 |
 | TM05-mosaik-weekend-starter-k5 | raster-mosaik | community | None | 127 | 197 | 0 | 0 | 0 | 0 | – | 197.0 |
 | TM02-mosaik-weekend-starter-k8 | raster-mosaik | community | None | 110 | 152 | 0 | 0 | 0 | 0 | – | 152.0 |
@@ -25,7 +25,8 @@ Follower: **1326** · Beiträge: 29
 | T56-heute-weekend-starter-chat | chat-pov | community | pov-chat | 109 | 152 | 0 | 0 | 0 | 0 | 0.382 | 105.0 |
 | T61-heute-weekend-starter-flip-uhr | flip-uhr | community | uhrzeit | 85 | 116 | 0 | 0 | 1 | 0 | 0.276 | 77.8 |
 | T55-weekend-starter-vorschau-polaroid | collage-polaroid-beat | community | frage | 90 | 125 | 1 | 0 | 0 | 0 | 0.2 | 76.8 |
-| T66-heute-weekend-starter-gaesteliste | gaesteliste | community | widmung-sende | 105 | 124 | 0 | 0 | 0 | 0 | 0.202 | 74.5 |
+| T66-heute-weekend-starter-gaesteliste | gaesteliste | community | widmung-sende | 105 | 124 | 0 | 0 | 0 | 0 | 0.201 | 74.5 |
+| T69-montag-neu-zoom-tunnel | zoom-tunnel | neu-in-der-stadt | uhrzeit | 0 | 0 | 0 | 0 | 0 | 0 | – | 0.0 |
 
 ## Pain-Ranking (Ø Interesse je Thema)
 
@@ -33,9 +34,9 @@ Follower: **1326** · Beiträge: 29
 |---|---|---|---|---|---|
 | events | 352.2 | 488.0 | 0.43 | 1 | – |
 | community | 272.7 | 290.4 | 0.37 | 15 | – |
-| coffee-walk | 194.3 | 256.5 | 0.47 | 4 | – |
+| coffee-walk | 194.9 | 257.2 | 0.47 | 4 | – |
 | community-neu-hier | 106.3 | 153.0 | 0.39 | 1 | – |
-| neu-in-der-stadt | 105.6 | 165.0 | 0.28 | 1 | – |
+| neu-in-der-stadt | 52.8 | 82.5 | 0.28 | 2 | – |
 
 **Stärkster Pain:** events  
 **Nächstes Tool bauen für:** events  
@@ -46,9 +47,9 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - TOP T49-beatcut-kennenlernabend: „“ · Ø 4.54 s von 8.38 s · Skip 59 · Reichweite 443
 - TOP T39-beatcut-kennenlernabend: „“ · Ø 3.54 s von 8.29 s · Skip 70.6 · Reichweite 391
 - TOP T58-heute-coffee-walk-story: „“ · Ø 4.95 s von 11.93 s · Skip 59 · Reichweite 330
-- FLOP T66-heute-weekend-starter-gaesteliste: „“ · Ø 2.44 s · Skip 86.9 · Reichweite 105
+- FLOP T69-montag-neu-zoom-tunnel: „“ · Ø – s · Skip 0 · Reichweite 0
+- FLOP T66-heute-weekend-starter-gaesteliste: „“ · Ø 2.44 s · Skip 87.9 · Reichweite 105
 - FLOP T55-weekend-starter-vorschau-polaroid: „“ · Ø 2.9 s · Skip 81.6 · Reichweite 90
-- FLOP T61-heute-weekend-starter-flip-uhr: „“ · Ø 3.24 s · Skip 75.9 · Reichweite 85
 
 ## Abstand zwischen Posts
 
@@ -57,7 +58,7 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Konto (heute)
 
-- reach: 773
+- reach: 804
 - profile_views: 24
 - accounts_engaged: 3
 - website_clicks: 2
@@ -66,14 +67,14 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach niche
 
-- None: 246.93 (n=22)
+- None: 236.29 (n=23)
 
 ## Ø Interesse nach format
 
 - fertig-video: 400.85 (n=2)
 - raster-mosaik: 353.44 (n=9)
 - story-balken: 223.30 (n=2)
-- beatcut-vollbild: 203.40 (n=1)
+- beatcut-vollbild: 205.70 (n=1)
 - dies-oder-das: 126.40 (n=1)
 - wort-fenster: 122.20 (n=1)
 - kassenbon-beat: 111.40 (n=1)
@@ -82,13 +83,14 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - flip-uhr: 77.80 (n=1)
 - collage-polaroid-beat: 76.80 (n=1)
 - gaesteliste: 74.50 (n=1)
+- zoom-tunnel: 0.00 (n=1)
 
 ## Ø Interesse nach hook_style
 
 - None: 353.44 (n=9)
-- ansage-heute: 271.85 (n=2)
-- uhrzeit: 263.65 (n=2)
+- ansage-heute: 273.00 (n=2)
 - frage: 183.73 (n=3)
+- uhrzeit: 175.77 (n=3)
 - umfrage: 126.40 (n=1)
 - ankuendigung-bon: 111.40 (n=1)
 - frage-zielgruppe: 106.30 (n=1)
@@ -100,9 +102,9 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 - events: 352.20 (n=1)
 - community: 272.73 (n=15)
-- coffee-walk: 194.33 (n=4)
+- coffee-walk: 194.90 (n=4)
 - community-neu-hier: 106.30 (n=1)
-- neu-in-der-stadt: 105.60 (n=1)
+- neu-in-der-stadt: 52.80 (n=2)
 
 ## Ø Interesse nach local_time
 
@@ -111,7 +113,7 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - 13:48: 470.00 (n=1)
 - 16:57: 449.50 (n=1)
 - 16:56: 352.20 (n=1)
-- 11:53: 271.85 (n=2)
+- 11:53: 273.00 (n=2)
 - 13:35: 240.00 (n=1)
 - 13:45: 235.80 (n=2)
 - 13:29: 226.00 (n=1)
@@ -126,8 +128,9 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - 12:12: 77.80 (n=1)
 - 16:34: 76.80 (n=1)
 - 12:06: 74.50 (n=1)
+- 11:59: 0.00 (n=1)
 
 ## Ø Interesse nach music
 
 - bed: 353.44 (n=9)
-- original: 173.18 (n=13)
+- original: 160.98 (n=14)
