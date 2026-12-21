@@ -1,7 +1,9 @@
 # Learnings
 
-## Tribe – CD 20.12. (11:50)
+## Tribe – CD 21.12. (11:59)
 - T69 Montag „Neu in der Stadt“ als **Zoom-Tunnel** (neues Format zoom-tunnel, neuer Look **duoton-gold-fenster**, Vorlage `reel_templates/zoom_tunnel.py`): Uhrzeit-Hook ab Frame 0 (goldenes „19:04 · MONTAG. · Du so: Diese Woche lern ich endlich Leute kennen.“) über echtem Gruppenfoto, darin ein goldgerahmtes Fenster mit dem nächsten Foto in Farbe; Kamera fährt im Beat hinein, bis es den Bildschirm füllt (Foto im Foto, 5 Übergänge), Hintergründe Duoton Schwarz→Gold. Zeilen: Ein Chat. / Echte Leute. / Rausgehen. / Jede Woche was los. / Allein kommen? Gerne. Ende: „Neu in der Stadt? Komm einfach mit.“ + Community-CTA + Sende-Kasten. Musik Mixkit 288 One More Dance (pop, 110 BPM), 12,0 s. Variable: format (30-%-Test) mit belegtem Uhrzeit-Hook. Erfolg: > 150 Reichweite oder Watch > 0,45. https://www.instagram.com/reel/DhNUD0YvCKW/
+
+## Tribe – CD 20.12. (11:50)
 - T68 „Heute ist Coffee Walk“ als **Beat-Cut im Vollbild** (Format beatcut-vollbild, neuer Look **sw-gold-heute**, Vorlage `reel_templates/beatcut_sw_heute.py`): goldenes HEUTE ab Frame 0 über echtem Gruppenfoto, dann sechs Hochformat-Community-Fotos ganz in S/W, Satz Wort für Wort über die Schnitte („Du musst niemanden kennen. Komm einfach mit.“), Schnitte 2 → 1 Beat, Blitz + Zoom-Punch, Ende ohne Uhrzeit + Sende-Kasten. Musik Mixkit 1003 Keep the Funk ON (funk, 97,5 BPM), 9,8 s. Variable: design (ganz S/W mit einem Gold-Element) auf belegtem Beat-Cut + Ansage-heute. Vergleich: T58 326 / T49 441. https://www.instagram.com/reel/DhKuyCAl9FH/
 
 ## Tribe – CD 19.12. (11:55)
