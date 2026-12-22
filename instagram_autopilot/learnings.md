@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 22.12. (11:57)
+- T70 „Zwischen den Jahren“ als **Zeitraffer-Abend** (neues Format zeitraffer-abend, neuer Look **farbe-gold-uhr**, Vorlage `reel_templates/zeitraffer_abend.py`): POV-Hook ab Frame 0 („POV: Feiertage. Alle sind weg. Du nicht.“), große goldene Uhr läuft von 19:00 bis 01:30, fünf Hochformat-Community-Fotos im Vollbild mit je einem Wort (Essen. Quatschen. Livemusik. Tanzen. Bis spät.), Ende „Allein? Musst du nicht.“ + Sende-Kasten. Musik mixkit:190 Electro Dreams, 9,5 s. Hypothese: Vollbild-Beat-Cut (Ø 417, T68 180) trägt, Fotos im Fenster nicht (T69 nur 55); neu getestet werden laufende Uhr und POV-Hook. Keine Events behauptet. https://www.instagram.com/reel/DhP42gKyDBX/
+
 ## Tribe – CD 21.12. (11:59)
 - T69 Montag „Neu in der Stadt“ als **Zoom-Tunnel** (neues Format zoom-tunnel, neuer Look **duoton-gold-fenster**, Vorlage `reel_templates/zoom_tunnel.py`): Uhrzeit-Hook ab Frame 0 (goldenes „19:04 · MONTAG. · Du so: Diese Woche lern ich endlich Leute kennen.“) über echtem Gruppenfoto, darin ein goldgerahmtes Fenster mit dem nächsten Foto in Farbe; Kamera fährt im Beat hinein, bis es den Bildschirm füllt (Foto im Foto, 5 Übergänge), Hintergründe Duoton Schwarz→Gold. Zeilen: Ein Chat. / Echte Leute. / Rausgehen. / Jede Woche was los. / Allein kommen? Gerne. Ende: „Neu in der Stadt? Komm einfach mit.“ + Community-CTA + Sende-Kasten. Musik Mixkit 288 One More Dance (pop, 110 BPM), 12,0 s. Variable: format (30-%-Test) mit belegtem Uhrzeit-Hook. Erfolg: > 150 Reichweite oder Watch > 0,45. https://www.instagram.com/reel/DhNUD0YvCKW/
 
