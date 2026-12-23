@@ -27,20 +27,21 @@ Follower: **1326** · Beiträge: 29
 | T61-heute-weekend-starter-flip-uhr | flip-uhr | community | uhrzeit | 91 | 122 | 0 | 0 | 1 | 0 | 0.269 | 81.2 |
 | T66-heute-weekend-starter-gaesteliste | gaesteliste | community | widmung-sende | 111 | 131 | 0 | 0 | 0 | 0 | 0.2 | 78.6 |
 | T70-zwischen-den-jahren-zeitraffer | zeitraffer-abend | community | pov | 48 | 80 | 0 | 0 | 0 | 0 | 0.722 | 68.9 |
-| T69-montag-neu-zoom-tunnel | zoom-tunnel | neu-in-der-stadt | uhrzeit | 62 | 72 | 1 | 0 | 0 | 0 | 0.318 | 49.4 |
+| T69-montag-neu-zoom-tunnel | zoom-tunnel | neu-in-der-stadt | uhrzeit | 63 | 72 | 1 | 0 | 0 | 0 | 0.313 | 49.2 |
+| T71-kalender-bis-24-feiertage | adventskalender | events | kontrast | 0 | 0 | 0 | 0 | 0 | 0 | – | 0.0 |
 
 ## Pain-Ranking (Ø Interesse je Thema)
 
 | Pain | Ø Interesse | Ø Views | Ø Watch-Ratio | Beiträge | Tool vorhanden |
 |---|---|---|---|---|---|
-| events | 352.2 | 488.0 | 0.43 | 1 | – |
 | community | 262.1 | 279.9 | 0.42 | 16 | – |
 | coffee-walk | 203.8 | 270.0 | 0.46 | 4 | – |
+| events | 176.1 | 244.0 | 0.43 | 2 | – |
 | community-neu-hier | 112.3 | 162.0 | 0.39 | 1 | – |
-| neu-in-der-stadt | 77.5 | 118.5 | 0.30 | 2 | – |
+| neu-in-der-stadt | 77.4 | 118.5 | 0.30 | 2 | – |
 
-**Stärkster Pain:** events  
-**Nächstes Tool bauen für:** events  
+**Stärkster Pain:** community  
+**Nächstes Tool bauen für:** community  
 _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Hooks: was hält, was nicht
@@ -48,9 +49,9 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - TOP T49-beatcut-kennenlernabend: „“ · Ø 4.54 s von 8.38 s · Skip 59 · Reichweite 443
 - TOP T39-beatcut-kennenlernabend: „“ · Ø 3.54 s von 8.29 s · Skip 70.6 · Reichweite 391
 - TOP T58-heute-coffee-walk-story: „“ · Ø 4.96 s von 11.93 s · Skip 58.7 · Reichweite 333
-- FLOP T69-montag-neu-zoom-tunnel: „“ · Ø 3.81 s · Skip 77.4 · Reichweite 62
+- FLOP T71-kalender-bis-24-feiertage: „“ · Ø – s · Skip 0 · Reichweite 0
+- FLOP T69-montag-neu-zoom-tunnel: „“ · Ø 3.75 s · Skip 79 · Reichweite 63
 - FLOP T70-zwischen-den-jahren-zeitraffer: „“ · Ø 6.84 s · Skip 85.2 · Reichweite 48
-- FLOP T66-heute-weekend-starter-gaesteliste: „“ · Ø 2.41 s · Skip 88.5 · Reichweite 111
 
 ## Abstand zwischen Posts
 
@@ -68,7 +69,7 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach niche
 
-- None: 234.50 (n=24)
+- None: 225.11 (n=25)
 
 ## Ø Interesse nach format
 
@@ -85,13 +86,14 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - flip-uhr: 81.20 (n=1)
 - gaesteliste: 78.60 (n=1)
 - zeitraffer-abend: 68.90 (n=1)
-- zoom-tunnel: 49.40 (n=1)
+- zoom-tunnel: 49.20 (n=1)
+- adventskalender: 0.00 (n=1)
 
 ## Ø Interesse nach hook_style
 
 - None: 355.78 (n=9)
 - ansage-heute: 284.10 (n=2)
-- uhrzeit: 193.37 (n=3)
+- uhrzeit: 193.30 (n=3)
 - frage: 189.80 (n=3)
 - umfrage: 126.40 (n=1)
 - frage-zielgruppe: 112.30 (n=1)
@@ -100,14 +102,15 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - pov-chat: 105.00 (n=1)
 - widmung-sende: 78.60 (n=1)
 - pov: 68.90 (n=1)
+- kontrast: 0.00 (n=1)
 
 ## Ø Interesse nach pain
 
-- events: 352.20 (n=1)
 - community: 262.08 (n=16)
 - coffee-walk: 203.78 (n=4)
+- events: 176.10 (n=2)
 - community-neu-hier: 112.30 (n=1)
-- neu-in-der-stadt: 77.50 (n=2)
+- neu-in-der-stadt: 77.40 (n=2)
 
 ## Ø Interesse nach local_time
 
@@ -132,9 +135,10 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - 12:12: 81.20 (n=1)
 - 12:06: 78.60 (n=1)
 - 11:57: 68.90 (n=1)
-- 11:59: 49.40 (n=1)
+- 11:59: 49.20 (n=1)
+- 11:56: 0.00 (n=1)
 
 ## Ø Interesse nach music
 
 - bed: 355.78 (n=9)
-- original: 161.73 (n=15)
+- original: 151.61 (n=16)
