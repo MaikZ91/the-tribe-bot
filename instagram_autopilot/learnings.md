@@ -445,6 +445,13 @@
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
 
+### Tribe T71 · 23.12.2026 · „Der Kalender hört bei 24 auf. Bielefeld nicht.“ (Adventskalender)
+- Link: https://www.instagram.com/reel/DhSdigjRvd2/ · 13,0 s · Format adventskalender · Design kalendertuer-gold-3d · Hook-Art kontrast · Musik Mixkit 836 Let's Move (house, 120 BPM).
+- Konzept: Kalenderwand mit Community-Gesichtern, dann gehen im Beat die Türen 25, 26, 27 und 31 auf, je Tür ein echtes Event. Vorlage `reel_templates/adventskalender.html` + `.js` (Playwright, Rendern unter 1 Minute).
+- Mittwoch ohne Weekend-Starter-Vorschau: Freitag ist der 25.12., der Termin ist nicht bestätigt.
+- Daten-Fund: In `events.json` (Repo productiontools) stehen die Café-Europa-Termine am falschen Tag (Tujamo 23.12. statt 25.12., Christmas Afterparty 25.12. statt 30.12.). Café-Europa-Events vor jedem Post auf cafeeuropa.de prüfen.
+- Hypothese: konkreter Feiertags-Nutzen bringt > 150 Reichweite oder erste Sends. T70 „Zwischen den Jahren“ stand am 22.12. bei 44. Zahl folgt.
+
 ### Tribe T56 · 04.12.2026 · „Heute ist Weekend Starter“ (Chat-POV)
 - Link: https://www.instagram.com/reel/Dgi2D1WiIB8/ · 11,9 s · Format chat-pov · Design chat-dark-gold · Hook-Art pov-chat („Freitag, 19:04.“ + Gruppenchat) · Musik Mixkit 777 (mood/party, 129 BPM).
 - Konzept: Gruppenchat, in den im Takt Nachrichten und echte Community-Fotos ploppen („Bin neu hier und kenn noch keinen“ → „Heute ist Weekend Starter!“), Endkarte mit Community-CTA und Sende-Grund („Schick das der Person, die mitkommt“).
