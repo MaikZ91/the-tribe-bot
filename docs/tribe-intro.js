@@ -6,13 +6,16 @@
    Gilt gleich für Anzeigen- und Profil-Besucher. Der Knopf löst den Original-Link samt Tracking aus
    (PostHog whatsapp_cta_click, Meta-Lead nur bei Anzeigen-Besuchern).
    PostHog: tribe_intro_open, tribe_intro_vorlage_open, tribe_intro_copy, tribe_intro_join (mit_vorlage).
-   Einbinden: <script src="…/tribe-intro.js" data-seite="v7-onepager" defer></script> */
+   Einbinden: <script src="…/tribe-intro.js" data-seite="v7-onepager" defer></script>
+   data-direkt="1" (Maik, 23.12.2026): Beitreten-Knöpfe gehen ohne Fenster direkt zu WhatsApp; das Fenster öffnet sich
+   nur noch über [data-vorstellen] mit aufgeklappter Vorlage. Die Begrüßung steht dann auf der Seite selbst. */
 (function () {
   var me = document.currentScript, SEITE = (me && me.dataset.seite) || location.pathname;
   var AVATAR = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "assets/maik-avatar.webp";
   var LOGO = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "blinddate/logo-klein.png";
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var q = new URLSearchParams(location.search);
+  var DIREKT = !!(me && me.dataset.direkt === "1");
   var passed = false, started = false, origin = null;
   function cap(ev, props) { try { window.posthog && posthog.capture(ev, Object.assign({ landing_variant: SEITE, stadt: city() }, props || {}), { send_instantly: true }); } catch (e) {} }
   function city() {
@@ -111,10 +114,16 @@
   prev.addEventListener("input", function () { handEdit = true; });
   det.addEventListener("toggle", function () { if (det.open) { refresh(); cap("tribe_intro_vorlage_open"); } });
 
-  function open() {
+  function open(hilfe) {
     box.hidden = false; box.classList.add("open"); document.body.style.overflow = "hidden";
     if (started) return;
     started = true;
+    if (hilfe) {
+      form.hidden = false; det.open = true;
+      say("Füll kurz aus, was du magst. Dann kopierst du den Text und fügst ihn in der Gruppe ein 🙂", 300);
+      cap("tribe_intro_open", { cta_location: "vorstellen" });
+      return;
+    }
     form.hidden = false;   // Knopf sofort sichtbar (Maik, 16.12.2026); die Begruessung tippt sich darueber ein
     say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 450)
       .then(function () { return say("Stell dich in der Gruppe gern kurz vor: wer du bist, was du machst und worauf du Lust hast. Dann kennen dich alle schon beim ersten Treffen 🙂", 800); })
@@ -150,7 +159,7 @@
   // Android (Instagram/Facebook in-app browser): open the WhatsApp app directly instead of a web tab that often hangs.
   // Bubble phase on the document, so the page's own tracking handlers on the link have already run (Maik, 18.12.2026).
   document.addEventListener("click", function (e) {
-    if (!passed || !/Android/i.test(navigator.userAgent)) return;
+    if ((!passed && !DIREKT) || !/Android/i.test(navigator.userAgent)) return;
     var a = e.target.closest && e.target.closest("a[data-cta],a[data-join]");
     var m = a && a.href.match(/chat\.whatsapp\.com\/([A-Za-z0-9]+)/);
     if (!m || e.defaultPrevented) return;
@@ -160,7 +169,9 @@
 
   // Vor allen anderen Klick-Handlern abfangen (Capture-Phase am Dokument)
   document.addEventListener("click", function (e) {
-    if (passed) return;
+    var h = DIREKT && e.target.closest && e.target.closest("[data-vorstellen]");
+    if (h) { e.preventDefault(); origin = document.getElementById("join"); open(true); return; }
+    if (passed || DIREKT) return;
     var a = e.target.closest && e.target.closest("a[data-cta],a[data-join]");
     if (!a || !/chat\.whatsapp\.com/.test(a.href)) return;
     e.preventDefault(); e.stopImmediatePropagation();
