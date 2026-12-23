@@ -1,0 +1,41 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Osw;src:url(../fonts/Oswald.ttf);font-weight:200 700}
+*{box-sizing:border-box;margin:0}body{width:1080px;height:1920px;background:#050403;overflow:hidden;font-family:Inter;color:#fff}
+#st{position:absolute;inset:0;perspective:1700px;overflow:hidden;background:radial-gradient(circle at 50% 40%,#2a1c12,#050403 75%)}
+#wall{position:absolute;left:60px;top:-30px;width:960px;display:grid;grid-template-columns:repeat(3,300px);gap:30px;transform-style:preserve-3d}
+.w{position:relative;width:300px;height:450px;background:#000;transform-style:preserve-3d;box-shadow:0 0 0 3px #e2a77a,0 18px 40px #000}
+.w img{position:absolute;width:100%;height:100%;object-fit:cover}
+.d{position:absolute;inset:0;transform-origin:0 50%;display:flex;align-items:center;justify-content:center;font:700 150px Osw;color:#e2a77a;background:linear-gradient(120deg,#241911,#0f0a07);border:3px solid #e2a77a;backface-visibility:visible}
+.sc{position:absolute;inset:0;background:#050403;overflow:hidden;perspective:2000px}
+.sc .im{position:absolute;left:0;top:0;width:1080px;overflow:hidden}.sc .im img{width:100%;height:100%;object-fit:cover;filter:saturate(.92)}
+.sc .im:after{content:"";position:absolute;inset:0;background:linear-gradient(#0008,transparent 22%,transparent 62%,#050403 99%)}
+.big{position:absolute;inset:0;transform-origin:0 50%;background:repeating-linear-gradient(90deg,#0000 0 178px,#0005 178px 182px),linear-gradient(115deg,#3a281b,#140d08 70%);border:14px solid #e2a77a;display:flex;align-items:center;justify-content:center}
+.big b{font:700 760px/1 Osw;color:#e2a77a;text-shadow:0 14px 50px #000}.big i{position:absolute;right:70px;top:930px;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffe2c4,#b0713f);box-shadow:0 8px 16px #000}
+.tx{position:absolute;left:70px;right:120px}.day{font:700 210px/1 Osw;color:#e2a77a}.nm{font:900 92px/1.04 Inter;letter-spacing:-2px;margin-top:18px}.wo{font:600 50px/1.3 Osw;margin-top:24px;letter-spacing:1px}
+#hd{position:absolute;left:70px;top:84px;display:flex;align-items:center;gap:22px;font:600 34px Osw;letter-spacing:4px;text-shadow:0 2px 10px #000}#hd img{height:70px}
+#fo{position:absolute;left:70px;top:178px;font:400 25px Inter;opacity:.8;text-shadow:0 2px 8px #000}
+#hk{position:absolute;left:0;right:0;top:560px;height:900px;background:linear-gradient(transparent,#000d 22%,#000d 78%,transparent)}#hk div{position:absolute;left:70px;font:900 126px/1.04 Inter;letter-spacing:-4px}
+#en{position:absolute;inset:0;background:#000}
+</style><div id=st><div id=wall></div></div><div id=tp style="position:absolute;left:0;top:0;width:1080px;height:330px;background:linear-gradient(#000e 45%,transparent)"></div><div id=hk><div id=h1 style="top:190px">Der Kalender<br>hört bei 24 auf.</div><div id=h2 style="top:485px;color:#e2a77a">Bielefeld nicht.</div></div>
+<div id=scs></div><div id=en></div><div id=fo>Fotos: aus der Community</div><div id=hd><img src="../../docs/blinddate/logo.png">THE TRIBE · BIELEFELD</div><script>
+const B=.4992,HK=5*B,L=4*B,I='../images/';
+const P=['party-selfie-1','rooftop-vier','dj-solo-sw','gitarre-live','dinner-restaurant','party-rock-geste','club-drei-freunde','dinner-tischrunde-halle','rooftop-gruppe','selfie-drei-schwarz','dj-pult-gruppe','bar-happy-hour-selfie'];
+wall.innerHTML=P.map((p,i)=>`<div class=w><img src="${I+p}.jpg"><div class=d>${13+i}</div></div>`).join('');
+const E=[['25','FR','Tujamo','Cafe Europa · 23 Uhr','club-drei-freunde',800],['26','SA','Can Ozan','Lokschuppen · 20 Uhr','gitarre-live',1130],['27','SO','extrem Tanzbar','Spiegelzelt, Ravensberger Park · 17 Uhr','party-selfie-1',850],['31','DO','Silvestika','Forum Bielefeld · 22 Uhr','party-rock-geste',1130]];
+scs.innerHTML=E.map(e=>`<div class=sc><div class=im style="top:${e[5]<900?250:0}px;height:${e[5]}px"><img src="${I+e[4]}.jpg"></div><div class=tx style="top:${e[5]<900?e[5]+220:e[5]-40}px"><div class=day>${e[1]} ${e[0]}.</div><div class=nm>${e[2]}</div><div class=wo>${e[3]}</div></div><div class=big><b>${e[0]}</b><i></i></div></div>`).join('');
+en.innerHTML=`<div class=tx style="top:470px"><div id=e1 class=nm style="font-size:128px;letter-spacing:-4px">Wer kommt<br>mit?</div><div id=e2 class=wo style="font-size:58px">Find Leute zum Mitgehen.</div><div id=e3 class=nm style="font-size:62px;color:#e2a77a;letter-spacing:-1px;margin-top:40px">Community · Link in Bio</div><div id=e4 style="margin-top:80px;border:3px solid #fff8;border-radius:26px;padding:38px;font:400 40px Inter">Schick das deiner Feiertags-Begleitung.</div></div>`;
+const c=x=>Math.min(1,Math.max(0,x)),o=x=>1-(1-c(x))**3,bk=x=>{x=c(x);return 1+2.3*(x-1)**3+1.3*(x-1)**2};
+const S=[...document.querySelectorAll('.sc')],D=[...document.querySelectorAll('.w .d')];
+window.T=HK+4*L+5*B;window.go=t=>{
+ tp.style.display=st.style.display=hk.style.display=t<HK+.3?'':'none';
+ wall.style.transform=`translateZ(${60+t*70}px) translateY(${-40*t}px) rotateY(${-7+t*4}deg) rotateX(${4-t}deg)`;
+ D.forEach((d,i)=>d.style.transform=`rotateY(${-112*Math.max(i<9?1:0,bk((t-(i-9)*B*.5-.05)/.45))}deg)`);
+ h2.style.opacity=o((t-2*B)/.12);h2.style.transform=`scale(${1.25-.25*o((t-2*B)/.18)})`;h2.style.transformOrigin='0 50%';
+ S.forEach((s,k)=>{const a=HK+k*L,u=t-a+.22;s.style.display=u>=0&&t<a+L+.3?'':'none';
+  s.style.transform=`translateX(${1080*(1-o(u/.22))}px)`;
+  const v=t-a-.14,q=bk(v/.5);s.children[2].style.transform=`rotateY(${-118*q}deg)`;s.children[2].style.filter=`brightness(${1-.6*c(q)})`;
+  s.children[0].firstChild.style.transform=`scale(${1.12-.05*c(v/1.9)})`;
+  [...s.children[1].children].forEach((x,j)=>{const w=o((v-.12-j*.09)/.2);x.style.opacity=w;x.style.transform=`translateY(${50*(1-w)}px)`})});
+ const z=t-HK-4*L;en.style.display=z>=0?'':'none';fo.style.display=z>=0?'none':'';[e1,e2,e3,e4].forEach((x,j)=>{x.style.opacity=o((z-[0,.8,1.4,2][j]*B)/.2)});
+}
+</script>
