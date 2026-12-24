@@ -445,6 +445,11 @@
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
 
+### Tribe T72 · 24.12.2026 · „Das beste Geschenk passt unter keinen Baum.“ (Geschenk-Baum)
+- Link: https://www.instagram.com/reel/DhVBkPLyNdr/ · 12,5 s · Reel + Story, 11:50 Uhr · Format geschenk-baum · Design geschenkband-gold-fotobaum · Hook-Art aussage · Musik Mixkit 911 Let's All Dance This Christmas (christmas, 120 BPM).
+- Konzept: Community-Foto als Geschenk mit goldener Schleife, die im Beat aufgeht, dann „Erst Fremde. Dann ein Abend. Dann noch einer. Jetzt Freunde.“, am Ende Weihnachtsbaum aus zehn Community-Fotos. Vorlage `reel_templates/geschenk_baum.html` + `.js`. Von Maik am 23.12. freigegeben.
+- Hypothese: persönlicher Sende-Grund („Schick das der Person, die dein Jahr besser gemacht hat“) bringt erste Sends oder > 150 Reichweite. Zahl folgt. Vortag T71: 57 Reichweite.
+
 ### Tribe T71 · 23.12.2026 · „Der Kalender hört bei 24 auf. Bielefeld nicht.“ (Adventskalender)
 - Link: https://www.instagram.com/reel/DhSdigjRvd2/ · 13,0 s · Format adventskalender · Design kalendertuer-gold-3d · Hook-Art kontrast · Musik Mixkit 836 Let's Move (house, 120 BPM).
 - Konzept: Kalenderwand mit Community-Gesichtern, dann gehen im Beat die Türen 25, 26, 27 und 31 auf, je Tür ein echtes Event. Vorlage `reel_templates/adventskalender.html` + `.js` (Playwright, Rendern unter 1 Minute).
