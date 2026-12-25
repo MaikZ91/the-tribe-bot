@@ -61,7 +61,8 @@ def measure(path):
     a = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
                                      capture_output=True, check=True).stdout, np.float32)
     dur = len(a) / sr
-    rms = np.sqrt(np.convolve(a ** 2, np.ones(sr // 2) / (sr // 2), "valid")[:: sr // 4])   # 0,25-s-Raster
+    cs = np.concatenate(([0.0], np.cumsum(a.astype(np.float64) ** 2)))                     # running mean, fast
+    rms = np.sqrt(np.maximum(0, cs[sr // 2:] - cs[:-(sr // 2)]) / (sr // 2))[:: sr // 4]   # 0,25-s-Raster
     win = 60                                                                                 # 15 s
     start = float(np.argmax([rms[j:j + win].mean() for j in range(max(1, len(rms) - win))]) * 0.25)
     seg = a[int(start * sr): int((start + 20) * sr)]
