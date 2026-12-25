@@ -445,6 +445,13 @@
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
 
+### Tribe T73 · 25.12.2026 · „20:15. Du so: noch ein Film?“ (Beat-Cut, S/W springt in Farbe)
+- 11,0 s · Reel + Story · Format beatcut-vollbild · Design sw-kippt-in-farbe · Hook-Art uhrzeit · Musik Mixkit 129 House Vibes (house, 120 BPM). Permalink in `state.json`.
+- Konzept: goldene Uhrzeit über schwarz-weißem Kneipen-Selfie, auf den Beat wird dasselbe Foto farbig, dann „WER IST NOCH HIER? SCHREIB UNS REIN.“ über fünf Community-Fotos. Vorlage `reel_templates/beatcut_farbe_feiertag.py`.
+- Freitag ohne „Heute ist Weekend Starter“: Termin am 25.12. nicht bestätigt, darum kein Treffen angekündigt.
+- Hypothese: Die vier neuen Formate T69 bis T72 lagen bei 57 bis 78, darum zurück zum belegten Beat-Cut (T68 195, Watch 0,56). Getestet wird nur der Look. Erfolg: > 150 Reichweite oder Watch > 0,50. Zahl folgt.
+- Technik: `musik_holen.py` misst den Takt jetzt in rund 1 s statt über 90 s.
+
 ### Tribe T72 · 24.12.2026 · „Das beste Geschenk passt unter keinen Baum.“ (Geschenk-Baum)
 - Link: https://www.instagram.com/reel/DhVBkPLyNdr/ · 12,5 s · Reel + Story, 11:50 Uhr · Format geschenk-baum · Design geschenkband-gold-fotobaum · Hook-Art aussage · Musik Mixkit 911 Let's All Dance This Christmas (christmas, 120 BPM).
 - Konzept: Community-Foto als Geschenk mit goldener Schleife, die im Beat aufgeht, dann „Erst Fremde. Dann ein Abend. Dann noch einer. Jetzt Freunde.“, am Ende Weihnachtsbaum aus zehn Community-Fotos. Vorlage `reel_templates/geschenk_baum.html` + `.js`. Von Maik am 23.12. freigegeben.
