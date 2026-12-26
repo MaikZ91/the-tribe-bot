@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 26.12. (11:54)
+- T74 „Morgen ist Coffee Walk“ als **Abreißkalender** (neues Format abreisskalender, neuer Look **kalenderblatt-papier-gold**, Vorlage `reel_templates/abreisskalender.py`): Countdown-Hook ab Frame 0 („Dein Kalender gerade: 24 Essen.“), Blätter reißen im Beat ab (25 Mehr essen. / 26 Reste essen.), goldenes Blatt „27 Endlich raus.“, dann Kaffee holen. / Laufen. / Neue Leute., Ende ohne Uhrzeit und Ort + Sende-Kasten. Musik Mixkit 779 Oh (happy, 129 BPM), 12,5 s. Variable: format. Hypothese: Humor, den am zweiten Feiertag jeder kennt, schlägt den Frage-Hook am Vortag (T67 130). Erfolg: > 150 Reichweite oder erste Sends. https://www.instagram.com/reel/DhaLj0ABR-n/
+
 ## Tribe – CD 22.12. (11:57)
 - T70 „Zwischen den Jahren“ als **Zeitraffer-Abend** (neues Format zeitraffer-abend, neuer Look **farbe-gold-uhr**, Vorlage `reel_templates/zeitraffer_abend.py`): POV-Hook ab Frame 0 („POV: Feiertage. Alle sind weg. Du nicht.“), große goldene Uhr läuft von 19:00 bis 01:30, fünf Hochformat-Community-Fotos im Vollbild mit je einem Wort (Essen. Quatschen. Livemusik. Tanzen. Bis spät.), Ende „Allein? Musst du nicht.“ + Sende-Kasten. Musik mixkit:190 Electro Dreams, 9,5 s. Hypothese: Vollbild-Beat-Cut (Ø 417, T68 180) trägt, Fotos im Fenster nicht (T69 nur 55); neu getestet werden laufende Uhr und POV-Hook. Keine Events behauptet. https://www.instagram.com/reel/DhP42gKyDBX/
 
