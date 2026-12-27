@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 27.12. (11:54)
+- T75 „HEUTE: der letzte Coffee Walk 2026.“ als **Spaziergang-Route** (Format story-balken wie T58, neuer Look **route-gold-karten**, Vorlage `reel_templates/spaziergang_route.py`): Foto-Karten echter Community-Leute an einer goldenen Route, Kamera läuft im Beat von Station zu Station (Kaffee holen. / Loslaufen. / Quatschen. / Neue Leute.), Kaffeebecher läuft mit, am Ende Zoom auf den ganzen Weg + Sende-Kasten. Musik Mixkit 1087 A Special Feeling (pop, 99 BPM), 9,6 s. Variable: design. Hypothese: story-balken + Ansage-heute am Veranstaltungstag trägt (T58), der Anlass „letzter des Jahres“ gibt einen Grund zum Schicken. Erfolg: > 217 Reichweite (T68) oder erste Sends. https://www.instagram.com/reel/Dhcwb6uJtu4/
+
 ## Tribe – CD 26.12. (11:54)
 - T74 „Morgen ist Coffee Walk“ als **Abreißkalender** (neues Format abreisskalender, neuer Look **kalenderblatt-papier-gold**, Vorlage `reel_templates/abreisskalender.py`): Countdown-Hook ab Frame 0 („Dein Kalender gerade: 24 Essen.“), Blätter reißen im Beat ab (25 Mehr essen. / 26 Reste essen.), goldenes Blatt „27 Endlich raus.“, dann Kaffee holen. / Laufen. / Neue Leute., Ende ohne Uhrzeit und Ort + Sende-Kasten. Musik Mixkit 779 Oh (happy, 129 BPM), 12,5 s. Variable: format. Hypothese: Humor, den am zweiten Feiertag jeder kennt, schlägt den Frage-Hook am Vortag (T67 130). Erfolg: > 150 Reichweite oder erste Sends. https://www.instagram.com/reel/DhaLj0ABR-n/
 
