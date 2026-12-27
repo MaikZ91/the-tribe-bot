@@ -10,37 +10,38 @@ Follower: **1330** · Beiträge: 29
 | T49-beatcut-kennenlernabend | fertig-video | community | uhrzeit | 443 | 577 | 2 | 0 | 0 | 0 | 0.542 | 449.5 |
 | TM06-mosaik-weekend-starter-k4 | raster-mosaik | community | None | 224 | 366 | 3 | 0 | 0 | 0 | – | 375.0 |
 | T58-heute-coffee-walk-story | story-balken | coffee-walk | ansage-heute | 342 | 467 | 6 | 0 | 0 | 1 | 0.419 | 349.8 |
-| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 217 | 332 | 3 | 0 | 0 | 0 | 0.547 | 263.8 |
+| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 219 | 337 | 3 | 0 | 0 | 0 | 0.542 | 266.8 |
 | TM03-mosaik-weekend-starter-k7 | raster-mosaik | community | None | 157 | 243 | 0 | 0 | 0 | 0 | – | 243.0 |
 | TM01-mosaik-weekend-starter-k9 | raster-mosaik | community | None | 152 | 225 | 2 | 0 | 0 | 0 | – | 231.0 |
 | TM04-mosaik-weekend-starter-k6 | raster-mosaik | community | None | 128 | 204 | 0 | 0 | 0 | 0 | – | 204.0 |
 | TM05-mosaik-weekend-starter-k5 | raster-mosaik | community | None | 129 | 202 | 0 | 0 | 0 | 0 | – | 202.0 |
+| T74-coffee-walk-vorschau-abreisskalender | abreisskalender | community | countdown | 146 | 214 | 3 | 0 | 0 | 0 | 0.449 | 161.6 |
 | TM02-mosaik-weekend-starter-k8 | raster-mosaik | community | None | 112 | 159 | 0 | 0 | 0 | 0 | – | 159.0 |
-| T67-coffee-walk-vorschau-wort-fenster | wort-fenster | coffee-walk | frage | 132 | 198 | 3 | 0 | 0 | 0 | 0.451 | 150.2 |
-| T74-coffee-walk-vorschau-abreisskalender | abreisskalender | community | countdown | 134 | 193 | 3 | 0 | 0 | 0 | 0.45 | 146.4 |
+| T67-coffee-walk-vorschau-wort-fenster | wort-fenster | coffee-walk | frage | 132 | 199 | 3 | 0 | 0 | 0 | 0.449 | 150.7 |
 | T60-dies-oder-das | dies-oder-das | community | umfrage | 99 | 152 | 0 | 1 | 0 | 0 | 0.638 | 128.6 |
+| T72-weihnachten-geschenk-baum | geschenk-baum | community | aussage | 125 | 183 | 1 | 0 | 0 | 0 | 0.353 | 125.8 |
 | T64-neu-in-der-stadt-story | story-balken | community-neu-hier | frage-zielgruppe | 130 | 181 | 0 | 0 | 0 | 0 | 0.374 | 124.3 |
-| T72-weihnachten-geschenk-baum | geschenk-baum | community | aussage | 124 | 180 | 1 | 0 | 0 | 0 | 0.357 | 124.2 |
-| T73-feiertag-beatcut-farbe | beatcut-vollbild | community | uhrzeit | 130 | 175 | 0 | 0 | 0 | 0 | 0.41 | 123.4 |
+| T73-feiertag-beatcut-farbe | beatcut-vollbild | community | uhrzeit | 130 | 176 | 0 | 0 | 0 | 0 | 0.407 | 123.8 |
 | T57-coffee-walk-kassenbon | kassenbon-beat | coffee-walk | ankuendigung-bon | 107 | 153 | 1 | 0 | 0 | 0 | 0.428 | 111.4 |
 | T59-neu-hier-wort-gesicht | wort-gesicht | neu-in-der-stadt | uhrzeit-frage | 111 | 165 | 0 | 0 | 0 | 0 | 0.28 | 105.6 |
 | T56-heute-weekend-starter-chat | chat-pov | community | pov-chat | 109 | 152 | 0 | 0 | 0 | 0 | 0.382 | 105.0 |
-| T71-kalender-bis-24-feiertage | adventskalender | events | kontrast | 102 | 138 | 1 | 0 | 0 | 1 | 0.373 | 102.3 |
+| T71-kalender-bis-24-feiertage | adventskalender | events | kontrast | 103 | 140 | 1 | 0 | 0 | 1 | 0.368 | 103.3 |
+| T66-heute-weekend-starter-gaesteliste | gaesteliste | community | widmung-sende | 118 | 143 | 0 | 0 | 0 | 0 | 0.211 | 86.6 |
 | T55-weekend-starter-vorschau-polaroid | collage-polaroid-beat | community | frage | 94 | 137 | 1 | 0 | 0 | 0 | 0.222 | 85.5 |
-| T66-heute-weekend-starter-gaesteliste | gaesteliste | community | widmung-sende | 117 | 141 | 0 | 0 | 0 | 0 | 0.213 | 85.5 |
 | T61-heute-weekend-starter-flip-uhr | flip-uhr | community | uhrzeit | 94 | 126 | 0 | 0 | 1 | 0 | 0.272 | 84.0 |
-| T70-zwischen-den-jahren-zeitraffer | zeitraffer-abend | community | pov | 69 | 102 | 0 | 0 | 0 | 0 | 0.581 | 80.6 |
-| T69-montag-neu-zoom-tunnel | zoom-tunnel | neu-in-der-stadt | uhrzeit | 84 | 100 | 2 | 0 | 0 | 0 | 0.339 | 71.0 |
+| T70-zwischen-den-jahren-zeitraffer | zeitraffer-abend | community | pov | 69 | 103 | 0 | 0 | 0 | 0 | 0.575 | 81.1 |
+| T69-montag-neu-zoom-tunnel | zoom-tunnel | neu-in-der-stadt | uhrzeit | 86 | 103 | 2 | 0 | 0 | 0 | 0.331 | 72.5 |
+| T75-letzter-coffee-walk-route | story-balken | community | ansage-heute | 0 | 0 | 0 | 0 | 0 | 0 | – | 0.0 |
 
 ## Pain-Ranking (Ø Interesse je Thema)
 
 | Pain | Ø Interesse | Ø Views | Ø Watch-Ratio | Beiträge | Tool vorhanden |
 |---|---|---|---|---|---|
-| community | 246.2 | 270.1 | 0.41 | 19 | – |
-| coffee-walk | 218.8 | 287.5 | 0.46 | 4 | – |
+| community | 234.8 | 257.9 | 0.41 | 20 | – |
+| coffee-walk | 219.7 | 289.0 | 0.46 | 4 | – |
 | community-neu-hier | 124.3 | 181.0 | 0.37 | 1 | – |
-| events | 102.3 | 138.0 | 0.37 | 1 | – |
-| neu-in-der-stadt | 88.3 | 132.5 | 0.31 | 2 | – |
+| events | 103.3 | 140.0 | 0.37 | 1 | – |
+| neu-in-der-stadt | 89.0 | 134.0 | 0.31 | 2 | – |
 
 **Stärkster Pain:** community  
 **Nächstes Tool bauen für:** community  
@@ -50,10 +51,10 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 - TOP T49-beatcut-kennenlernabend: „“ · Ø 4.54 s von 8.38 s · Skip 59 · Reichweite 443
 - TOP T58-heute-coffee-walk-story: „“ · Ø 5.0 s von 11.93 s · Skip 58.8 · Reichweite 342
-- TOP T68-heute-coffee-walk-beatcut-sw: „“ · Ø 5.38 s von 9.83 s · Skip 64 · Reichweite 217
-- FLOP T69-montag-neu-zoom-tunnel: „“ · Ø 4.07 s · Skip 74.7 · Reichweite 84
-- FLOP T70-zwischen-den-jahren-zeitraffer: „“ · Ø 5.5 s · Skip 82.7 · Reichweite 69
-- FLOP T61-heute-weekend-starter-flip-uhr: „“ · Ø 3.19 s · Skip 75 · Reichweite 94
+- TOP T68-heute-coffee-walk-beatcut-sw: „“ · Ø 5.33 s von 9.83 s · Skip 64.2 · Reichweite 219
+- FLOP T75-letzter-coffee-walk-route: „“ · Ø – s · Skip 0 · Reichweite 0
+- FLOP T69-montag-neu-zoom-tunnel: „“ · Ø 3.97 s · Skip 75.6 · Reichweite 86
+- FLOP T70-zwischen-den-jahren-zeitraffer: „“ · Ø 5.45 s · Skip 82.9 · Reichweite 69
 
 ## Abstand zwischen Posts
 
@@ -62,61 +63,61 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Konto (heute)
 
-- reach: 1056
-- profile_views: 29
-- accounts_engaged: 8
+- reach: 695
+- profile_views: 17
+- accounts_engaged: 4
 - website_clicks: 2
 - follows_and_unfollows: None
 - follower_cities: Bielefeld, Nordrhein-Westfalen (794), Münster, Nordrhein-Westfalen (116), Gütersloh, Nordrhein-Westfalen (17), Herford, Nordrhein-Westfalen (16), Steinhagen, Nordrhein-Westfalen (16), Berlin, Berlin (15), Detmold, Nordrhein-Westfalen (15), Werther, Nordrhein-Westfalen (14)
 
 ## Ø Interesse nach niche
 
-- None: 220.60 (n=27)
+- None: 213.60 (n=28)
 
 ## Ø Interesse nach format
 
 - fertig-video: 449.50 (n=1)
 - raster-mosaik: 362.78 (n=9)
-- story-balken: 237.05 (n=2)
-- beatcut-vollbild: 193.60 (n=2)
-- wort-fenster: 150.20 (n=1)
-- abreisskalender: 146.40 (n=1)
+- beatcut-vollbild: 195.30 (n=2)
+- abreisskalender: 161.60 (n=1)
+- story-balken: 158.03 (n=3)
+- wort-fenster: 150.70 (n=1)
 - dies-oder-das: 128.60 (n=1)
-- geschenk-baum: 124.20 (n=1)
+- geschenk-baum: 125.80 (n=1)
 - kassenbon-beat: 111.40 (n=1)
 - wort-gesicht: 105.60 (n=1)
 - chat-pov: 105.00 (n=1)
-- adventskalender: 102.30 (n=1)
+- adventskalender: 103.30 (n=1)
+- gaesteliste: 86.60 (n=1)
 - collage-polaroid-beat: 85.50 (n=1)
-- gaesteliste: 85.50 (n=1)
 - flip-uhr: 84.00 (n=1)
-- zeitraffer-abend: 80.60 (n=1)
-- zoom-tunnel: 71.00 (n=1)
+- zeitraffer-abend: 81.10 (n=1)
+- zoom-tunnel: 72.50 (n=1)
 
 ## Ø Interesse nach hook_style
 
 - None: 362.78 (n=9)
-- ansage-heute: 306.80 (n=2)
-- uhrzeit: 181.97 (n=4)
-- countdown: 146.40 (n=1)
+- ansage-heute: 205.53 (n=3)
+- uhrzeit: 182.45 (n=4)
+- countdown: 161.60 (n=1)
 - umfrage: 128.60 (n=1)
+- aussage: 125.80 (n=1)
 - frage-zielgruppe: 124.30 (n=1)
-- aussage: 124.20 (n=1)
-- frage: 117.85 (n=2)
+- frage: 118.10 (n=2)
 - ankuendigung-bon: 111.40 (n=1)
 - uhrzeit-frage: 105.60 (n=1)
 - pov-chat: 105.00 (n=1)
-- kontrast: 102.30 (n=1)
-- widmung-sende: 85.50 (n=1)
-- pov: 80.60 (n=1)
+- kontrast: 103.30 (n=1)
+- widmung-sende: 86.60 (n=1)
+- pov: 81.10 (n=1)
 
 ## Ø Interesse nach pain
 
-- community: 246.19 (n=19)
-- coffee-walk: 218.80 (n=4)
+- community: 234.83 (n=20)
+- coffee-walk: 219.67 (n=4)
 - community-neu-hier: 124.30 (n=1)
-- events: 102.30 (n=1)
-- neu-in-der-stadt: 88.30 (n=2)
+- events: 103.30 (n=1)
+- neu-in-der-stadt: 89.05 (n=2)
 
 ## Ø Interesse nach local_time
 
@@ -124,29 +125,29 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 - 13:54: 661.00 (n=1)
 - 13:48: 483.00 (n=1)
 - 16:57: 449.50 (n=1)
-- 11:53: 306.80 (n=2)
+- 11:53: 308.30 (n=2)
 - 13:35: 243.00 (n=1)
 - 13:45: 240.30 (n=2)
 - 13:29: 231.00 (n=1)
 - 13:38: 204.00 (n=1)
 - 13:42: 202.00 (n=1)
 - 13:32: 159.00 (n=1)
-- 11:55: 150.20 (n=1)
-- 11:54: 146.40 (n=1)
+- 11:55: 150.70 (n=1)
 - 13:50: 128.60 (n=1)
+- 11:50: 125.80 (n=1)
 - 14:09: 124.30 (n=1)
-- 11:50: 124.20 (n=1)
-- 12:01: 123.40 (n=1)
+- 12:01: 123.80 (n=1)
 - 12:53: 111.40 (n=1)
 - 00:07: 105.00 (n=1)
-- 11:56: 102.30 (n=1)
+- 11:56: 103.30 (n=1)
+- 12:06: 86.60 (n=1)
 - 16:34: 85.50 (n=1)
-- 12:06: 85.50 (n=1)
 - 12:12: 84.00 (n=1)
-- 11:57: 80.60 (n=1)
-- 11:59: 71.00 (n=1)
+- 11:57: 81.10 (n=1)
+- 11:54: 80.80 (n=2)
+- 11:59: 72.50 (n=1)
 
 ## Ø Interesse nach music
 
 - bed: 362.78 (n=9)
-- original: 149.51 (n=18)
+- original: 142.94 (n=19)
