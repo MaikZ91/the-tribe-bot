@@ -243,7 +243,7 @@ Der Creative Director ist kein Vorlagen-Abspieler. Vorlagen, Referenzen und Idee
 
 ## G2. Ideen-Pools (erweitern, nicht abarbeiten)
 **Hook-Formate:** POV („POV: Du bist neu in Bielefeld und es ist Freitag“) · Frage an eine Gruppe („Neu in Münster?“) · Kontrast „Freitag allein vs. Freitag mit uns“ (nur echte Bilder) · Zahl/Countdown (nur echte Zahlen) · „Things you didn't know“-Liste · Text-Sturm (Wörter im Beat) · Gesicht + ein Wort · Kommentar-Antwort („Wie läuft so ein Abend ab?“) · Fake-Chat/WhatsApp-Nachricht („Wer kommt heute mit?“) · Wetter/Zeit („23:47. Du so: noch ein Bier?“) · „Stell dir vor …“ · Umfrage-Hook („Bier oder Aperol?“) · Rätsel („Wo ist das?“).
-**Formate & Schnitte:** Collage → Polaroid im Beat (Maiks Stil) · Zeitraffer-Abend 19:00→02:00 · Split-Screen · Typo-Schnitt Wort für Wort · Kachelraster geht an wie Fenster · Ticket wird abgerissen · Zoom durch Fotos (Foto im Foto) · Stop-Motion aus Fotos · Flyer wird lebendig · Story-Format mit Fortschrittsbalken (gebaut: `reel_templates/story_balken.py`, T58, Zahlen offen) · Liste „5 Gründe, Freitag rauszugehen“ · Karte mit glühenden Orten · Zeitungs-/Magazin-Cover · Beat-Cut S/W mit einem Gold-Wort im Vollbild (gebaut: `reel_templates/beatcut_sw_heute.py`, T68, Zahlen offen) · Bildschirm-Chat (chat-pov T56, schwach: 75 / Watch 0,40) · Kassenbon im Beat (T57, schwach: 57 / Watch 0,32) · Raster-Mosaik (TM01–09, schwach: Ø 90) · Gästeliste füllt sich (T66, schwach: 103 / Watch 0,18) · Wort-Fenster-Karte (T67, schwach: 101) · Before/after des Abends (Anfang/Ende derselben Runde) · Countdown 3-2-1 · Karussell-Story mit Cliffhanger auf Folie 1.
+**Formate & Schnitte:** Collage → Polaroid im Beat (Maiks Stil) · Zeitraffer-Abend 19:00→02:00 · Split-Screen · Typo-Schnitt Wort für Wort · Kachelraster geht an wie Fenster · Ticket wird abgerissen · Zoom durch Fotos (Foto im Foto) · Stop-Motion aus Fotos · Flyer wird lebendig · Story-Format mit Fortschrittsbalken (gebaut: `reel_templates/story_balken.py`, T58 342, mit Frage-Hook T64 nur 130) · Liste „5 Gründe, Freitag rauszugehen“ · Karte mit glühenden Orten · Zeitungs-/Magazin-Cover · Beat-Cut S/W mit einem Gold-Wort im Vollbild (gebaut: `reel_templates/beatcut_sw_heute.py`, T68 219 / Watch 0,54) · Bildschirm-Chat (chat-pov T56, schwach: 75 / Watch 0,40) · Kassenbon im Beat (T57, schwach: 57 / Watch 0,32) · Raster-Mosaik (TM01–09, Ø 221) · Gästeliste füllt sich (T66, schwach: 103 / Watch 0,18) · Wort-Fenster-Karte (T67, schwach: 132) · Zoom-Tunnel Foto im Foto (T69, schwach: 86 / Watch 0,33) · Zeitraffer-Abend mit laufender Uhr (T70, schwach: 69, aber Watch 0,57) · Adventskalender mit 3D-Türen und echten Events (T71, schwach: 103, aber 1 Send) · Geschenk mit Schleife + Fotobaum (T72, schwach: 125) · Beat-Cut S/W kippt in Farbe (T73 130 / Watch 0,41) · Abreißkalender mit Countdown-Humor (T74 146 / Watch 0,45 nach einem Tag) · Kamerafahrt an einer Route (T75, Zahlen offen) · Before/after des Abends (Anfang/Ende derselben Runde) · Countdown 3-2-1 · Karussell-Story mit Cliffhanger auf Folie 1.
 **Designs:** Gold-Schwarz-Fenster · Polaroid auf Blur · Vollbild-Duoton (Gold/Schwarz) · Zeitungspapier/Collage-Cutouts · großes Outline-Typo · Neon-Glow (sparsam, nur als Test) · Film-Look mit Korn + Datumsstempel · Ticket/Flyer · S/W mit einem Gold-Element · Sticker-/Scrapbook. Neue Looks ausprobieren ist erwünscht, solange Logo, Gold #E2A77A oder Schwarz als Wiedererkennung bleibt.
 
 **App im Content (Maik, 04.12.2026: „Ich habe ja auch eine coole App … bau die in deinen Content ein“).** Die App (`docs/tribe/`, live unter https://maikz91.github.io/the-tribe-bot/tribe/) ist ein eigener Format-Strang, vor allem an den freien Tagen Mo/Di/Do und als Baustein in Weekend-Starter-/Coffee-Walk-Reels (z. B. letzte Szene „Ort & Uhrzeit: App + Community“). Datenlage: reine App-Reels waren schwach (T24 81, T35 59), App-Karussells mit Menschen gut (Ø 331) → **App nie allein, immer mit echten Community-Fotos gemischt; Menschen im ersten Frame.** Ideen:
@@ -273,15 +273,39 @@ Aufnahme: Playwright 390×844, `deviceScaleFactor` 3, Uhrzeit per `page.clock.in
 - Nichts als Regel eintragen, was nicht belegt ist; Maiks ausdrückliche Vorgaben (Teil F) gehen immer vor.
 
 ## G6. Was die Zahlen gerade sagen (wird vom Creative Director gepflegt)
-Stand 20.12.2026 abends (Scoreboard, 22 Posts mit Zahlen, 20 seit 04.12.; T68 noch ohne Zahlen, Auswertung nächsten Sonntag). Aktualisiert jeden Sonntag (geplante Aufgabe „Tribe Scoreboard Sonntag“).
-- **Vorn bleibt der Beat-Cut mit echten Menschen** (fertig-video/alt-kupfer, n=2: Ø 416, Watch 0,48 – T49 441, T39 390). Seit 04.12. kein neues Format darüber.
-- **Bester neuer Post bleibt story-balken T58** „Heute ist Coffee Walk“ (326, Watch 0,41, einzige Sends 0,3 %). Dasselbe Format mit Frage-Hook (T64) nur 108 → der Anlass „heute“ trägt, nicht das Format.
-- **Frage-Hook am Vortag ist raus:** T67 wort-fenster „Sonntag schon was vor?“ 101, Watch 0,46 (< 150, Schwelle aus der Vorwoche). Frage-Hooks gesamt Ø 193 (n=3) = Mittelfeld.
-- **Neue Formate der letzten zwei Wochen fallen alle unter 110:** gaesteliste 103 (Watch 0,18, schwächste Watch) · wort-fenster 101 · dies-oder-das 93 · polaroid 88 · flip-uhr 83 · kassenbon 106 · chat-pov 108 · wort-gesicht 108. Wöchentlicher Formatwechsel bringt bisher nichts.
-- **Hooks:** ansage-heute 326 (n=1) und uhrzeit Ø 262 (n=2) vorn; widmung-sende 103 und umfrage 93 hinten.
-- **Watch:** dies-oder-das hält am längsten (0,63), wort-fenster 0,46 – beides ohne Reichweite.
-- **Sends praktisch 0 %** (nur T58 0,3 %), auch mit Sende-Kasten im Bild (T66, T67). Saves nur flip-uhr (1,2 %).
-- **Raster-Mosaik** Ø 211, einzige Follows (0,11/Post) – Profilwirkung.
-- **Musik:** take-this-higher Ø 416 (n=2), sonst n=1 je Track – keine Aussage.
-- **Läuft gerade (T68, 20.12.):** belegter Beat-Cut im Vollbild + Ansage-heute am Veranstaltungstag, getestet wird nur der Look „sw-gold-heute“ (ganz S/W, ein goldenes HEUTE). Vergleich: T58 326 / T49 441.
-- **Als Nächstes (70/30):** 70 % = Beat-Cut mit Menschen im Vollbild + Ansage-heute oder Uhrzeit-Hook, am Veranstaltungstag (Fr Weekend Starter, So Coffee Walk). Vorschau-Tage (Mi, Sa) ohne Frage-Hook, lieber Uhrzeit-/Countdown-Hook. 30 % = höchstens ein neues Format pro Woche.
+Stand 27.12.2026 abends (Zahlen von 11:55 Uhr; 28 Posts im Scoreboard, 27 mit Zahlen). T75 lief erst heute und steht mit 0 im Scoreboard, es drückt dort die Schnitte von story-balken und ansage-heute; unten ist es herausgerechnet. Aktualisiert jeden Sonntag (geplante Aufgabe „Tribe Scoreboard Sonntag“).
+
+**Achtung beim Vergleichen:** Reichweite wächst über Tage nach (T68: 180 → 195 → 219, T58: 326 → 342). Junge Posts nicht direkt gegen alte stellen. Feiertagswoche = Sonderlage.
+
+**Was trägt**
+- **Veranstaltungstag + „HEUTE“** bleibt die beste Kombination seit dem Neustart: T58 342, T68 219 (Ø 280, n=2, Tendenz).
+- **Beat-Cut mit echten Menschen im Vollbild:** T49 443 (Watch 0,54), T68 219 (0,54), T73 130 (0,41). Der Schnitt hält die Leute, die Reichweite kommt mit dem Anlass: ohne Treffen am selben Tag (T73) nur 130.
+- **Thema Coffee Walk** Ø 200 (n=4, belegt) vor Community-Reels ohne Termin.
+- **Raster-Mosaik** Ø 221 (n=9, belegt), einzige gemessene Follows (0,11 je Post). Einzelbilder bleiben trotzdem aus (Maik: nur Reels).
+
+**Tests der Woche (Hypothese gegen Ergebnis)**
+| Post | Getestet | Ziel | Ergebnis | Urteil |
+|---|---|---|---|---|
+| T68 | Look S/W mit goldenem HEUTE | Vergleich T58 / T49 | 219 · Watch 0,54 | gut, bester Reel-Wert seit T58 |
+| T69 | Format Zoom-Tunnel | > 150 oder Watch > 0,45 | 86 · 0,33 | verfehlt |
+| T70 | laufende Uhr + POV-Hook | kein Zahlenziel | 69 · 0,57 | wenig Reichweite, aber starke Watch |
+| T71 | 3D-Kalendertüren mit echten Events | > 150 oder erste Sends | 103 · 0,37 · 1 Send | über den Send knapp erreicht |
+| T72 | Geschenk + Fotobaum | > 150 oder erste Sends | 125 · 0,35 | verfehlt |
+| T73 | Look S/W kippt in Farbe | > 150 oder Watch > 0,50 | 130 · 0,41 | verfehlt |
+| T74 | Abreißkalender mit Countdown-Hook | > 150 oder erste Sends | 146 · 0,45 nach einem Tag | knapp darunter, bestes neues Format der Woche |
+
+**Hooks:** ansage-heute Ø 280 (n=2) · uhrzeit Ø 188 (n=4, belegt, aber von T49 mit 443 getragen; T61, T69 und T73 lagen bei 86 bis 130) · countdown 146 (n=1) · frage Ø 113 (n=2) · kontrast 103, umfrage 99, pov 69 (je n=1).
+**Watch:** dies-oder-das 0,64 · zeitraffer-abend 0,57 · Beat-Cut mit HEUTE 0,54. Hohe Watch allein brachte bisher keine Reichweite.
+**Sends/Saves:** weiter fast null. Sends nur T58 (0,3 %) und T71 (1,0 %, ein einziger Send). T71 zeigte konkrete Events mit Ort und Uhrzeit; ob das der Grund war, ist offen. Der Sende-Kasten allein bringt nichts.
+**Musik:** jeder Reel-Track n=1, keine Aussage möglich.
+
+**Was nicht trägt**
+- Jede Woche mehrere neue Formate: T69 bis T72 lagen bei 69 bis 125. Letzte Woche waren es fünf neue Formate statt eines, also gegen die eigene Vorgabe.
+- „Neu in der Stadt“ als Reel: Ø 98 (n=2, Tendenz).
+- Fotos klein im Fenster (T69, auch Polaroid T55 mit 94).
+
+**Als Nächstes (70/30)**
+- 70 %: Beat-Cut im Vollbild + HEUTE am Veranstaltungstag (Fr Weekend Starter, So Coffee Walk), nur wenn der Termin feststeht.
+- 30 %: höchstens **ein** neues Element pro Woche. Erster Test: konkrete Events mit Ort und Uhrzeit (Idee aus T71) im belegten Vollbild-Beat-Cut statt in Kalendertüren. Ziel: > 150 Reichweite oder mindestens 2 Sends.
+- Vorschau-Tag: Countdown-Humor (T74) einmal wiederholen, damit n=2 entsteht.
+- T75 (Route + HEUTE) nächsten Sonntag gegen T58 (342) und T68 (219) auswerten. Ziel war > 217 oder erste Sends.
