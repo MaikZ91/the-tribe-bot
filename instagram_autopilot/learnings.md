@@ -454,6 +454,11 @@
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
 
+### Tribe T77 · 29.12.2026 · „Silvester: Essen oder feiern?“ (Dies oder das)
+- Link: https://www.instagram.com/reel/Dhh7FD2oc7N/ · 12,1 s · Format dies-oder-das · Design wahl-farbe-gold · Hook-Art umfrage · Musik Mixkit 113 House Fest (house, 123 BPM).
+- Konzept: vier Silvester-Fragen im Beat mit je zwei Community-Fotos; das gewählte Foto bleibt groß und farbig, das andere wird klein und schwarz-weiß. Vorlage `reel_templates/dies_oder_das_silvester.py`. Kein Tribe-Treffen angekündigt, weil keins feststeht.
+- Hypothese: Dies-oder-das hatte mit T60 die beste Watch (0,64), aber nur 99 Reichweite. Mit Anlass (zwei Tage vor Silvester) soll beides kommen. Erfolg: Watch > 0,50 und > 150 Reichweite oder erste Sends. Zahl folgt.
+
 ### Tribe T73 · 25.12.2026 · „20:15. Du so: noch ein Film?“ (Beat-Cut, S/W springt in Farbe)
 - 11,0 s · Reel + Story · Format beatcut-vollbild · Design sw-kippt-in-farbe · Hook-Art uhrzeit · Musik Mixkit 129 House Vibes (house, 120 BPM). Permalink in `state.json`.
 - Konzept: goldene Uhrzeit über schwarz-weißem Kneipen-Selfie, auf den Beat wird dasselbe Foto farbig, dann „WER IST NOCH HIER? SCHREIB UNS REIN.“ über fünf Community-Fotos. Vorlage `reel_templates/beatcut_farbe_feiertag.py`.
