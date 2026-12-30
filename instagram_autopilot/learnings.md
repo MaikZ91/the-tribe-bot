@@ -454,6 +454,12 @@
 - Tribe (@the_tribe.bi.ms): 1307 Follower (Δ 0), kein neuer Post seit T52 (03.11.); die Autopilot-Läufe ohne bereitliegende Specs haben nichts veröffentlicht.
 - Hypothese: Stillstand der Follower folgt direkt aus 11 Tagen ohne Post; erster neuer Post = Mini-Doku Kernsatz (Dating) bzw. Community-Reel (Tribe).
 
+### Tribe T78 · 30.12.2026 · „Vorsatz 2027“ (Vorsatz-Liste)
+- Link: https://www.instagram.com/reel/DhkevZZhGIs/ · 12,5 s · Reel + Story, 11:53 Uhr · Format vorsatz-liste · Design checkliste-gold-strich · Hook-Art liste-humor · Musik Mixkit 858 Too Hot (funk, 120 BPM).
+- Konzept: „Mehr Sport“ (hält bis 9. Januar) und „Weniger Handy“ (hält bis 0:01 Uhr) werden im Beat durchgestrichen, „Öfter rausgehen“ bekommt den goldenen Haken. Danach vier Fotos im Vollbild-Beat-Cut. Vorlage `reel_templates/vorsatz_liste.py`.
+- Mittwoch ohne Weekend-Starter-Vorschau: Der Freitag ist der 1.1., der Termin ist nicht bestätigt.
+- Hypothese: Humor mit Kalender-Anlass lief bei T74 gut (194, Watch 0,48). Erfolg: > 194 Reichweite, Watch > 0,48 oder erste Sends. Zahl folgt.
+
 ### Tribe T77 · 29.12.2026 · „Silvester: Essen oder feiern?“ (Dies oder das)
 - Link: https://www.instagram.com/reel/Dhh7FD2oc7N/ · 12,1 s · Format dies-oder-das · Design wahl-farbe-gold · Hook-Art umfrage · Musik Mixkit 113 House Fest (house, 123 BPM).
 - Konzept: vier Silvester-Fragen im Beat mit je zwei Community-Fotos; das gewählte Foto bleibt groß und farbig, das andere wird klein und schwarz-weiß. Vorlage `reel_templates/dies_oder_das_silvester.py`. Kein Tribe-Treffen angekündigt, weil keins feststeht.
