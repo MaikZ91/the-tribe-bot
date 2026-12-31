@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 31.12. (11:55)
+- T79 „HEUTE, 23:59. Wer steht neben dir?“ als **Mitternachts-Countdown** (neues Format countdown-ziffer, neuer Look **doppelfoto-gold-band**, Vorlage `reel_templates/countdown_mitternacht.py`): zwei ganze Community-Fotos übereinander, dazwischen ein Band mit goldener Ziffer 10 bis 1 im Beat (Noch zehn Sekunden. / Alle zählen laut mit. / Keiner steht allein da. / Jetzt.), dann Blitz, goldenes 2027 mit Konfetti, „Nie wieder allein los.“ + Sende-Kasten. Musik mixkit:1012 (party, 123 BPM), 11,7 s. Variable: design. Kein Treffen am 1.1. angekündigt (nicht bestätigt). Erfolg: > 200 Reichweite oder erste Sends. https://www.instagram.com/reel/DhnDlC4hu-1/
+
 ## Tribe – CD 28.12. (11:45)
 - T76 „Und, was machst du Silvester?“ – „Ähm …“ als **Beat-Cut mit echten Events** (Format beatcut-events, Look **vollbild-gold-uhrzeit**, Vorlage `reel_templates/beatcut_events.py`): Dialog-Hook ab Frame 0 über Gruppenfoto, goldenes ÄHM auf den Beat, dann vier Silvesterpartys in Bielefeld (21:00 Lokschuppen, 22:00 Forum, 22:30 Sam’s, 23:00 Café Europa) mit großer Uhrzeit im Vollbild, Ende „Plan steht. Und wer kommt mit?“ + Sende-Kasten. Musik mixkit:1098 (dance, 126 BPM), 13,3 s. Einziger 30-%-Test der Woche: konkrete Events (T71: 103, 1 Send) im belegten Beat-Cut (T68: 219). Termine am 28.12. auf den Veranstalterseiten geprüft; `events.json` nennt Café Europa falsch (30.12. statt 31.12., „Happy New Year“ 31.12. statt 2.1.). Erfolg: > 150 Reichweite oder mindestens 2 Sends. https://www.instagram.com/reel/DhfVFaHMchv/
 
