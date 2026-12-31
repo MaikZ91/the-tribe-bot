@@ -516,3 +516,8 @@
 ### Tribe TM01–TM09 · 05.12.2026 · Raster-Mosaik „Weekend Starter“
 - 9 Einzelbilder (13:29–13:54, unten rechts zuerst) ergeben im Profil eine große Collage aus 29 Community-Fotos mit „THE TRIBE · WEEKEND STARTER.“ und „DU MUSST NIEMANDEN KENNEN.“. Oben links: https://www.instagram.com/p/DgkU0XXDAmT/ · Vorlage `tribe_autopilot/mosaik/weekend-starter/` (mosaik.html + render.js), neuer Spec-Typ `image`.
 - Regel ab jetzt (Maik, 05.12.2026): nur noch Reels (config `only_reels`, Reels nicht im Raster), damit das Mosaik oben bleibt. Neue Bildposts nur als ganze Dreierreihe.
+
+### Tribe T80 · 31.12.2026 · Neujahrsansprache 2027
+- Link: https://www.instagram.com/reel/DhnWHiWBLOD/ · 34 s (Wunsch Maik, bewusst länger als 15 s) · Format ansprache-maik · Design foto-rahmen-gold-feuerwerk · Musik Mixkit 1010 Super Strong.
+- Konzept: Maik spricht die Community an (Stimme und Lippen per KI, gekennzeichnet), dazu echte Fotos vom Jahr. Vorlage `reel_templates/neujahrsansprache.html`. Zuerst für die WhatsApp-Gruppe gebaut.
+- Test: erstes Reel mit Maik als Sprecher. Zweiter Post am selben Tag wie T79. Zahl folgt.
