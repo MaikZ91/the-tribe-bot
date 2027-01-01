@@ -1,6 +1,6 @@
 /* THE TRIBE · Begrüßungs-Chat vor dem WhatsApp-Beitritt (Maik, 04.12.2026; umgebaut 16.12.2026)
    Jeder Beitreten-Knopf (a[data-cta] auf /v2, a[data-join] auf /story/) öffnet erst einen kurzen Chat:
-   Maik begrüßt (fester Text, kein Bot) und bittet, sich in der WhatsApp-Gruppe vorzustellen.
+   Die Community begrüßt in Wir-Form (Maik, 01.01.2027; keine erfundene Person, fester Text, kein Bot) und bittet, sich in der WhatsApp-Gruppe vorzustellen.
    Gleich danach der Knopf in die Gruppe. Optional eine Vorlage (Name, Alter, Job, Lust, neu in der Stadt),
    die kopiert wird und in der Gruppe eingefügt werden kann. Nichts wird gespeichert (keine Datenbank mehr).
    Gilt gleich für Anzeigen- und Profil-Besucher. Der Knopf löst den Original-Link samt Tracking aus
@@ -11,7 +11,7 @@
    nur noch über [data-vorstellen] mit aufgeklappter Vorlage. Die Begrüßung steht dann auf der Seite selbst. */
 (function () {
   var me = document.currentScript, SEITE = (me && me.dataset.seite) || location.pathname;
-  var AVATAR = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "assets/maik-avatar.webp";
+  var AVATAR = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "assets/tribe-gruss.webp";
   var LOGO = (me && me.src ? me.src.replace(/[^/]*$/, "") : "") + "blinddate/logo-klein.png";
   var calm = matchMedia("(prefers-reduced-motion: reduce)");
   var q = new URLSearchParams(location.search);
@@ -52,7 +52,7 @@
     ".ti-err{margin:0;font:500 13px Inter,sans-serif;color:#ff9b8a}" +
     ".ti-go{align-self:stretch;margin-top:4px;background:#25D366;color:#06210f;white-space:normal;text-align:center;padding:10px 18px;animation:tiIn .3s ease both}" +
     ".ti-join{margin-top:0}" +
-    ".ti-head img.ti-ava{object-fit:cover;padding:0;background:#141210}" +
+    ".ti-head img.ti-ava{width:60px;height:60px;object-fit:cover;padding:0;background:#141210}" +
     ".ti-v{border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:0 14px}" +
     ".ti-v summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font:600 14px Inter,sans-serif;color:#E2A77A;list-style:none}" +
     ".ti-v summary::-webkit-details-marker{display:none}.ti-v summary:before{content:\"+ \";margin-right:4px}.ti-v[open] summary:before{content:\"– \"}" +
@@ -70,7 +70,7 @@
   box.className = "ti"; box.hidden = true;
   box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-labelledby", "ti-name");
   box.innerHTML =
-    '<div class="ti-box"><div class="ti-head"><img class="ti-ava" src="' + AVATAR + '" alt="Maik" width="44" height="44"><div><b id="ti-name">Maik · THE TRIBE</b><small>● online</small></div>' +
+    '<div class="ti-box"><div class="ti-head"><img class="ti-ava" src="' + AVATAR + '" alt="" width="60" height="60"><div><b id="ti-name">THE TRIBE</b><small>Deine Leute zum Ausgehen</small></div>' +
     '<button class="ti-x" type="button" aria-label="Schließen">×</button></div>' +
     '<div class="ti-log" aria-live="polite"></div>' +
     '<div class="ti-f" hidden>' +
@@ -125,7 +125,7 @@
       return;
     }
     form.hidden = false;   // Knopf sofort sichtbar (Maik, 16.12.2026); die Begruessung tippt sich darueber ein
-    say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 450)
+    say("Hey, schön, dass du da bist! Wir sind THE TRIBE und gehen freitags zusammen raus. Du kannst auch einfach allein kommen.", 450)
       .then(function () { return say("Lies erst mal einfach mit, du musst nichts schreiben. Vorstellen kannst du dich später, wenn du magst 🙂", 800); })
       .then(function () { log.scrollTop = log.scrollHeight; });
     cap("tribe_intro_open", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
