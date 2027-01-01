@@ -126,7 +126,7 @@
     }
     form.hidden = false;   // Knopf sofort sichtbar (Maik, 16.12.2026); die Begruessung tippt sich darueber ein
     say("Hey, schön, dass du da bist! Ich bin Maik, ich hab THE TRIBE gegründet.", 450)
-      .then(function () { return say("Stell dich in der Gruppe gern kurz vor: wer du bist, was du machst und worauf du Lust hast. Dann kennen dich alle schon beim ersten Treffen 🙂", 800); })
+      .then(function () { return say("Lies erst mal einfach mit, du musst nichts schreiben. Vorstellen kannst du dich später, wenn du magst 🙂", 800); })
       .then(function () { log.scrollTop = log.scrollHeight; });
     cap("tribe_intro_open", { cta_location: origin && (origin.getAttribute("data-cta") || origin.getAttribute("data-join")) });
   }
