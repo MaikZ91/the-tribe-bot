@@ -521,3 +521,8 @@
 - Link: https://www.instagram.com/reel/DhnWHiWBLOD/ · 34 s (Wunsch Maik, bewusst länger als 15 s) · Format ansprache-maik · Design foto-rahmen-gold-feuerwerk · Musik Mixkit 1010 Super Strong.
 - Konzept: Maik spricht die Community an (Stimme und Lippen per KI, gekennzeichnet), dazu echte Fotos vom Jahr. Vorlage `reel_templates/neujahrsansprache.html`. Zuerst für die WhatsApp-Gruppe gebaut.
 - Test: erstes Reel mit Maik als Sprecher. Zweiter Post am selben Tag wie T79. Zahl folgt.
+
+### Tribe T81 · 01.01.2027 · Lagebericht 1. Januar
+- Link: https://www.instagram.com/reel/DhpoZgbsG-g/ · 13,6 s · Format lagebericht-balken · Design vollbild-gold-balken · Hook-Art ansage-heute („HEUTE, 1. JANUAR. LAGEBERICHT.“) · Musik Mixkit 1127 Are U Ready For This? (funk, 110 BPM).
+- Konzept: Balken füllen sich im Beat (Stimme 12 %, Schlaf 20 %, Vorsätze 50 %, Bock auf neue Leute 100 %), je ein Community-Foto im Vollbild. Neue Vorlage `reel_templates/lagebericht.py`.
+- Kein Weekend Starter angekündigt, weil der Termin am 1.1. nicht bestätigt war. Hypothese: HEUTE + Humor + Sende-Grund „Person, die noch schläft“. Ziel: > 200 Reichweite oder erste Sends. Zahl folgt.
