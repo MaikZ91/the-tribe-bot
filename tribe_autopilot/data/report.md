@@ -1,35 +1,35 @@
-# Instagram-Report 2027-01-01
+# Instagram-Report 2027-01-02
 
-Follower: **1329** · Beiträge: 29
+Follower: **1328** · Beiträge: 29
 
 | Beitrag | Format | Pain | Hook | Reichweite | Views | Likes | Komm. | Saves | Shares | Watch-Ratio | Interesse |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| TM08-mosaik-weekend-starter-k2 | raster-mosaik | community | None | 401 | 683 | 5 | 0 | 0 | 1 | – | 716.0 |
-| TM09-mosaik-weekend-starter-k1 | raster-mosaik | community | None | 387 | 661 | 5 | 0 | 0 | 0 | – | 676.0 |
-| TM07-mosaik-weekend-starter-k3 | raster-mosaik | community | None | 314 | 483 | 2 | 0 | 0 | 0 | – | 489.0 |
+| TM08-mosaik-weekend-starter-k2 | raster-mosaik | community | None | 402 | 688 | 5 | 0 | 0 | 1 | – | 721.0 |
+| TM09-mosaik-weekend-starter-k1 | raster-mosaik | community | None | 390 | 665 | 5 | 0 | 0 | 0 | – | 680.0 |
+| TM07-mosaik-weekend-starter-k3 | raster-mosaik | community | None | 316 | 490 | 2 | 0 | 0 | 0 | – | 496.0 |
 | T49-beatcut-kennenlernabend | fertig-video | community | uhrzeit | 443 | 577 | 2 | 0 | 0 | 0 | 0.542 | 449.5 |
-| TM06-mosaik-weekend-starter-k4 | raster-mosaik | community | None | 227 | 372 | 3 | 0 | 0 | 0 | – | 381.0 |
-| T58-heute-coffee-walk-story | story-balken | coffee-walk | ansage-heute | 352 | 479 | 6 | 0 | 0 | 1 | 0.43 | 361.1 |
-| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 249 | 370 | 3 | 0 | 0 | 0 | 0.525 | 289.0 |
-| T79-silvester-countdown-mitternacht | countdown-ziffer | community | uhrzeit | 306 | 405 | 0 | 0 | 0 | 0 | 0.407 | 284.9 |
-| TM03-mosaik-weekend-starter-k7 | raster-mosaik | community | None | 160 | 247 | 0 | 0 | 0 | 0 | – | 247.0 |
-| TM01-mosaik-weekend-starter-k9 | raster-mosaik | community | None | 156 | 230 | 2 | 0 | 0 | 0 | – | 236.0 |
-| T74-coffee-walk-vorschau-abreisskalender | abreisskalender | community | countdown | 200 | 299 | 3 | 0 | 0 | 0 | 0.474 | 227.0 |
+| TM06-mosaik-weekend-starter-k4 | raster-mosaik | community | None | 229 | 379 | 3 | 0 | 0 | 0 | – | 388.0 |
+| T58-heute-coffee-walk-story | story-balken | coffee-walk | ansage-heute | 355 | 482 | 6 | 0 | 0 | 1 | 0.428 | 362.7 |
+| T79-silvester-countdown-mitternacht | countdown-ziffer | community | uhrzeit | 330 | 430 | 0 | 0 | 0 | 0 | 0.407 | 302.5 |
+| T68-heute-coffee-walk-beatcut-sw | beatcut-vollbild | coffee-walk | ansage-heute | 252 | 373 | 3 | 0 | 0 | 0 | 0.521 | 290.5 |
+| TM03-mosaik-weekend-starter-k7 | raster-mosaik | community | None | 161 | 248 | 0 | 0 | 0 | 0 | – | 248.0 |
+| TM01-mosaik-weekend-starter-k9 | raster-mosaik | community | None | 157 | 233 | 2 | 0 | 0 | 0 | – | 239.0 |
+| T74-coffee-walk-vorschau-abreisskalender | abreisskalender | community | countdown | 201 | 300 | 3 | 0 | 0 | 0 | 0.473 | 227.6 |
 | T76-silvester-beatcut-events | beatcut-events | events | dialog-frage | 199 | 291 | 1 | 0 | 1 | 0 | 0.492 | 223.8 |
 | T75-letzter-coffee-walk-route | story-balken | community | ansage-heute | 216 | 293 | 2 | 1 | 0 | 0 | 0.431 | 217.5 |
-| TM04-mosaik-weekend-starter-k6 | raster-mosaik | community | None | 131 | 208 | 0 | 0 | 0 | 0 | – | 208.0 |
-| TM05-mosaik-weekend-starter-k5 | raster-mosaik | community | None | 131 | 205 | 0 | 0 | 0 | 0 | – | 205.0 |
-| TM02-mosaik-weekend-starter-k8 | raster-mosaik | community | None | 115 | 164 | 0 | 0 | 0 | 0 | – | 164.0 |
+| TM04-mosaik-weekend-starter-k6 | raster-mosaik | community | None | 132 | 209 | 0 | 0 | 0 | 0 | – | 209.0 |
+| TM05-mosaik-weekend-starter-k5 | raster-mosaik | community | None | 132 | 206 | 0 | 0 | 0 | 0 | – | 206.0 |
+| TM02-mosaik-weekend-starter-k8 | raster-mosaik | community | None | 116 | 165 | 0 | 0 | 0 | 0 | – | 165.0 |
 | T67-coffee-walk-vorschau-wort-fenster | wort-fenster | coffee-walk | frage | 141 | 210 | 3 | 0 | 0 | 0 | 0.434 | 157.0 |
-| T80-neujahrsansprache-2027 | ansprache-maik | community | ansprache | 186 | 244 | 2 | 0 | 0 | 0 | 0.134 | 141.8 |
+| T81-neujahr-lagebericht | lagebericht-balken | community | ansage-heute | 191 | 237 | 2 | 0 | 0 | 0 | 0.221 | 148.4 |
+| T80-neujahrsansprache-2027 | ansprache-maik | community | ansprache | 187 | 246 | 3 | 0 | 0 | 0 | 0.138 | 145.1 |
 | T72-weihnachten-geschenk-baum | geschenk-baum | community | aussage | 145 | 206 | 1 | 0 | 0 | 0 | 0.354 | 141.5 |
-| T73-feiertag-beatcut-farbe | beatcut-vollbild | community | uhrzeit | 145 | 195 | 0 | 0 | 0 | 0 | 0.4 | 136.5 |
-| T81-neujahr-lagebericht | lagebericht-balken | community | ansage-heute | 172 | 216 | 2 | 0 | 0 | 0 | 0.225 | 136.0 |
+| T73-feiertag-beatcut-farbe | beatcut-vollbild | community | uhrzeit | 146 | 196 | 0 | 0 | 0 | 0 | 0.398 | 137.0 |
 | T60-dies-oder-das | dies-oder-das | community | umfrage | 99 | 152 | 0 | 1 | 0 | 0 | 0.638 | 128.6 |
 | T64-neu-in-der-stadt-story | story-balken | community-neu-hier | frage-zielgruppe | 135 | 186 | 0 | 0 | 0 | 0 | 0.37 | 127.4 |
 | T71-kalender-bis-24-feiertage | adventskalender | events | kontrast | 127 | 170 | 1 | 0 | 0 | 1 | 0.348 | 122.0 |
 | T78-vorsatz-2027-liste | vorsatz-liste | community | liste-humor | 171 | 202 | 0 | 0 | 0 | 0 | 0.181 | 119.3 |
-| T77-silvester-dies-oder-das | dies-oder-das | community | umfrage | 153 | 189 | 0 | 0 | 0 | 0 | 0.255 | 118.6 |
+| T77-silvester-dies-oder-das | dies-oder-das | community | umfrage | 153 | 190 | 0 | 0 | 0 | 0 | 0.255 | 119.2 |
 | T57-coffee-walk-kassenbon | kassenbon-beat | coffee-walk | ankuendigung-bon | 107 | 153 | 1 | 0 | 0 | 0 | 0.428 | 111.4 |
 | T59-neu-hier-wort-gesicht | wort-gesicht | neu-in-der-stadt | uhrzeit-frage | 111 | 165 | 0 | 0 | 0 | 0 | 0.28 | 105.6 |
 | T56-heute-weekend-starter-chat | chat-pov | community | pov-chat | 109 | 152 | 0 | 0 | 0 | 0 | 0.382 | 105.0 |
@@ -43,8 +43,8 @@ Follower: **1329** · Beiträge: 29
 
 | Pain | Ø Interesse | Ø Views | Ø Watch-Ratio | Beiträge | Tool vorhanden |
 |---|---|---|---|---|---|
-| community | 235.1 | 276.4 | 0.35 | 25 | – |
-| coffee-walk | 229.6 | 303.0 | 0.45 | 4 | – |
+| community | 237.7 | 279.7 | 0.35 | 25 | – |
+| coffee-walk | 230.4 | 304.5 | 0.45 | 4 | – |
 | events | 172.9 | 230.5 | 0.42 | 2 | – |
 | community-neu-hier | 127.4 | 186.0 | 0.37 | 1 | – |
 | neu-in-der-stadt | 97.3 | 146.5 | 0.31 | 2 | – |
@@ -56,44 +56,44 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 ## Hooks: was hält, was nicht
 
 - TOP T49-beatcut-kennenlernabend: „“ · Ø 4.54 s von 8.38 s · Skip 59 · Reichweite 443
-- TOP T58-heute-coffee-walk-story: „“ · Ø 5.13 s von 11.93 s · Skip 58.4 · Reichweite 352
-- TOP T68-heute-coffee-walk-beatcut-sw: „“ · Ø 5.16 s von 9.83 s · Skip 64.8 · Reichweite 249
+- TOP T58-heute-coffee-walk-story: „“ · Ø 5.1 s von 11.93 s · Skip 58.4 · Reichweite 355
+- TOP T79-silvester-countdown-mitternacht: „“ · Ø 4.77 s von 11.7 s · Skip 55.4 · Reichweite 330
 - FLOP T61-heute-weekend-starter-flip-uhr: „“ · Ø 3.19 s · Skip 75 · Reichweite 94
 - FLOP T55-weekend-starter-vorschau-polaroid: „“ · Ø 3.23 s · Skip 80.6 · Reichweite 94
 - FLOP T70-zwischen-den-jahren-zeitraffer: „“ · Ø 5.03 s · Skip 84.1 · Reichweite 81
 
 ## Abstand zwischen Posts
 
-- < 90 min nach dem vorigen Post: Ø Reichweite 224.7 (n=9)
-- ≥ 90 min: Ø Reichweite 146.5 (n=2)
+- < 90 min nach dem vorigen Post: Ø Reichweite 226.1 (n=9)
+- ≥ 90 min: Ø Reichweite 147.0 (n=2)
 
 ## Konto (heute)
 
-- reach: 1497
-- profile_views: 23
-- accounts_engaged: 10
-- website_clicks: 5
+- reach: 1013
+- profile_views: 22
+- accounts_engaged: 5
+- website_clicks: 4
 - follows_and_unfollows: None
-- follower_cities: Bielefeld, Nordrhein-Westfalen (787), Münster, Nordrhein-Westfalen (118), Steinhagen, Nordrhein-Westfalen (20), Herford, Nordrhein-Westfalen (19), Gütersloh, Nordrhein-Westfalen (19), Berlin, Berlin (15), Werther, Nordrhein-Westfalen (14), Detmold, Nordrhein-Westfalen (13)
+- follower_cities: Bielefeld, Nordrhein-Westfalen (789), Münster, Nordrhein-Westfalen (112), Gütersloh, Nordrhein-Westfalen (24), Steinhagen, Nordrhein-Westfalen (20), Herford, Nordrhein-Westfalen (18), Berlin, Berlin (14), Detmold, Nordrhein-Westfalen (14), Bad Salzuflen, Nordrhein-Westfalen (12)
 
 ## Ø Interesse nach niche
 
-- None: 219.51 (n=34)
+- None: 221.52 (n=34)
 
 ## Ø Interesse nach format
 
 - fertig-video: 449.50 (n=1)
-- raster-mosaik: 369.11 (n=9)
-- countdown-ziffer: 284.90 (n=1)
-- story-balken: 235.33 (n=3)
-- abreisskalender: 227.00 (n=1)
+- raster-mosaik: 372.44 (n=9)
+- countdown-ziffer: 302.50 (n=1)
+- story-balken: 235.87 (n=3)
+- abreisskalender: 227.60 (n=1)
 - beatcut-events: 223.80 (n=1)
-- beatcut-vollbild: 212.75 (n=2)
+- beatcut-vollbild: 213.75 (n=2)
 - wort-fenster: 157.00 (n=1)
-- ansprache-maik: 141.80 (n=1)
+- lagebericht-balken: 148.40 (n=1)
+- ansprache-maik: 145.10 (n=1)
 - geschenk-baum: 141.50 (n=1)
-- lagebericht-balken: 136.00 (n=1)
-- dies-oder-das: 123.60 (n=2)
+- dies-oder-das: 123.90 (n=2)
 - adventskalender: 122.00 (n=1)
 - vorsatz-liste: 119.30 (n=1)
 - kassenbon-beat: 111.40 (n=1)
@@ -107,15 +107,15 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach hook_style
 
-- None: 369.11 (n=9)
-- ansage-heute: 250.90 (n=4)
-- countdown: 227.00 (n=1)
+- None: 372.44 (n=9)
+- ansage-heute: 254.78 (n=4)
+- countdown: 227.60 (n=1)
 - dialog-frage: 223.80 (n=1)
-- uhrzeit: 208.80 (n=5)
-- ansprache: 141.80 (n=1)
+- uhrzeit: 212.42 (n=5)
+- ansprache: 145.10 (n=1)
 - aussage: 141.50 (n=1)
 - frage-zielgruppe: 127.40 (n=1)
-- umfrage: 123.60 (n=2)
+- umfrage: 123.90 (n=2)
 - kontrast: 122.00 (n=1)
 - frage: 121.25 (n=2)
 - liste-humor: 119.30 (n=1)
@@ -127,34 +127,34 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach pain
 
-- community: 235.08 (n=25)
-- coffee-walk: 229.62 (n=4)
+- community: 237.68 (n=25)
+- coffee-walk: 230.40 (n=4)
 - events: 172.90 (n=2)
 - community-neu-hier: 127.40 (n=1)
 - neu-in-der-stadt: 97.35 (n=2)
 
 ## Ø Interesse nach local_time
 
-- 13:51: 716.00 (n=1)
-- 13:54: 676.00 (n=1)
-- 13:48: 489.00 (n=1)
+- 13:51: 721.00 (n=1)
+- 13:54: 680.00 (n=1)
+- 13:48: 496.00 (n=1)
 - 16:57: 449.50 (n=1)
-- 11:53: 248.30 (n=4)
-- 13:35: 247.00 (n=1)
-- 13:45: 243.30 (n=2)
-- 13:29: 236.00 (n=1)
-- 11:55: 220.95 (n=2)
-- 13:38: 208.00 (n=1)
-- 13:42: 205.00 (n=1)
-- 11:54: 193.50 (n=3)
-- 13:32: 164.00 (n=1)
-- 14:36: 141.80 (n=1)
+- 11:53: 249.07 (n=4)
+- 13:35: 248.00 (n=1)
+- 13:45: 246.80 (n=2)
+- 13:29: 239.00 (n=1)
+- 11:55: 229.75 (n=2)
+- 13:38: 209.00 (n=1)
+- 13:42: 206.00 (n=1)
+- 11:54: 197.83 (n=3)
+- 13:32: 165.00 (n=1)
+- 14:36: 145.10 (n=1)
 - 11:50: 141.50 (n=1)
-- 12:01: 136.50 (n=1)
+- 12:01: 137.00 (n=1)
 - 13:50: 128.60 (n=1)
 - 14:09: 127.40 (n=1)
 - 11:56: 122.00 (n=1)
-- 12:04: 118.60 (n=1)
+- 12:04: 119.20 (n=1)
 - 12:53: 111.40 (n=1)
 - 00:07: 105.00 (n=1)
 - 12:06: 91.40 (n=1)
@@ -165,5 +165,5 @@ _Unter 3 Beiträgen je Pain nur Hypothese._
 
 ## Ø Interesse nach music
 
-- bed: 369.11 (n=9)
-- original: 165.66 (n=25)
+- bed: 372.44 (n=9)
+- original: 167.18 (n=25)
