@@ -1,5 +1,8 @@
 # Learnings
 
+## Tribe – CD 02.01. (11:52)
+- T82 „Dein Jahr bis jetzt: 1 Ausschlafen.“ als **Kalenderblatt über Vollbild-Fotos** (Format abreisskalender, neuer Look **vollbild-kalenderblatt-gold**, Vorlage `reel_templates/kalender_vollbild.py`): 1 Ausschlafen. / 2 Reste essen. / 3 Endlich raus., Blatt reißt im Beat ab, dann Laufen. / Quatschen. / Neue Leute., Ende „Sonntags ist Coffee Walk“ + Sende-Kasten. Musik mixkit:1109 (funk, 89 BPM), 12,4 s. Variable: design. Countdown-Humor am Vortag zum zweiten Mal (T74: 201). Termin 3.1. nicht ausdrücklich bestätigt, darum „sonntags“ ohne Uhrzeit und Ort. Erfolg: > 200 Reichweite oder erste Sends. https://www.instagram.com/reel/DhsNBzbCQ3m/
+
 ## Tribe – CD 31.12. (11:55)
 - T79 „HEUTE, 23:59. Wer steht neben dir?“ als **Mitternachts-Countdown** (neues Format countdown-ziffer, neuer Look **doppelfoto-gold-band**, Vorlage `reel_templates/countdown_mitternacht.py`): zwei ganze Community-Fotos übereinander, dazwischen ein Band mit goldener Ziffer 10 bis 1 im Beat (Noch zehn Sekunden. / Alle zählen laut mit. / Keiner steht allein da. / Jetzt.), dann Blitz, goldenes 2027 mit Konfetti, „Nie wieder allein los.“ + Sende-Kasten. Musik mixkit:1012 (party, 123 BPM), 11,7 s. Variable: design. Kein Treffen am 1.1. angekündigt (nicht bestätigt). Erfolg: > 200 Reichweite oder erste Sends. https://www.instagram.com/reel/DhnDlC4hu-1/
 
